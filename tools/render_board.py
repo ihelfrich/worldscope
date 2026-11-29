@@ -87,7 +87,7 @@ OUT = REPO / "dist" / "mockups" / "next" / "board.html"
 # more saturated than the reasoned palette — the user asked for "more alive".
 DOMAINS = {
     "war":    ("Conflict & security", "#C0392B",
-               ["conflict", "acled", "ukraine_theater", "firms", "vip_flights"]),
+               ["conflict", "conflict_events", "acled", "ukraine_theater", "firms", "vip_flights"]),
     "geo":    ("Geopolitics", "#2C6FA6",
                ["foreign_news", "people", "political_figures", "commentary",
                 "gdelt_regions", "gdelt_gkg", "mediacloud"]),
@@ -95,7 +95,7 @@ DOMAINS = {
                ["markets_global", "macro", "forecasts", "paper_bets",
                 "billionaires", "congressional_trades", "form4"]),
     "cyber":  ("Cyber", "#7B3FBF", ["cisa_kev", "epss"]),
-    "health": ("Health & humanitarian", "#C77800", ["who_don", "reliefweb", "promed"]),
+    "health": ("Health & humanitarian", "#C77800", ["who_don", "reliefweb", "outbreaks", "promed"]),
     "earth":  ("Earth & disaster", "#0F8B7E", ["usgs_quakes", "weather", "gdacs"]),
     "usgov":  ("US governance", "#6B5B4A",
                ["federal_register", "state_bills", "state_news", "local_news",

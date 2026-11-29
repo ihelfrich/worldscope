@@ -208,7 +208,9 @@ def _fetch_firms() -> list[dict]:
     product the FirmsSection uses; we just consume the public Europe-24h
     CSV which is regenerated every few hours.
     """
-    public_csv = "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Europe_24h.csv"
+    # NOAA-20. The S-NPP Europe file this used has been header-only since
+    # late 2026, which is why this feed returned zero rows for weeks.
+    public_csv = "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Europe_24h.csv"
     try:
         resp = requests.get(public_csv, headers={"User-Agent": UA}, timeout=30)
         resp.raise_for_status()

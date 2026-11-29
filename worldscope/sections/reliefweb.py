@@ -37,8 +37,15 @@ import requests
 from . import Section, UpstreamAuthError, UpstreamHTTPError, UpstreamParseError
 
 API = "https://api.reliefweb.int/v2/reports"
-UA = "worldscope/0.1 (contact: ianthelfrich@gmail.com)"
+UA = "worldscope/0.1 (+https://github.com/ihelfrich/worldscope)"
 DEFAULT_APPNAME = "helfrich-worldscope-7k3q"
+
+# Public feeds, no appname: the 20 newest reports and the 20 newest disasters.
+# Used when the API refuses the appname, which it has since 2026-06.
+RSS_FEEDS = (
+    ("report", "https://reliefweb.int/updates/rss.xml"),
+    ("disaster", "https://reliefweb.int/disasters/rss.xml"),
+)
 
 MAX_ATTEMPTS = 3
 BACKOFF_S = 2.0
@@ -92,6 +99,53 @@ class ReliefWebSection(Section):
         raise UpstreamHTTPError("ReliefWeb kept failing with 429/5xx")
 
     def pull(self) -> list[dict]:
+        try:
+            return self._pull_api()
+        except (UpstreamAuthError, UpstreamHTTPError) as exc:
+            print(f"[reliefweb] API unavailable ({str(exc)[:120]}); using the public RSS feeds")
+            return self._pull_rss()
+
+    def _pull_rss(self) -> list[dict]:
+        import feedparser
+
+        items: list[dict] = []
+        problems: list[str] = []
+        for kind, url in RSS_FEEDS:
+            try:
+                resp = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+                resp.raise_for_status()
+            except requests.RequestException as exc:
+                problems.append(f"{url}: {str(exc)[:80]}")
+                continue
+            for entry in feedparser.parse(resp.content).entries:
+                link = entry.get("link", "")
+                title = (entry.get("title") or "").strip()
+                if not link or not title:
+                    continue
+                tags = [t.get("term", "") for t in entry.get("tags", []) if t.get("term")]
+                country = title.split(":", 1)[0].strip() if ":" in title else (tags[0] if tags else "")
+                parsed = entry.get("published_parsed")
+                date_str = time.strftime("%Y-%m-%d", parsed) if parsed else ""
+                source = ", ".join(t for t in tags[1:3] if t != country)
+                label = "Disaster" if kind == "disaster" else "Report"
+                items.append({
+                    "id": f"rw-{link.rsplit('/', 1)[-1][:120]}",
+                    "date": date_str,
+                    "title": title if ":" in title else f"[{country or 'Global'}] {title}",
+                    "url": link,
+                    "summary": f"{label} · {source}" if source else label,
+                    "country": country,
+                    "all_countries": [country] if country else [],
+                    "topics": ["humanitarian"],
+                    "_source": self.id,
+                })
+        if not items:
+            raise UpstreamHTTPError(
+                f"ReliefWeb RSS returned nothing ({problems[0] if problems else 'empty feeds'})")
+        items.sort(key=lambda it: it["date"], reverse=True)
+        return items
+
+    def _pull_api(self) -> list[dict]:
         params = {
             "appname": self.appname(),
             "limit": self.LIMIT,

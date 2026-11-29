@@ -62,7 +62,7 @@ SECTION_ROLE: dict[str, str] = {
     "markets": "market", "markets_global": "market", "paper_bets": "market",
     "paper_bet_placement": "market", "forecasts": "market",
     # physical-world / OSINT sensors
-    "conflict": "osint", "acled": "osint", "firms": "osint",
+    "conflict": "osint", "acled": "osint", "conflict_events": "osint", "firms": "osint",
     "vip_flights": "osint", "ukraine_theater": "osint", "weather": "physical",
     "gdelt_regions": "reported", "gdelt_gkg": "reported",
     # analytic

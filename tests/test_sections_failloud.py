@@ -170,17 +170,40 @@ def test_conflict_quiet_window_is_a_genuine_empty(monkeypatch):
 
 # --- FIRMS ------------------------------------------------------------------
 
-def test_firms_missing_key(monkeypatch):
+PUBLIC_CSV = (
+    "latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,confidence,version,bright_ti5,frp,daynight\n"
+    "13.50,25.30,330,0.4,0.4,2026-11-29,0012,N20,n,2.0NRT,290,12.5,N\n"
+    "13.51,25.31,331,0.4,0.4,2026-11-29,0012,N20,h,2.0NRT,290,20.0,N\n"
+    "13.52,25.32,331,0.4,0.4,2026-11-29,0012,N20,l,2.0NRT,290,99.0,N\n"
+    "48.85,2.35,331,0.4,0.4,2026-11-29,0012,N20,h,2.0NRT,290,50.0,N\n")
+
+
+def test_firms_without_a_key_reads_the_public_global_files(monkeypatch):
     monkeypatch.delenv("FIRMS_MAP_KEY", raising=False)
-    with pytest.raises(MissingCredential):
-        _bare(firms.FirmsSection).pull()
+    monkeypatch.setattr(firms.requests, "get", lambda *a, **k: _Resp(200, text=PUBLIC_CSV))
+    items = _bare(firms.FirmsSection).pull()
+    summaries = [it for it in items if it.get("zone_summary")]
+    clusters = [it for it in items if not it.get("zone_summary")]
+    # Darfur rows merge into one cluster; low confidence and Paris are dropped.
+    assert len(summaries) == 1 and "Sudan" in summaries[0]["zone"]
+    assert len(clusters) == 1 and clusters[0]["latitude"] == pytest.approx(13.51)
+    # three files answered with the same rows
+    assert summaries[0]["detections"] == 6
 
 
-def test_firms_invalid_key_is_auth_error(monkeypatch):
+def test_firms_rejected_key_falls_back_to_the_public_files(monkeypatch):
     monkeypatch.setenv("FIRMS_MAP_KEY", "bad")
-    monkeypatch.setattr(firms.requests, "get",
-                        lambda *a, **k: _Resp(200, text="Invalid MAP_KEY."))
-    with pytest.raises(UpstreamAuthError):
+    def fake_get(url, **kwargs):
+        return _Resp(200, text=PUBLIC_CSV if "active_fire" in url else "Invalid MAP_KEY.")
+    monkeypatch.setattr(firms.requests, "get", fake_get)
+    assert any(it.get("zone_summary") for it in _bare(firms.FirmsSection).pull())
+
+
+def test_firms_fails_loud_when_no_public_file_has_rows(monkeypatch):
+    monkeypatch.delenv("FIRMS_MAP_KEY", raising=False)
+    header = PUBLIC_CSV.splitlines()[0] + "\n"
+    monkeypatch.setattr(firms.requests, "get", lambda *a, **k: _Resp(200, text=header))
+    with pytest.raises(UpstreamHTTPError):
         _bare(firms.FirmsSection).pull()
 
 

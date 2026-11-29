@@ -39,13 +39,13 @@ MARKER = "<!-- worldscope:fallback-brief -->"
 # Domain grouping mirrors the board (tools/render_board.py) without importing
 # it, so a board-layout change can't break the fallback path.
 _DOMAINS = {
-    "Conflict & security": ["conflict", "acled", "ukraine_theater", "firms", "vip_flights"],
+    "Conflict & security": ["conflict", "conflict_events", "acled", "ukraine_theater", "firms", "vip_flights"],
     "Geopolitics": ["foreign_news", "people", "political_figures", "commentary",
                     "gdelt_regions", "gdelt_gkg", "mediacloud", "wikidata_changes"],
     "Markets & macro": ["markets_global", "macro", "forecasts", "paper_bets", "markets",
                         "billionaires", "congressional_trades", "form4"],
     "Technology & cyber": ["cisa_kev", "epss", "tech_news"],
-    "Health & humanitarian": ["who_don", "reliefweb", "promed"],
+    "Health & humanitarian": ["who_don", "reliefweb", "outbreaks", "promed"],
     "Earth & disaster": ["usgs_quakes", "weather", "gdacs"],
     "US governance": ["federal_register", "state_bills", "state_news", "local_news",
                       "courtlistener", "fec", "sanctions", "sanctions_procurement"],

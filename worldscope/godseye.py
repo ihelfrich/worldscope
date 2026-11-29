@@ -428,6 +428,24 @@ class Build:
                                 country=ex.get("country")))
         return out
 
+    def lake_conflict_events(self) -> list[dict]:
+        """Machine-coded incidents from GDELT, the keyless conflict layer."""
+        out = []
+        for rec in self.records("conflict_events"):
+            ex = rec.get("extra") or {}
+            ll = _lonlat(ex)
+            if ll is None:
+                continue
+            outlets = int(_flt(ex.get("outlets")) or 0)
+            d, ts = _record_time(rec)
+            out.append(_feature(ll, title=rec.get("original_text", "").split(" — ")[0],
+                                summary=rec.get("original_text"), date_iso=d, ts=ts,
+                                severity=min(8, 3 + outlets // 3), source="gdelt-events",
+                                url=rec.get("original_url"), layer="conflict",
+                                event_type=ex.get("kind"), country=ex.get("country"),
+                                theater=ex.get("theater"), outlets=outlets))
+        return out
+
     def lake_ukraine(self) -> list[dict]:
         from .theater_map import OBLAST_CENTROIDS
         out = []
@@ -674,6 +692,8 @@ class Build:
         L["quakes"] += self.run_input("lake:usgs_quakes+weather", "quakes", self.lake_quakes)
         L["gdacs"] += self.run_input("lake:gdacs", "gdacs", self.lake_gdacs)
         L["conflict"] += self.run_input("lake:acled", "conflict", self.lake_acled)
+        L["conflict"] += self.run_input("lake:conflict_events", "conflict",
+                                        self.lake_conflict_events)
         L["ukraine"] += self.run_input("lake:ukraine_theater", "ukraine", self.lake_ukraine)
         L["flights"] += self.run_input("lake:vip_flights", "flights", self.lake_flights)
         L["weather_alerts"] += self.run_input("lake:weather", "weather_alerts", self.lake_weather_alerts)

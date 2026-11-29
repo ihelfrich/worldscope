@@ -39,6 +39,7 @@ from .sections.epss import EpssSection
 from .sections.commentary import CommentarySection
 from .sections.tech_news import TechNewsSection
 from .sections.conflict import ConflictSection
+from .sections.conflict_events import ConflictEventsSection
 from .sections.congressional_trades import CongressionalTradesSection
 from .sections.courtlistener import CourtListenerSection
 from .sections.fec import FECSection
@@ -52,7 +53,7 @@ from .sections.macro import MacroSection
 from .sections.markets import MarketsSection
 from .sections.mediacloud import MediaCloudSection
 from .sections.people import PeopleSection
-from .sections.promed import PromedSection
+from .sections.outbreaks import OutbreaksSection
 from .sections.who_don import WhoDonSection
 from .sections.reliefweb import ReliefWebSection
 from .sections.gdacs import GdacsSection
@@ -106,9 +107,10 @@ SECTION_REGISTRY = [
     MediaCloudSection,
     ConflictSection,
     AcledSection,
+    ConflictEventsSection,
     FirmsSection,
     VipFlightsSection,
-    PromedSection,
+    OutbreaksSection,
     WhoDonSection,
     CisaKevSection,
     EpssSection,
