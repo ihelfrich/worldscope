@@ -238,7 +238,11 @@ def _nav(today: date, asset_base: str) -> str:
     links.append(f"<a href='{asset_base}briefings/'>Archive</a>")
     if any((REPO / "weekly_briefings").glob("*.md")):
         links.append(f"<a href='{asset_base}weekly_briefings/'>Weekly</a>")
+    links.append(f"<a href='{asset_base}theaters/'>Theaters</a>")
+    links.append(f"<a href='{asset_base}threads/'>Threads</a>")
+    links.append(f"<a href='{asset_base}research/'>Research</a>")
     links.append(f"<a href='{asset_base}sections/'>Sections</a>")
+    links.append(f"<a href='{asset_base}search/'>Search</a>")
     return "".join(links)
 
 

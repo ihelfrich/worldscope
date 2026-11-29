@@ -206,6 +206,50 @@ It is analytic context, never safety or navigation guidance, and the page
 says so. v2 direction: cross-day story identity on the map, geocoded entity
 pins, and a static 2σ watch-area digest.
 
+## 6c. Theaters, threads and the research desk (shipped 2026-11-29)
+
+The service follows places and stories over time, and holds views it can be
+scored on. None of it needs a secret or a server.
+
+**Theaters** (`theaters.yaml`, `worldscope/theaters.py`, `theater_pages.py`).
+Fourteen theaters, each with a box, countries, capitals and keywords. Every
+day each gets a page with a map: conflict incidents, fire clusters, local
+reporting, humanitarian reports, and two baselines against the place's own
+trailing 28 days. A theater is flagged only when it has at least a week of
+history and today is at least twice its median.
+
+**Keyless sensor layers.** `conflict_events` reads GDELT's 15-minute event
+files (English and translated), keeps specific violent CAMEO codes, merges
+rows by place and day, and keeps incidents two or more outlets reported
+inside a theater. It is machine-coded and labelled so; ACLED remains the
+preferred source when its credentials work. `firms` reads NASA's public
+global 24-hour files when there is no key. `reliefweb` falls back to public
+RSS. `outbreaks` replaces the retired ProMED feed. `theater_news` reads the
+outlets in `feeds.yaml` (60 across 14 languages when added). Templated sensor
+rows are excluded from text fusion (`signals.TEMPLATED_SECTIONS`).
+
+**Threads** (`worldscope/threads.py`, `lake/threads/threads.json`). Story ids
+include the date; a thread is the identity that persists. Each day's stories
+are matched to open threads by entities and headline words.
+
+**Research desk** (`research/`, `research_state.py`, `research_agenda.py`,
+`research_grading.py`, `research_pages.py`). The pipeline writes a ranked
+agenda each day; the routine investigates and edits `research/`: questions
+with competing hypotheses, dated forecasts, standing assessments with change
+logs, notes, lessons. The lander merges those changes only if they obey the
+rules: a forecast is never rewritten, only resolved once with a basis; an
+assessment that changes must log why. Forecasts are scored (Brier,
+calibration) against a 50% and a base-rate guess. Instructions for the
+routine: `docs/ROUTINE-research-desk.md`.
+
+**Search** (`worldscope/search_index.py`). One compact file per day for three
+weeks, searched in the browser.
+
+Still open: a hosted database and API for live queries and question
+answering (section 4), satellite imagery beyond fire detections, AIS and
+internet-outage layers (IODA's API returned errors when tried on 2026-11-29),
+and theater products as deep as Ukraine's.
+
 ## 7. Roadmap (cost-aware, in priority order)
 
 0. **Output dead-man.** Alert when `briefings/<today>.md` is absent by

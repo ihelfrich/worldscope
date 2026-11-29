@@ -22,6 +22,26 @@ padded one. Every major claim carries an inline link to a primary source.
   feed, GDACS RSS, NASA EONET, ReliefWeb v2, Congress.gov, CBR and SAFE
   fixings.
 
+## Memory (added 2026-11-29)
+
+Before writing, read yesterday's brief and the research desk's state, and
+do the research-desk steps in [ROUTINE-research-desk.md](ROUTINE-research-desk.md):
+
+- `research/candidates/<date>.json`: today's ranked agenda.
+- `research/questions.json`, `research/forecasts.jsonl`,
+  `research/assessments/`, `research/lessons.md`.
+- `lake/threads/threads.json`: which stories are on day N and which way
+  their coverage is going. Say so ("day six, still widening") instead of
+  presenting a running story as new.
+- `dist/theaters/<id>/data.json`: per-theater incidents, fires, local
+  reporting and baselines. `conflict_events` is machine-coded from news and
+  is not ACLED; describe it as reported incidents, never as verified events
+  or fatality counts.
+
+The brief carries two sections directly after the headline: **What changed
+in our assessment** and **Open questions**. A brief that restates yesterday
+without saying what moved has not done its job.
+
 ## Charts (matplotlib, Agg, dpi 150, 8x4, no top/right spines)
 
 `yield_curve`, `anomaly_screen`, `fx_oil`, `gdelt_tone_heatmap`,
