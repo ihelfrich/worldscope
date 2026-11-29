@@ -89,7 +89,7 @@ DOMAINS = {
     "war":    ("Conflict & security", "#C0392B",
                ["conflict", "conflict_events", "acled", "ukraine_theater", "firms", "vip_flights"]),
     "geo":    ("Geopolitics", "#2C6FA6",
-               ["foreign_news", "people", "political_figures", "commentary",
+               ["foreign_news", "theater_news", "people", "political_figures", "commentary",
                 "gdelt_regions", "gdelt_gkg", "mediacloud"]),
     "mkt":    ("Markets & macro", "#1E8A4C",
                ["markets_global", "macro", "forecasts", "paper_bets",

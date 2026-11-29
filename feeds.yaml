@@ -1,0 +1,83 @@
+# Local and regional outlets, by theater (ids from theaters.yaml; `global` is
+# cross-theater). Every feed here answered with items from the last five days
+# when it was added (2026-11-29). `lang` is the language of the feed; anything
+# not `en` is translated when a Claude credential is configured and is
+# otherwise kept in the original and marked untranslated.
+#
+# To add a feed: append it, run `python -m worldscope.sections.theater_news --check`.
+
+feeds:
+  sudan:
+    - {label: "Radio Dabanga", lang: en, url: "https://www.dabangasudan.org/en/feed"}
+    - {label: "Radio Dabanga (Arabic)", lang: ar, url: "https://www.dabangasudan.org/ar/feed"}
+    - {label: "Radio Tamazuj", lang: en, url: "https://www.radiotamazuj.org/en/rss"}
+    - {label: "Eye Radio (South Sudan)", lang: en, url: "https://www.eyeradio.org/feed/"}
+  sahel:
+    - {label: "Studio Tamani (Mali)", lang: fr, url: "https://www.studiotamani.org/feed"}
+    - {label: "LeFaso.net (Burkina)", lang: fr, url: "https://lefaso.net/spip.php?page=backend"}
+    - {label: "Burkina24", lang: fr, url: "https://burkina24.com/feed/"}
+    - {label: "Premium Times (Nigeria)", lang: en, url: "https://www.premiumtimesng.com/feed"}
+    - {label: "Tchadinfos", lang: fr, url: "https://tchadinfos.com/feed/"}
+    - {label: "Daily Trust (Nigeria)", lang: en, url: "https://dailytrust.com/feed/"}
+  horn:
+    - {label: "Shabelle Media", lang: en, url: "https://shabellemedia.com/feed/"}
+    - {label: "BBC Somali", lang: so, url: "https://feeds.bbci.co.uk/somali/rss.xml"}
+    - {label: "BBC Amharic", lang: am, url: "https://feeds.bbci.co.uk/amharic/rss.xml"}
+  great_lakes:
+    - {label: "Actualite.cd", lang: fr, url: "https://actualite.cd/rss.xml"}
+    - {label: "Iwacu (Burundi)", lang: fr, url: "https://www.iwacu-burundi.org/feed/"}
+  myanmar:
+    - {label: "The Irrawaddy", lang: en, url: "https://www.irrawaddy.com/feed"}
+    - {label: "Myanmar Now", lang: en, url: "https://myanmar-now.org/en/feed/"}
+    - {label: "DVB English", lang: en, url: "https://english.dvb.no/feed/"}
+    - {label: "BBC Burmese", lang: my, url: "https://feeds.bbci.co.uk/burmese/rss.xml"}
+  levant:
+    - {label: "Haaretz", lang: en, url: "https://www.haaretz.com/srv/haaretz-latest-headlines"}
+    - {label: "Enab Baladi (Syria)", lang: en, url: "https://english.enabbaladi.net/feed/"}
+    - {label: "North Press Agency (Syria)", lang: en, url: "https://npasyria.com/en/feed/"}
+    - {label: "BBC Arabic", lang: ar, url: "https://feeds.bbci.co.uk/arabic/rss.xml"}
+  iran_gulf:
+    - {label: "Iran International", lang: en, url: "https://www.iranintl.com/en/feed"}
+    - {label: "BBC Persian", lang: fa, url: "https://feeds.bbci.co.uk/persian/rss.xml"}
+    - {label: "Iraqi News", lang: en, url: "https://www.iraqinews.com/feed/"}
+  red_sea:
+    - {label: "Yemen Online", lang: en, url: "https://www.yemenonline.info/feed"}
+  taiwan_scs:
+    - {label: "Taipei Times", lang: en, url: "https://www.taipeitimes.com/xml/index.rss"}
+    - {label: "Rappler", lang: en, url: "https://www.rappler.com/feed/"}
+    - {label: "Inquirer.net", lang: en, url: "https://newsinfo.inquirer.net/feed"}
+    - {label: "VnExpress International", lang: en, url: "https://e.vnexpress.net/rss/news.rss"}
+  korea:
+    - {label: "Yonhap English", lang: en, url: "https://en.yna.co.kr/RSS/news.xml"}
+    - {label: "NK News", lang: en, url: "https://www.nknews.org/feed/"}
+    - {label: "Daily NK", lang: en, url: "https://www.dailynk.com/english/feed/"}
+    - {label: "Yonhap Korean", lang: ko, url: "https://www.yna.co.kr/rss/northkorea.xml"}
+  south_asia:
+    - {label: "Dawn", lang: en, url: "https://www.dawn.com/feeds/home"}
+    - {label: "The Express Tribune", lang: en, url: "https://tribune.com.pk/feed/home"}
+    - {label: "Khaama Press", lang: en, url: "https://www.khaama.com/feed/"}
+    - {label: "BBC Urdu", lang: ur, url: "https://feeds.bbci.co.uk/urdu/rss.xml"}
+    - {label: "BBC Pashto", lang: ps, url: "https://feeds.bbci.co.uk/pashto/rss.xml"}
+    - {label: "Greater Kashmir", lang: en, url: "https://www.greaterkashmir.com/feed/"}
+  caucasus:
+    - {label: "OC Media", lang: en, url: "https://oc-media.org/feed/"}
+    - {label: "Civil.ge", lang: en, url: "https://civil.ge/feed"}
+    - {label: "JAMnews", lang: en, url: "https://jam-news.net/feed/"}
+    - {label: "APA (Azerbaijan)", lang: en, url: "https://en.apa.az/rss"}
+  caribbean_andes:
+    - {label: "El Pitazo", lang: es, url: "https://elpitazo.net/feed/"}
+    - {label: "Tal Cual", lang: es, url: "https://talcualdigital.com/feed/"}
+    - {label: "El Tiempo (Colombia)", lang: es, url: "https://www.eltiempo.com/rss/colombia.xml"}
+    - {label: "Haitian Times", lang: en, url: "https://haitiantimes.com/feed/"}
+    - {label: "Le Nouvelliste (Haiti)", lang: fr, url: "https://lenouvelliste.com/rss"}
+    - {label: "InSight Crime", lang: en, url: "https://insightcrime.org/feed/"}
+    - {label: "AlterPresse (Haiti)", lang: fr, url: "https://www.alterpresse.org/spip.php?page=backend"}
+  global:
+    - {label: "Al Jazeera Arabic", lang: ar, url: "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"}
+    - {label: "RFI Afrique", lang: fr, url: "https://www.rfi.fr/fr/afrique/rss"}
+    - {label: "Jeune Afrique", lang: fr, url: "https://www.jeuneafrique.com/feed/"}
+    - {label: "BBC Swahili", lang: sw, url: "https://feeds.bbci.co.uk/swahili/rss.xml"}
+    - {label: "BBC Hausa", lang: ha, url: "https://feeds.bbci.co.uk/hausa/rss.xml"}
+    - {label: "BBC Turkce", lang: tr, url: "https://feeds.bbci.co.uk/turkce/rss.xml"}
+    - {label: "The New Humanitarian", lang: en, url: "https://www.thenewhumanitarian.org/rss/all.xml"}
+    - {label: "Bellingcat", lang: en, url: "https://www.bellingcat.com/feed/"}

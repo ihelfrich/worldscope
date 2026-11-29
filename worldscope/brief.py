@@ -61,6 +61,7 @@ from .sections.usgs_quakes import UsgsQuakesSection
 from .sections.sanctions import SanctionsSection
 from .sections.chinese_internal import ChineseInternalSection
 from .sections.foreign_news import ForeignNewsSection
+from .sections.theater_news import TheaterNewsSection
 from .sections.local_news import LocalNewsSection
 from .sections.markets_global import MarketsGlobalSection
 from .sections.paper_bet_placement import PaperBetPlacementSection
@@ -85,6 +86,7 @@ SECTION_REGISTRY = [
     StateNewsSection,
     LocalNewsSection,
     ForeignNewsSection,
+    TheaterNewsSection,
     ChineseInternalSection,
     RussianInternalSection,
     UkrainianInternalSection,

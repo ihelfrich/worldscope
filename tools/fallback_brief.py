@@ -40,7 +40,7 @@ MARKER = "<!-- worldscope:fallback-brief -->"
 # it, so a board-layout change can't break the fallback path.
 _DOMAINS = {
     "Conflict & security": ["conflict", "conflict_events", "acled", "ukraine_theater", "firms", "vip_flights"],
-    "Geopolitics": ["foreign_news", "people", "political_figures", "commentary",
+    "Geopolitics": ["foreign_news", "theater_news", "people", "political_figures", "commentary",
                     "gdelt_regions", "gdelt_gkg", "mediacloud", "wikidata_changes"],
     "Markets & macro": ["markets_global", "macro", "forecasts", "paper_bets", "markets",
                         "billionaires", "congressional_trades", "form4"],
@@ -55,7 +55,7 @@ _SEC_DOMAIN = {s: d for d, secs in _DOMAINS.items() for s in secs}
 # General news feeds say little about a story's domain; a claim that also
 # appears in a topical section (tech_news, ukraine_theater, usgs_quakes, ...)
 # belongs to that section's domain. Only all-general claims fall back to them.
-_GENERAL = {"foreign_news", "local_news", "state_news", "chinese_internal",
+_GENERAL = {"foreign_news", "theater_news", "local_news", "state_news", "chinese_internal",
             "russian_internal", "ukrainian_internal", "gdelt_regions", "gdelt_gkg",
             "mediacloud", "commentary"}
 
@@ -66,7 +66,7 @@ def domain_of(c) -> str | None:
     if specific:
         doms = [_SEC_DOMAIN[s] for s in specific]
         return max(sorted(set(doms)), key=doms.count)
-    if secs & {"foreign_news", "gdelt_regions", "gdelt_gkg", "mediacloud", "commentary"}:
+    if secs & {"foreign_news", "theater_news", "gdelt_regions", "gdelt_gkg", "mediacloud", "commentary"}:
         return "Geopolitics"
     if secs & {"chinese_internal", "russian_internal", "ukrainian_internal"}:
         return "State media"

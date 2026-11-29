@@ -30,7 +30,7 @@ DEFAULT_LAKE = REPO / "lake" / "db" / "worldscope.sqlite"
 SECTION_DOMAIN = {
     "conflict": "war", "acled": "war", "conflict_events": "war", "ukraine_theater": "war", "firms": "war",
     "vip_flights": "war",
-    "foreign_news": "geo", "people": "geo", "political_figures": "geo",
+    "foreign_news": "geo", "theater_news": "geo", "people": "geo", "political_figures": "geo",
     "commentary": "geo", "gdelt_regions": "geo", "gdelt_gkg": "geo", "mediacloud": "geo",
     "markets_global": "mkt", "macro": "mkt", "forecasts": "mkt", "paper_bets": "mkt",
     "markets": "mkt", "billionaires": "mkt", "congressional_trades": "mkt", "form4": "mkt",

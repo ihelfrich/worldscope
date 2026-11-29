@@ -170,3 +170,44 @@ def test_outbreaks_fails_loud_when_every_feed_is_down(monkeypatch):
     section = outbreaks.OutbreaksSection.__new__(outbreaks.OutbreaksSection)
     with pytest.raises(UpstreamHTTPError):
         section.pull()
+
+
+# ---- theater news ---------------------------------------------------------------
+
+def test_feed_registry_is_valid_and_points_at_real_theaters():
+    from worldscope.sections import theater_news
+    feeds = theater_news.load_feeds()
+    known = {t.id for t in theaters.load()} | {"global"}
+    assert len(feeds) >= 50
+    assert {f["theater"] for f in feeds} <= known
+    assert len({f["url"] for f in feeds}) == len(feeds)
+    assert all(f["url"].startswith("https://") and len(f["lang"]) in (2, 3) for f in feeds)
+    # the gaps the review named each have at least one outlet
+    assert {"sudan", "sahel", "horn", "great_lakes", "myanmar", "caucasus"} <= {
+        f["theater"] for f in feeds}
+
+
+def test_theater_news_keeps_recent_items_and_never_fakes_a_translation(monkeypatch):
+    from email.utils import formatdate
+    from worldscope.sections import theater_news
+    now = 1_795_000_000
+    feed_xml = (
+        "<?xml version='1.0'?><rss version='2.0'><channel><title>t</title>"
+        f"<item><title>Fresh</title><link>https://x.example/1</link><pubDate>{formatdate(now - 3600)}</pubDate></item>"
+        f"<item><title>Stale</title><link>https://x.example/2</link><pubDate>{formatdate(now - 9 * 86400)}</pubDate></item>"
+        "</channel></rss>").encode()
+    monkeypatch.setattr(theater_news.requests, "get", lambda *a, **k: _Resp(feed_xml))
+    feed = {"theater": "sudan", "label": "Example", "lang": "ar", "url": "https://x.example/rss"}
+    items, problem = theater_news.fetch_feed(feed, now=now)
+    assert problem is None and [it["title"] for it in items] == ["Fresh"]
+
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setattr(theater_news, "load_feeds", lambda: [feed])
+    monkeypatch.setattr(theater_news.time, "time", lambda: now)
+    section = theater_news.TheaterNewsSection.__new__(theater_news.TheaterNewsSection)
+    pulled = section.pull()
+    assert pulled[0]["untranslated"] is True and "title_en" not in pulled[0]
+
+    monkeypatch.setattr(theater_news.requests, "get", lambda *a, **k: _Resp(status=503))
+    with pytest.raises(UpstreamHTTPError):
+        section.pull()
