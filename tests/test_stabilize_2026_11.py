@@ -294,3 +294,39 @@ def test_long_lists_are_sent_in_batches(cache, fake_api):
     items = _items(tr.BATCH_SIZE + 5)
     assert tr.translate_item_titles(items, "ru", purpose="t") == tr.BATCH_SIZE + 5
     assert len(fake_api.calls) == 2
+
+
+# --------------------------------------------------------------------------- #
+# Leftovers closed on 2026-11-29
+# --------------------------------------------------------------------------- #
+
+def test_blank_garbage_and_far_future_record_dates_become_the_ingestion_day():
+    clean = lake_module.clean_record_date
+    assert clean("2026-11-28", "2026-11-29") == ("2026-11-28", {})
+    assert clean("2026-11-30T01:00:00Z", "2026-11-29") == ("2026-11-30T01:00:00Z", {})   # tomorrow, time zones
+    assert clean("", "2026-11-29") == ("2026-11-29", {"date_estimated": True})
+    assert clean(None, "2026-11-29")[0] == "2026-11-29"
+    assert clean("Mon, 5 Jan", "2026-11-29") == (
+        "2026-11-29", {"date_estimated": True, "record_date_original": "Mon, 5 Jan"})
+    assert clean("2027-12-22", "2026-11-29") == (
+        "2026-11-29", {"date_estimated": True, "record_date_original": "2027-12-22"})
+
+
+def test_two_clusters_with_the_same_leading_key_get_different_claim_ids():
+    from worldscope import claims as claims_module
+
+    def rec(n, section, text):
+        return {"id": f"r{n}", "section_id": section, "source_id": f"{section}:outlet{n}",
+                "original_text": text, "record_date": "2026-11-29", "original_url": f"https://x/{n}"}
+
+    records = [
+        rec(1, "foreign_news", "Israel Hezbollah exchange fire across Lebanon border"),
+        rec(2, "gdelt_regions", "Israel Hezbollah exchange fire near Lebanon border overnight"),
+        rec(3, "conflict", "Hezbollah and Israel exchange fire on the Lebanon border"),
+        rec(4, "foreign_news", "Israel Netanyahu coalition talks with Eisenkot collapse"),
+        rec(5, "gdelt_regions", "Israel coalition talks collapse as Netanyahu and Eisenkot split"),
+        rec(6, "commentary", "Netanyahu and Eisenkot coalition talks collapse in Israel"),
+    ]
+    built = claims_module.build_claims(records, today=date(2026, 11, 29))
+    keys = [c.key for c in built]
+    assert len(keys) == len(set(keys))
