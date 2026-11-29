@@ -175,6 +175,7 @@ def test_agenda_ranks_the_desks_own_commitments_first(tmp_path):
                  "n_sources INT, n_sections INT, last_seen TEXT)")
     conn.executemany("INSERT INTO claims VALUES (?,?,?,?,?,?,?)", [
         ("c1", "Houthi and Saudi accounts of the Jazan strike differ", "contradicted", 0, 6, 3, "2026-11-29T08:00:00Z"),
+        ("c4", "Singer's death reported, then denied by family", "contradicted", 0, 9, 4, "2026-11-29T08:00:00Z"),
         ("c2", "Lottery results for Sunday", "single_source", 1, 1, 1, "2026-11-29T08:00:00Z"),
         ("c3", "Old contradiction", "contradicted", 0, 4, 2, "2026-11-20T08:00:00Z")])
     conn.commit()

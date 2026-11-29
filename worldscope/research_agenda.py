@@ -121,8 +121,14 @@ def from_claims(today: date, db: Optional[Path] = None) -> list[dict]:
         else:
             prompt = (f"The claim engine flagged this for follow-up ({n_sources} sources, "
                       f"{n_sections} sections): {text}. Confirm or refute it from a primary source.")
+        theater = _theater_for_text(text or "")
+        # "Contradicted" is a denial-word match and fires on celebrity deaths
+        # and sport; it is only worth the desk's time inside a theater.
+        if theater == "global":
+            counts[kind] -= 1
+            continue
         out.append(_candidate(kind, 4 if kind == "contradicted_claim" else 9, text or "",
-                              prompt, theater=_theater_for_text(text or ""), ref=cid))
+                              prompt, theater=theater, ref=cid))
     return out
 
 
@@ -152,8 +158,11 @@ def from_threads(registry: dict, today: date, covered: set[str]) -> list[dict]:
                     "coverage still widening? State where this is heading and make a dated call.",
                     theater=theater, ref=thread["id"], evidence=evidence,
                     detail="outlets per day, last 7: " + ", ".join(map(str, series)))))
-    fresh.sort(key=lambda pair: -pair[0])
-    building.sort(key=lambda pair: -pair[0])
+    # Stories inside a theater first, then by breadth of coverage.
+    def order(pair):
+        return (pair[1]["theater"] == "global", -pair[0])
+    fresh.sort(key=order)
+    building.sort(key=order)
     return ([c for _, c in fresh[:PER_KIND["new_thread"]]]
             + [c for _, c in building[:PER_KIND["building_thread"]]])
 

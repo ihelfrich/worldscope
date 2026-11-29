@@ -32,8 +32,10 @@ MIN_BASELINE_DAYS = 7          # fewer days of history than this: no verdict
 INCIDENT_WINDOW_DAYS = 3
 FIRE_FLAG_RATIO, FIRE_FLAG_MIN = 2.0, 50
 INCIDENT_FLAG_RATIO, INCIDENT_FLAG_MIN = 2.0, 4
+# Sections that are a theater's own press, counted as local reporting there.
+LOCAL_SECTIONS = {"ukraine": ("ukrainian_internal",)}
 PRESS_SECTIONS = ("foreign_news", "gdelt_regions", "gdelt_gkg", "conflict",
-                  "russian_internal", "chinese_internal", "ukrainian_internal")
+                  "russian_internal", "chinese_internal")
 
 
 # --------------------------------------------------------------------------- #
@@ -185,6 +187,12 @@ def rollup(theater: Theater, day: date, root: Optional[Path] = None) -> dict:
                    untranslated=bool(_extra(rec).get("untranslated")))
              for rec in read_day("theater_news", day, root)
              if _extra(rec).get("theater") == theater.id and not _is_error(rec)]
+    for section in LOCAL_SECTIONS.get(theater.id, ()):
+        local += [_link(rec, outlet=_extra(rec).get("source_label"),
+                        lang=rec.get("original_lang") or "en",
+                        untranslated=(rec.get("original_lang") not in (None, "en")
+                                      and not _extra(rec).get("title_en")))
+                  for rec in read_day(section, day, root) if not _is_error(rec)]
     humanitarian = [_link(rec) for section in ("reliefweb", "outbreaks", "who_don")
                     for rec in read_day(section, day, root)
                     if not _is_error(rec) and theater.matches_text(rec.get("original_text") or "")]
