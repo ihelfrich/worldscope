@@ -412,6 +412,16 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
             conn = lake._ensure_open()
             sts = _st.build_stories(today=today, days=_st.DEFAULT_WINDOW_DAYS, conn=conn)
             _st.write_stories_artifact(today, sts)
+            # Give each story its thread: the identity that persists across
+            # days (story ids include the date). Never blocks the brief.
+            try:
+                from . import threads as _threads
+                result = _threads.update([st.to_dict() for st in sts], today)
+                print(f"[threads] {len(result['assignments'])} stories on "
+                      f"{len(result['registry']['threads'])} threads, "
+                      f"{len(result['new'])} new")
+            except Exception as exc:
+                print(f"[threads] skipped: {type(exc).__name__}: {exc}")
             panel = _st.render_stories_panel(sts)
             if panel:
                 sections_html.insert(0, panel)
@@ -429,6 +439,16 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         flagged = [t["id"] for t in summary["theaters"] if t["flags"]]
         print(f"[theaters] {len(summary['theaters'])} theaters, "
               f"{len(flagged)} flagged: {', '.join(flagged) or 'none'}")
+
+    def _stage_research() -> None:
+        # What the research desk should look at today (deterministic), and the
+        # public pages for its questions, forecasts, assessments and threads.
+        from . import research_agenda as _agenda, research_pages as _pages
+        agenda = _agenda.build(today, out_dir=out_dir)
+        stats = _pages.build(Path(out_dir), today)
+        print(f"[research] {len(agenda['candidates'])} candidates · "
+              f"{stats['live']} live questions · {stats['forecasts']} forecasts · "
+              f"{stats['threads']} threads")
 
     def _stage_site_builder() -> None:
         # Build per-section drill-down pages from the lake. Without this the
@@ -454,6 +474,7 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         # at the very top of the page — it is the front-page experience.
         ("stories", _stage_stories),
         ("theaters", _stage_theaters),
+        ("research", _stage_research),
         ("site-builder", _stage_site_builder),
     ):
         _run_stage(label, fn, stage_report)

@@ -126,8 +126,19 @@ def _clean_text(text: str) -> str:
     return _WS_RE.sub(" ", text).strip()
 
 
+# Sections whose titles are written by the adapter from a template ("Fire
+# cluster at 13.7, -1.6 (27 detections...)", "Air strike reported at ...").
+# Hundreds of rows share the same words, so text fusion merges them into one
+# giant "story" and reads their vocabulary as a surge. They are sensor layers:
+# counted and baselined per theater (theater_pages), not fused as text.
+TEMPLATED_SECTIONS = frozenset({"firms", "conflict_events"})
+
+
 def is_noise_record(rec: dict) -> bool:
-    """True for feed-failure stubs / scraper errors that must not be fused."""
+    """True for records that must not be fused as text: feed-failure stubs,
+    scraper errors, and rows of templated sensor sections."""
+    if (rec.get("section_id") or rec.get("section")) in TEMPLATED_SECTIONS:
+        return True
     if rec.get("_error") or (isinstance(rec.get("extra"), dict) and rec["extra"].get("_error")):
         return True
     blob = f"{rec.get('title') or ''} {rec.get('original_text') or ''}".lower()
