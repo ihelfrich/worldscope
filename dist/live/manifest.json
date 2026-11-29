@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T11:02:02Z",
- "generated_ts": 1795950122,
+ "generated_at": "2026-11-29T19:34:20Z",
+ "generated_ts": 1795980860,
  "days": 7,
  "network": true,
  "layers": [
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 92,
-   "freshest_ts": 1795941497,
-   "freshest_at": "2026-11-29T08:38:17Z",
+   "count": 94,
+   "freshest_ts": 1795971877,
+   "freshest_at": "2026-11-29T17:04:37Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,9 +31,9 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 641,
-   "freshest_ts": 1795885804,
-   "freshest_at": "2026-11-28T17:10:04Z",
+   "count": 649,
+   "freshest_ts": 1795910400,
+   "freshest_at": "2026-11-29T00:00:00Z",
    "inputs": [
     "lake:gdacs",
     "live:gdacs_rss",
@@ -64,8 +64,8 @@
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
    "count": 111,
-   "freshest_ts": 1795950122,
-   "freshest_at": "2026-11-29T11:02:02Z",
+   "freshest_ts": 1795980860,
+   "freshest_at": "2026-11-29T19:34:20Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -87,8 +87,8 @@
    "layer": "weather_alerts",
    "file": "layers/weather_alerts.geojson",
    "count": 11,
-   "freshest_ts": 1795945140,
-   "freshest_at": "2026-11-29T09:39:00Z",
+   "freshest_ts": 1795972500,
+   "freshest_at": "2026-11-29T17:15:00Z",
    "inputs": [
     "lake:weather",
     "live:nws_alerts"
@@ -99,8 +99,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1795950122,
-   "freshest_at": "2026-11-29T11:02:02Z",
+   "freshest_ts": 1795980860,
+   "freshest_at": "2026-11-29T19:34:20Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -168,7 +168,7 @@
    "name": "live:usgs",
    "layer": "quakes",
    "ok": true,
-   "count": 21,
+   "count": 17,
    "error": null,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
   },
@@ -176,7 +176,7 @@
    "name": "live:gdacs_rss",
    "layer": "gdacs",
    "ok": true,
-   "count": 165,
+   "count": 173,
    "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
@@ -193,7 +193,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=hezbollah&format=geojson&timespan=24h&maxpoints=250",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -270,8 +270,8 @@
  ],
  "counts": {
   "firms": 0,
-  "quakes": 92,
-  "gdacs": 641,
+  "quakes": 94,
+  "gdacs": 649,
   "conflict": 0,
   "ukraine": 111,
   "flights": 90,
