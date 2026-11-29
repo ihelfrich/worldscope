@@ -253,6 +253,7 @@ def _navbar(base: str = "") -> str:
       <a href="{base}research/">Research</a>
       <a href="{base}sections/">Sections</a>
       <a href="{base}briefings/">Archive</a>
+      <a href="{base}search/">Search</a>
     </nav>
     <div class="flex-1"></div>
     <a class="hidden lg:inline-block text-xs text-mist hover:text-white pl-4 ml-2 border-l border-white/20"
@@ -285,6 +286,7 @@ def _navbar(base: str = "") -> str:
       <li><a href="{base}research/" class="block py-1.5">Research</a></li>
       <li><a href="{base}sections/" class="block py-1.5">Sections</a></li>
       <li><a href="{base}briefings/" class="block py-1.5">Archive</a></li>
+      <li><a href="{base}search/" class="block py-1.5">Search</a></li>
       <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>
     </ul>
   </nav>

@@ -450,6 +450,12 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
               f"{stats['live']} live questions · {stats['forecasts']} forecasts · "
               f"{stats['threads']} threads")
 
+    def _stage_search() -> None:
+        # Client-side search over the last three weeks of headlines.
+        from .search_index import build as _search_build
+        manifest = _search_build(Path(out_dir), today)
+        print(f"[search] {manifest['total']} records over {len(manifest['days'])} days")
+
     def _stage_site_builder() -> None:
         # Build per-section drill-down pages from the lake. Without this the
         # public Pages site only shows the synthesized brief; the ~5,000 raw
@@ -475,6 +481,7 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         ("stories", _stage_stories),
         ("theaters", _stage_theaters),
         ("research", _stage_research),
+        ("search", _stage_search),
         ("site-builder", _stage_site_builder),
     ):
         _run_stage(label, fn, stage_report)
