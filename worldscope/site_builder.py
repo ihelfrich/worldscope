@@ -248,6 +248,7 @@ def _navbar(base: str = "") -> str:
     <a href="{base}index.html" class="ws-brand text-sm">WORLDSCOPE</a>
     <nav class="hidden lg:flex items-center gap-5 text-sm font-sans" aria-label="Primary">
       <a href="{base}index.html">Today</a>
+      <a href="{base}theaters/">Theaters</a>
       <a href="{base}sections/">Sections</a>
       <a href="{base}briefings/">Archive</a>
     </nav>
@@ -277,6 +278,7 @@ def _navbar(base: str = "") -> str:
        x-show="open" x-cloak x-transition>
     <ul class="flex flex-col px-5 py-3 gap-2 text-sm font-sans">
       <li><a href="{base}index.html" class="block py-1.5">Today</a></li>
+      <li><a href="{base}theaters/" class="block py-1.5">Theaters</a></li>
       <li><a href="{base}sections/" class="block py-1.5">Sections</a></li>
       <li><a href="{base}briefings/" class="block py-1.5">Archive</a></li>
       <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>

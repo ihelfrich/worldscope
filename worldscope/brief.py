@@ -421,6 +421,15 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         finally:
             lake.close()
 
+    def _stage_theaters() -> None:
+        # One page per theater from today's lake files, with each place's own
+        # 28-day baselines. Writes dist/theaters/.
+        from .theater_pages import build as _theaters_build
+        summary = _theaters_build(Path(out_dir), today)
+        flagged = [t["id"] for t in summary["theaters"] if t["flags"]]
+        print(f"[theaters] {len(summary['theaters'])} theaters, "
+              f"{len(flagged)} flagged: {', '.join(flagged) or 'none'}")
+
     def _stage_site_builder() -> None:
         # Build per-section drill-down pages from the lake. Without this the
         # public Pages site only shows the synthesized brief; the ~5,000 raw
@@ -444,6 +453,7 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         # Runs after the other panel stages so its insert(0) puts Top Stories
         # at the very top of the page — it is the front-page experience.
         ("stories", _stage_stories),
+        ("theaters", _stage_theaters),
         ("site-builder", _stage_site_builder),
     ):
         _run_stage(label, fn, stage_report)
