@@ -177,11 +177,11 @@ def test_consumer_recomputes_degradation_for_legacy_manifests():
     readiness = _readiness_module()
     manifest = {
         "data_date": "2026-09-05",
-        "source_health": {"source_dates": {"acled": "2026-06-02",
+        "source_health": {"source_dates": {"firms": "2026-06-02",
                                             "markets": "2026-09-05"}},
     }
     reasons = readiness.degraded_reasons(manifest)
-    assert "acled: last good data 2026-06-02 (95d old)" in reasons
+    assert "firms: last good data 2026-06-02 (95d old)" in reasons
     assert all(not r.startswith("markets") for r in reasons)
     assert readiness.degraded_reasons({"degradation": {"degraded_reasons": ["x"]}}) == ["x"]
 

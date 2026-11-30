@@ -25,6 +25,7 @@ from pathlib import Path
 import time
 from typing import Optional
 
+from . import llm
 from .bundle import make_bundle
 from .calendar import fetch_calendar, upcoming
 from .overview import build_overview
@@ -38,6 +39,7 @@ from .sections.epss import EpssSection
 from .sections.commentary import CommentarySection
 from .sections.tech_news import TechNewsSection
 from .sections.conflict import ConflictSection
+from .sections.conflict_events import ConflictEventsSection
 from .sections.congressional_trades import CongressionalTradesSection
 from .sections.courtlistener import CourtListenerSection
 from .sections.fec import FECSection
@@ -51,7 +53,7 @@ from .sections.macro import MacroSection
 from .sections.markets import MarketsSection
 from .sections.mediacloud import MediaCloudSection
 from .sections.people import PeopleSection
-from .sections.promed import PromedSection
+from .sections.outbreaks import OutbreaksSection
 from .sections.who_don import WhoDonSection
 from .sections.reliefweb import ReliefWebSection
 from .sections.gdacs import GdacsSection
@@ -59,6 +61,7 @@ from .sections.usgs_quakes import UsgsQuakesSection
 from .sections.sanctions import SanctionsSection
 from .sections.chinese_internal import ChineseInternalSection
 from .sections.foreign_news import ForeignNewsSection
+from .sections.theater_news import TheaterNewsSection
 from .sections.local_news import LocalNewsSection
 from .sections.markets_global import MarketsGlobalSection
 from .sections.paper_bet_placement import PaperBetPlacementSection
@@ -83,6 +86,7 @@ SECTION_REGISTRY = [
     StateNewsSection,
     LocalNewsSection,
     ForeignNewsSection,
+    TheaterNewsSection,
     ChineseInternalSection,
     RussianInternalSection,
     UkrainianInternalSection,
@@ -105,9 +109,10 @@ SECTION_REGISTRY = [
     MediaCloudSection,
     ConflictSection,
     AcledSection,
+    ConflictEventsSection,
     FirmsSection,
     VipFlightsSection,
-    PromedSection,
+    OutbreaksSection,
     WhoDonSection,
     CisaKevSection,
     EpssSection,
@@ -407,6 +412,16 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
             conn = lake._ensure_open()
             sts = _st.build_stories(today=today, days=_st.DEFAULT_WINDOW_DAYS, conn=conn)
             _st.write_stories_artifact(today, sts)
+            # Give each story its thread: the identity that persists across
+            # days (story ids include the date). Never blocks the brief.
+            try:
+                from . import threads as _threads
+                result = _threads.update([st.to_dict() for st in sts], today)
+                print(f"[threads] {len(result['assignments'])} stories on "
+                      f"{len(result['registry']['threads'])} threads, "
+                      f"{len(result['new'])} new")
+            except Exception as exc:
+                print(f"[threads] skipped: {type(exc).__name__}: {exc}")
             panel = _st.render_stories_panel(sts)
             if panel:
                 sections_html.insert(0, panel)
@@ -415,6 +430,31 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
                   f"{multi} multi-language")
         finally:
             lake.close()
+
+    def _stage_theaters() -> None:
+        # One page per theater from today's lake files, with each place's own
+        # 28-day baselines. Writes dist/theaters/.
+        from .theater_pages import build as _theaters_build
+        summary = _theaters_build(Path(out_dir), today)
+        flagged = [t["id"] for t in summary["theaters"] if t["flags"]]
+        print(f"[theaters] {len(summary['theaters'])} theaters, "
+              f"{len(flagged)} flagged: {', '.join(flagged) or 'none'}")
+
+    def _stage_research() -> None:
+        # What the research desk should look at today (deterministic), and the
+        # public pages for its questions, forecasts, assessments and threads.
+        from . import research_agenda as _agenda, research_pages as _pages
+        agenda = _agenda.build(today, out_dir=out_dir)
+        stats = _pages.build(Path(out_dir), today)
+        print(f"[research] {len(agenda['candidates'])} candidates · "
+              f"{stats['live']} live questions · {stats['forecasts']} forecasts · "
+              f"{stats['threads']} threads")
+
+    def _stage_search() -> None:
+        # Client-side search over the last three weeks of headlines.
+        from .search_index import build as _search_build
+        manifest = _search_build(Path(out_dir), today)
+        print(f"[search] {manifest['total']} records over {len(manifest['days'])} days")
 
     def _stage_site_builder() -> None:
         # Build per-section drill-down pages from the lake. Without this the
@@ -439,6 +479,9 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         # Runs after the other panel stages so its insert(0) puts Top Stories
         # at the very top of the page — it is the front-page experience.
         ("stories", _stage_stories),
+        ("theaters", _stage_theaters),
+        ("research", _stage_research),
+        ("search", _stage_search),
         ("site-builder", _stage_site_builder),
     ):
         _run_stage(label, fn, stage_report)
@@ -466,6 +509,8 @@ def run(section_ids: list[str] | None = None, *, out_dir: Path | str = "dist") -
         },
         "failed_required_stages": failed_required,
         "ok": not failed_required,
+        # What this run spent on model calls, by purpose.
+        "llm_usage": llm.usage_summary(),
     }
     report_path = out_dir / "run_report.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)

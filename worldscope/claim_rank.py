@@ -23,7 +23,7 @@ NON_REPORTING = {"paper_bets", "forecasts", "political_figures", "congressional_
 # Structured feeds whose rows cluster by shape, not by story (unrelated quakes
 # merge into one "claim"): fine for domain lines, never a lead story.
 STRUCTURED = {"usgs_quakes", "weather", "gdacs", "markets", "markets_global", "macro",
-              "firms", "cisa_kev", "epss"}
+              "firms", "cisa_kev", "epss", "conflict_events"}
 LOCAL = {"local_news", "state_news"}
 ROUNDUP = re.compile(
     r"\b(morning brief|evening brief|news ?brief|live updates?|live blog|newsletter|"

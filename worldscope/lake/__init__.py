@@ -44,7 +44,7 @@ import json
 import sqlite3
 from contextlib import contextmanager
 from dataclasses import dataclass, field
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable, Optional
 
@@ -562,6 +562,10 @@ class Lake:
         forward on every upsert."""
         conn = self._ensure_open()
         now = _utcnow()
+        record_date, date_note = clean_record_date(record_date, now[:10])
+        if date_note:
+            extra = dict(extra or {})
+            extra.update(date_note)
         conn.execute(
             """
             INSERT INTO records
@@ -875,6 +879,26 @@ class Lake:
 # --------------------------------------------------------------------- #
 # helpers
 # --------------------------------------------------------------------- #
+
+def clean_record_date(value: Optional[str], today: str) -> tuple[str, dict]:
+    """A usable record date, plus a note when the given one was not.
+
+    Feeds hand over blank dates, garbage, and dates far in the future (an
+    event's date rather than the article's). Stored as they came, 282 rows
+    had no date and 24 were dated up to 2027, so "newest record" and every
+    per-day count were wrong. A bad date becomes the ingestion day and the
+    original is kept in ``extra`` so nothing is hidden.
+    """
+    raw = (value or "").strip()
+    day = raw[:10]
+    try:
+        date.fromisoformat(day)
+    except ValueError:
+        return today, {"date_estimated": True, **({"record_date_original": raw[:40]} if raw else {})}
+    if day > (date.fromisoformat(today) + timedelta(days=1)).isoformat():
+        return today, {"date_estimated": True, "record_date_original": raw[:40]}
+    return raw, {}
+
 
 def _utcnow() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

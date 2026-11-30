@@ -131,7 +131,7 @@ def test_appname_comes_from_env(monkeypatch, tmp_path):
 def test_unapproved_appname_is_an_auth_error(monkeypatch, tmp_path):
     monkeypatch.setattr(reliefweb.requests, "get", lambda *a, **k: FakeResp(403, UNAPPROVED))
     with pytest.raises(UpstreamAuthError) as ei:
-        _section(tmp_path).pull()
+        _section(tmp_path)._pull_api()
     msg = str(ei.value)
     assert "approved appname" in msg and "RELIEFWEB_APPNAME" in msg
 
@@ -139,7 +139,7 @@ def test_unapproved_appname_is_an_auth_error(monkeypatch, tmp_path):
 def test_other_4xx_is_http_error_with_upstream_message(monkeypatch, tmp_path):
     monkeypatch.setattr(reliefweb.requests, "get", lambda *a, **k: FakeResp(410, V1_GONE))
     with pytest.raises(UpstreamHTTPError) as ei:
-        _section(tmp_path).pull()
+        _section(tmp_path)._pull_api()
     assert "decommissioned" in str(ei.value)
 
 
@@ -153,7 +153,7 @@ def test_retries_429_and_5xx_then_succeeds(monkeypatch, tmp_path):
 def test_persistent_5xx_raises(monkeypatch, tmp_path):
     monkeypatch.setattr(reliefweb.requests, "get", lambda *a, **k: FakeResp(502, {"status": 502}))
     with pytest.raises(UpstreamHTTPError):
-        _section(tmp_path).pull()
+        _section(tmp_path)._pull_api()
 
 
 def test_network_error_raises(monkeypatch, tmp_path):
@@ -170,4 +170,38 @@ def test_non_json_and_bad_envelope_are_parse_errors(monkeypatch, tmp_path):
         _section(tmp_path).pull()
     monkeypatch.setattr(reliefweb.requests, "get", lambda *a, **k: FakeResp(200, {"data": "nope"}))
     with pytest.raises(UpstreamParseError):
+        _section(tmp_path).pull()
+
+
+RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>ReliefWeb</title>
+<item><title>Sudan: Flash update on El Fasher</title>
+<link>https://reliefweb.int/report/sudan/flash-update-el-fasher</link>
+<pubDate>Sun, 29 Nov 2026 10:39:16 +0000</pubDate>
+<category>Sudan</category><category>OCHA</category></item>
+</channel></rss>"""
+
+
+class _RssResp:
+    status_code = 200
+    content = RSS
+
+    def raise_for_status(self):
+        pass
+
+
+def test_rejected_appname_falls_back_to_the_public_feeds(monkeypatch, tmp_path):
+    def fake_get(url, **kwargs):
+        return FakeResp(403, UNAPPROVED) if url == reliefweb.API else _RssResp()
+    monkeypatch.setattr(reliefweb.requests, "get", fake_get)
+    items = _section(tmp_path).pull()
+    assert {it["country"] for it in items} == {"Sudan"}
+    assert items[0]["url"] == "https://reliefweb.int/report/sudan/flash-update-el-fasher"
+    assert items[0]["date"] == "2026-11-29"
+
+
+def test_api_and_feeds_both_down_still_fails_loud(monkeypatch, tmp_path):
+    def boom(*a, **k):
+        raise requests.ConnectionError("down")
+    monkeypatch.setattr(reliefweb.requests, "get", boom)
+    with pytest.raises(UpstreamHTTPError):
         _section(tmp_path).pull()

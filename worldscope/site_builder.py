@@ -53,6 +53,7 @@ PRETTY_NAMES = {
     "firms": "NASA FIRMS Fires",
     "forecasts": "Prediction Markets",
     "foreign_news": "Foreign News",
+    "theater_news": "Local Reporting by Theater",
     "form4": "SEC Form 4 Insider Trades",
     "gdacs": "GDACS Disaster Alerts",
     "local_news": "Local News",
@@ -65,6 +66,8 @@ PRETTY_NAMES = {
     "people": "People Watch",
     "political_figures": "Political Figures",
     "promed": "ProMED Outbreaks",
+    "outbreaks": "Disease Outbreaks",
+    "conflict_events": "Conflict Incidents by Theater",
     "reliefweb": "ReliefWeb",
     "russian_internal": "Russian Press",
     "sanctions": "Sanctions",
@@ -109,6 +112,8 @@ SECTION_DESCRIPTIONS = {
     "firms": "NASA FIRMS thermal anomaly detections",
     "vip_flights": "Government aircraft tracking (ADS-B)",
     "promed": "ProMED disease outbreak reports",
+    "outbreaks": "ECDC, Africa CDC, PAHO, CIDRAP and Outbreak News Today",
+    "conflict_events": "GDELT Events 2.0, machine-coded conflict incidents (not verified)",
     "cisa_kev": "CISA Known Exploited Vulnerabilities catalog",
     "wikidata_changes": "Wikidata edits for tracked entities",
     "reliefweb": "ReliefWeb humanitarian situation reports",
@@ -118,6 +123,7 @@ SECTION_DESCRIPTIONS = {
     "state_news": "67 feeds across 50 US states + DC",
     "state_bills": "OpenStates state legislation aggregator",
     "local_news": "St. Louis + Atlanta hyperlocal",
+    "theater_news": "60 local and regional outlets across 14 theaters, 14 languages",
     "foreign_news": "37 countries, multi-tier foreign-language and English-language",
     "chinese_internal": "Chinese-language domestic press with Claude translation",
     "russian_internal": "Russian-language press: state + business + in-exile",
@@ -242,8 +248,12 @@ def _navbar(base: str = "") -> str:
     <a href="{base}index.html" class="ws-brand text-sm">WORLDSCOPE</a>
     <nav class="hidden lg:flex items-center gap-5 text-sm font-sans" aria-label="Primary">
       <a href="{base}index.html">Today</a>
+      <a href="{base}theaters/">Theaters</a>
+      <a href="{base}threads/">Threads</a>
+      <a href="{base}research/">Research</a>
       <a href="{base}sections/">Sections</a>
       <a href="{base}briefings/">Archive</a>
+      <a href="{base}search/">Search</a>
     </nav>
     <div class="flex-1"></div>
     <a class="hidden lg:inline-block text-xs text-mist hover:text-white pl-4 ml-2 border-l border-white/20"
@@ -271,8 +281,12 @@ def _navbar(base: str = "") -> str:
        x-show="open" x-cloak x-transition>
     <ul class="flex flex-col px-5 py-3 gap-2 text-sm font-sans">
       <li><a href="{base}index.html" class="block py-1.5">Today</a></li>
+      <li><a href="{base}theaters/" class="block py-1.5">Theaters</a></li>
+      <li><a href="{base}threads/" class="block py-1.5">Threads</a></li>
+      <li><a href="{base}research/" class="block py-1.5">Research</a></li>
       <li><a href="{base}sections/" class="block py-1.5">Sections</a></li>
       <li><a href="{base}briefings/" class="block py-1.5">Archive</a></li>
+      <li><a href="{base}search/" class="block py-1.5">Search</a></li>
       <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>
     </ul>
   </nav>

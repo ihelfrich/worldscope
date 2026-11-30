@@ -19,7 +19,9 @@ DEFAULT_MAX_AGE_HOURS = 6
 # blocks readiness (the bundle is still real), but it must be named so the
 # consumer can say so in the brief instead of calling it a quiet day.
 REQUIRED_SOURCES = frozenset({
-    "acled", "cisa_kev", "conflict", "federal_register", "firms", "forecasts",
+    # conflict_events (keyless) is required; acled is preferred when its
+    # credentials work but an account outage must not degrade every day.
+    "cisa_kev", "conflict", "conflict_events", "federal_register", "firms", "forecasts",
     "gdacs", "gdelt_gkg", "macro", "markets", "political_figures", "reliefweb",
     "ukraine_theater", "usgs_quakes",
 })

@@ -31,7 +31,8 @@ from typing import Any
 
 import requests
 
-from . import MissingCredential, Section, UpstreamAuthError, UpstreamHTTPError
+from . import Section, UpstreamAuthError, UpstreamHTTPError
+from .. import theaters
 
 # Bounding boxes: (name, west, south, east, north). FIRMS expects
 # west,south,east,north as the area string.
@@ -53,7 +54,41 @@ ZONES: list[tuple[str, float, float, float, float]] = [
 
 ENDPOINT = "https://firms.modaps.eosdis.nasa.gov/api/area/csv"
 SOURCE = "VIIRS_SNPP_NRT"  # VIIRS S-NPP near-real-time; 375m pixels
-UA = "worldscope/0.1 (contact: ianthelfrich@gmail.com)"
+
+# Public, keyless, whole-world last-24h files (one per satellite).
+PUBLIC_BASE = "https://firms.modaps.eosdis.nasa.gov/data/active_fire"
+PUBLIC_FILES = (
+    "noaa-20-viirs-c2/csv/J1_VIIRS_C2_Global_24h.csv",
+    "noaa-21-viirs-c2/csv/J2_VIIRS_C2_Global_24h.csv",
+    "suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Global_24h.csv",
+)
+PUBLIC_UA = "worldscope/0.1 (+https://github.com/ihelfrich/worldscope)"
+INFRASTRUCTURE_ZONES = {"Russian refineries (west of Urals)", "Strait of Hormuz",
+                        "Iran oil terminals (south)"}
+CLUSTER_DEG = 0.05        # ~5 km
+CLUSTERS_PER_ZONE = 25
+
+
+def zone_for(lat: float, lon: float) -> str | None:
+    """The named zone a detection falls in.
+
+    Infrastructure boxes first (a refinery fire should not be counted as
+    theater burning), then the theater, then the remaining boxes above.
+    """
+    def boxed(names):
+        for name, west, south, east, north in ZONES:
+            if name in names and south <= lat <= north and west <= lon <= east:
+                return name
+        return None
+
+    hit = boxed(INFRASTRUCTURE_ZONES)
+    if hit:
+        return hit
+    theater = theaters.locate(lat, lon)
+    if theater:
+        return theater.name
+    return boxed({name for name, *_ in ZONES} - INFRASTRUCTURE_ZONES)
+UA = "worldscope/0.1 (+https://github.com/ihelfrich/worldscope)"
 
 
 class FirmsSection(Section):
@@ -73,7 +108,120 @@ class FirmsSection(Section):
     def pull(self) -> list[dict]:
         key = os.environ.get("FIRMS_MAP_KEY")
         if not key:
-            raise MissingCredential("FIRMS_MAP_KEY is not set")
+            return self._pull_public()
+        try:
+            return self._pull_keyed(key)
+        except (UpstreamAuthError, UpstreamHTTPError) as exc:
+            print(f"[firms] keyed API failed ({exc}); using the public 24h files")
+            return self._pull_public()
+
+    # ---- public files: no key ------------------------------------------------
+
+    def _pull_public(self) -> list[dict]:
+        """Global last-24h detections from NASA's public CSV files.
+
+        Whole-world files, so every theater is covered, not only the boxes
+        above. Detections are merged into ~5 km clusters and the strongest
+        clusters per zone are kept, with one summary item per zone carrying the
+        day's totals for baselining.
+        """
+        clusters: dict[tuple[str, int, int], dict] = {}
+        totals: dict[str, dict] = {}
+        answered, problems = 0, []
+        for name in PUBLIC_FILES:
+            try:
+                resp = requests.get(f"{PUBLIC_BASE}/{name}", headers={"User-Agent": PUBLIC_UA},
+                                    timeout=60)
+            except requests.RequestException as exc:
+                problems.append(f"{name}: {str(exc)[:80]}")
+                continue
+            text = resp.text if resp.status_code == 200 else ""
+            if "latitude" not in text[:200].lower():
+                problems.append(f"{name}: HTTP {resp.status_code}")
+                continue
+            rows = 0
+            for row in csv.DictReader(io.StringIO(text)):
+                rows += 1
+                conf = (row.get("confidence") or "").strip().lower()
+                if conf and conf not in self.MIN_CONFIDENCE:
+                    continue
+                try:
+                    lat, lon = float(row["latitude"]), float(row["longitude"])
+                    frp = float(row.get("frp") or 0)
+                except (KeyError, ValueError):
+                    continue
+                zone = zone_for(lat, lon)
+                if zone is None:
+                    continue
+                total = totals.setdefault(zone, {"detections": 0, "frp": 0.0})
+                total["detections"] += 1
+                total["frp"] += frp
+                cell = (zone, round(lat / CLUSTER_DEG), round(lon / CLUSTER_DEG))
+                cluster = clusters.get(cell)
+                if cluster is None:
+                    cluster = clusters[cell] = {
+                        "zone": zone, "lat": lat, "lon": lon, "frp": 0.0, "peak": 0.0,
+                        "detections": 0, "satellites": set(),
+                        "acq_date": row.get("acq_date", ""), "acq_time": row.get("acq_time", "")}
+                cluster["detections"] += 1
+                cluster["frp"] += frp
+                cluster["satellites"].add(row.get("satellite", ""))
+                if frp > cluster["peak"]:
+                    cluster.update(peak=frp, lat=lat, lon=lon,
+                                   acq_date=row.get("acq_date", ""),
+                                   acq_time=row.get("acq_time", ""))
+            # S-NPP's public file has been header-only since late 2026; an
+            # empty file is not an answer about fires.
+            if rows:
+                answered += 1
+            else:
+                problems.append(f"{name}: no rows")
+        if answered == 0:
+            raise UpstreamHTTPError(
+                f"FIRMS public files unavailable ({problems[0] if problems else 'no files'})")
+
+        items: list[dict] = []
+        day = datetime.now(timezone.utc).date().isoformat()
+        for zone, total in sorted(totals.items()):
+            items.append({
+                "id": f"firms-zone-{zone}-{day}",
+                "date": day,
+                "title": (f"[{zone}] {total['detections']} VIIRS fire detections in 24h "
+                          f"(total FRP {total['frp']:.0f} MW)"),
+                "url": "https://firms.modaps.eosdis.nasa.gov/map/",
+                "summary": "Zone total for baselining; nominal- and high-confidence detections.",
+                "zone": zone, "zone_summary": True,
+                "detections": total["detections"], "frp": round(total["frp"], 1),
+            })
+        per_zone: dict[str, list[dict]] = {}
+        for cluster in clusters.values():
+            per_zone.setdefault(cluster["zone"], []).append(cluster)
+        for zone, group in per_zone.items():
+            group.sort(key=lambda c: c["frp"], reverse=True)
+            for c in group[:CLUSTERS_PER_ZONE]:
+                lat, lon = c["lat"], c["lon"]
+                sats = "/".join(sorted(s for s in c["satellites"] if s))
+                items.append({
+                    "id": f"firms-{zone}-{c['acq_date']}-{lat:.2f}-{lon:.2f}",
+                    "date": c["acq_date"] or day,
+                    "title": (f"[{zone}] Fire cluster at {lat:.3f}, {lon:.3f} "
+                              f"({c['detections']} detections, FRP {c['frp']:.0f} MW)"),
+                    "url": f"https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@{lon:.3f},{lat:.3f},9z",
+                    "summary": f"sat {sats} · peak {c['peak']:.0f} MW · acquired {c['acq_date']} {c['acq_time']}Z",
+                    "zone": zone,
+                    "latitude": lat,
+                    "longitude": lon,
+                    "frp": round(c["frp"], 1),
+                    "confidence": "nominal+",
+                    "satellite": sats,
+                    "detections": c["detections"],
+                    "acq_datetime": f"{c['acq_date']}T{c['acq_time']}Z",
+                })
+        return items
+
+    # ---- keyed area API --------------------------------------------------------
+
+    def _pull_keyed(self, key: str) -> list[dict]:
         items: list[dict] = []
         answered, problems = 0, []
         for zone, w, s, e, n in ZONES:

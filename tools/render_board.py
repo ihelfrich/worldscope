@@ -87,15 +87,15 @@ OUT = REPO / "dist" / "mockups" / "next" / "board.html"
 # more saturated than the reasoned palette — the user asked for "more alive".
 DOMAINS = {
     "war":    ("Conflict & security", "#C0392B",
-               ["conflict", "acled", "ukraine_theater", "firms", "vip_flights"]),
+               ["conflict", "conflict_events", "acled", "ukraine_theater", "firms", "vip_flights"]),
     "geo":    ("Geopolitics", "#2C6FA6",
-               ["foreign_news", "people", "political_figures", "commentary",
+               ["foreign_news", "theater_news", "people", "political_figures", "commentary",
                 "gdelt_regions", "gdelt_gkg", "mediacloud"]),
     "mkt":    ("Markets & macro", "#1E8A4C",
                ["markets_global", "macro", "forecasts", "paper_bets",
                 "billionaires", "congressional_trades", "form4"]),
     "cyber":  ("Cyber", "#7B3FBF", ["cisa_kev", "epss"]),
-    "health": ("Health & humanitarian", "#C77800", ["who_don", "reliefweb", "promed"]),
+    "health": ("Health & humanitarian", "#C77800", ["who_don", "reliefweb", "outbreaks", "promed"]),
     "earth":  ("Earth & disaster", "#0F8B7E", ["usgs_quakes", "weather", "gdacs"]),
     "usgov":  ("US governance", "#6B5B4A",
                ["federal_register", "state_bills", "state_news", "local_news",
@@ -238,7 +238,11 @@ def _nav(today: date, asset_base: str) -> str:
     links.append(f"<a href='{asset_base}briefings/'>Archive</a>")
     if any((REPO / "weekly_briefings").glob("*.md")):
         links.append(f"<a href='{asset_base}weekly_briefings/'>Weekly</a>")
+    links.append(f"<a href='{asset_base}theaters/'>Theaters</a>")
+    links.append(f"<a href='{asset_base}threads/'>Threads</a>")
+    links.append(f"<a href='{asset_base}research/'>Research</a>")
     links.append(f"<a href='{asset_base}sections/'>Sections</a>")
+    links.append(f"<a href='{asset_base}search/'>Search</a>")
     return "".join(links)
 
 

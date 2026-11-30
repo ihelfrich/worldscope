@@ -22,6 +22,10 @@ Built by Dr. Ian Helfrich.
 | Dated bundle for downstream composition | same | `dist/zips/<date>.zip` + `dist/status/daily/<date>.json` |
 | Long-form desk-officer brief | Claude Code Routine ([spec](docs/ROUTINE-desk-officer.md)) | `briefings/<date>.md` → `dist/briefings/<date>.html` |
 | Automated edition (when no composed brief exists) | `fallback-brief.yml` → `tools/fallback_brief.py` | same path, marked `<!-- worldscope:fallback-brief -->` |
+| Theater pages (14 theaters, map + 28-day baselines) | `theaters` stage → `worldscope/theater_pages.py` | `dist/theaters/` |
+| Research desk (questions, forecasts, assessments, track record) | `research` stage + routine ([spec](docs/ROUTINE-research-desk.md)) | `research/` → `dist/research/` |
+| Story threads across days | `stories` stage → `worldscope/threads.py` | `dist/threads/` |
+| Search over three weeks of headlines | `search` stage → `worldscope/search_index.py` | `dist/search/` |
 | Situation Board (homepage) + evidence board | `tools/render_board.py`, `tools/render_reasoned.py` | `dist/index.html` |
 | Ukraine theater maps | `ukraine-hourly.yml` | `briefings/<date>-ukraine_*.png` |
 | God's-eye live map | `live-map.yml` | `dist/live/` |
@@ -31,12 +35,15 @@ Built by Dr. Ian Helfrich.
 
 Government and filings: Federal Register, Congress/OpenStates, FEC, SEC Form
 4, CourtListener, CISA KEV, EPSS, OFAC/EU/UK sanctions, USAspending.
-Conflict and hazards: ACLED, GDELT (DOC, GKG, GEO), NASA FIRMS, USGS, GDACS,
-ReliefWeb, WHO DON, NWS/SPC/NHC, DeepStateMap and alerts.in.ua for Ukraine.
+Conflict and hazards: GDELT event files (keyless conflict incidents by
+theater), ACLED when its credentials work, GDELT (DOC, GKG, GEO), NASA FIRMS
+(keyless global files or the keyed API), USGS, GDACS, ReliefWeb (API or RSS),
+WHO DON, ECDC, Africa CDC, PAHO, CIDRAP, NWS/SPC/NHC, DeepStateMap and alerts.in.ua for Ukraine.
 Markets and macro: FRED, Finnhub, Stooq, CoinGecko, open.er-api. Prediction
-markets: Polymarket, Kalshi, Manifold. Press: ~300 RSS feeds across US
-state/local, foreign, Chinese, Russian and Ukrainian outlets (Haiku
-translation), MediaCloud, Substack commentary. People: Wikidata changes,
+markets: Polymarket, Kalshi, Manifold. Press: ~290 RSS feeds across US
+state/local, foreign, Chinese, Russian and Ukrainian outlets, plus 60 local
+and regional outlets by theater in 14 languages (`feeds.yaml`; translated
+when a Claude credential is set, otherwise kept in the original and marked), MediaCloud, Substack commentary. People: Wikidata changes,
 OpenSky VIP flights, Forbes, a local OpenSanctions PEP corpus.
 
 GDELT is read from its bulk 15-minute GKG files (`worldscope/lib/gdelt_files.py`),

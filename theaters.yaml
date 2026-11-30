@@ -1,0 +1,112 @@
+# Theaters: the places this service watches as places, not as keyword filters.
+#
+# bbox      west, south, east, north. Point data (conflict incidents, fire
+#           detections) belongs to a theater when it falls inside.
+# countries FIPS 10-4 codes, as GDELT uses them. Used for country-tagged
+#           records and for the per-theater news view.
+# capitals  Cities where machine-coded events pile up because a government is
+#           named, not because fighting happened there. Only strikes and
+#           bombings are kept at these places.
+# keywords  Lower-case terms matched against headlines for the news view.
+#
+# watchareas.yaml stays as it is: watch areas are topics (sanctions, tariffs,
+# export controls); theaters are geography.
+
+theaters:
+  - id: ukraine
+    name: Ukraine and the Russian border regions
+    bbox: [22.0, 44.0, 41.5, 53.5]
+    countries: [UP]
+    capitals: [Kiev, Kyiv, Moscow]
+    keywords: [ukraine, kyiv, kharkiv, donetsk, zaporizhzhia, odesa, crimea, kursk, belgorod, zelensky]
+
+  - id: levant
+    name: Israel, Gaza, the West Bank, Lebanon and Syria
+    bbox: [34.0, 29.4, 42.5, 37.5]
+    countries: [IS, GZ, WE, LE, SY]
+    capitals: [Jerusalem, Tel Aviv, Beirut, Damascus]
+    keywords: [gaza, israel, west bank, hezbollah, lebanon, hamas, idf, syria, damascus, golan]
+
+  - id: iran_gulf
+    name: Iran, Iraq and the Gulf
+    bbox: [38.5, 23.5, 63.5, 40.0]
+    countries: [IR, IZ, KU, BA, QA, AE]
+    capitals: [Tehran, Baghdad, Riyadh]
+    keywords: [iran, tehran, iraq, baghdad, hormuz, irgc, kurdistan, basra]
+
+  - id: red_sea
+    name: Yemen, the Red Sea and the Bab-el-Mandeb
+    bbox: [36.0, 11.0, 54.5, 22.5]
+    countries: [YM]
+    capitals: [Sanaa, Sana'a, Riyadh, Mecca]
+    keywords: [yemen, houthi, red sea, bab-el-mandeb, hodeidah, sanaa, aden]
+
+  - id: sudan
+    name: Sudan and South Sudan
+    bbox: [21.5, 3.0, 39.0, 22.5]
+    countries: [SU, OD]
+    capitals: [Khartoum, Juba]
+    keywords: [sudan, darfur, khartoum, el fasher, rsf, rapid support forces, kordofan, juba]
+
+  - id: sahel
+    name: Mali, Burkina Faso, Niger, northern Nigeria and Chad
+    bbox: [-12.5, 9.0, 24.0, 23.5]
+    countries: [ML, UV, NG, NI, CD]
+    capitals: [Bamako, Ouagadougou, Niamey, Abuja, N'Djamena]
+    keywords: [sahel, mali, burkina faso, niger, jnim, iswap, boko haram, borno, chad, bamako]
+
+  - id: horn
+    name: Ethiopia, Somalia, Eritrea and Kenya
+    bbox: [33.0, -4.8, 51.5, 18.0]
+    countries: [ET, SO, ER, KE, DJ]
+    capitals: [Addis Ababa, Mogadishu, Nairobi, Asmara]
+    keywords: [ethiopia, somalia, al-shabaab, tigray, amhara, eritrea, mogadishu, somaliland]
+
+  - id: great_lakes
+    name: Eastern DRC, Rwanda, Burundi and Uganda
+    bbox: [26.5, -9.0, 35.0, 4.5]
+    countries: [CG, RW, BY, UG]
+    capitals: [Kinshasa, Kigali, Kampala, Bujumbura]
+    keywords: [congo, drc, goma, m23, kivu, ituri, rwanda, burundi, bukavu]
+
+  - id: myanmar
+    name: Myanmar and its borders
+    bbox: [92.0, 9.5, 101.5, 28.6]
+    countries: [BM]
+    capitals: [Naypyidaw, Nay Pyi Taw, Rangoon, Yangon]
+    keywords: [myanmar, burma, rohingya, rakhine, junta, arakan army, shan state, sagaing]
+
+  - id: taiwan_scs
+    name: Taiwan Strait and the South China Sea
+    bbox: [105.0, 4.0, 126.0, 27.0]
+    countries: [TW, RP, VM]
+    capitals: [Taipei, Manila, Hanoi, Beijing]
+    keywords: [taiwan, taipei, south china sea, scarborough, spratly, pla, second thomas shoal, philippines coast guard]
+
+  - id: korea
+    name: Korean peninsula
+    bbox: [124.0, 33.0, 131.0, 43.1]
+    countries: [KN, KS]
+    capitals: [Seoul, Pyongyang]
+    keywords: [north korea, pyongyang, kim jong un, dmz, south korea, icbm]
+
+  - id: south_asia
+    name: Afghanistan, Pakistan and Kashmir
+    bbox: [60.5, 23.5, 80.5, 38.5]
+    countries: [AF, PK]
+    capitals: [Kabul, Islamabad, New Delhi, Delhi]
+    keywords: [afghanistan, taliban, pakistan, balochistan, khyber pakhtunkhwa, kashmir, ttp, line of control]
+
+  - id: caucasus
+    name: Armenia, Azerbaijan and Georgia
+    bbox: [39.5, 38.3, 50.7, 43.7]
+    countries: [AM, AJ, GG]
+    capitals: [Yerevan, Baku, Tbilisi]
+    keywords: [armenia, azerbaijan, georgia tbilisi, nagorno-karabakh, zangezur, abkhazia, south ossetia]
+
+  - id: caribbean_andes
+    name: Venezuela, Colombia, Ecuador and Haiti
+    bbox: [-82.0, -5.1, -59.5, 20.2]
+    countries: [VE, CO, EC, HA]
+    capitals: [Caracas, Bogota, Bogotá, Quito, Port-au-Prince]
+    keywords: [venezuela, maduro, haiti, port-au-prince, colombia eln, farc dissidents, ecuador gangs, essequibo]

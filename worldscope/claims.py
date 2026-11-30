@@ -62,7 +62,7 @@ SECTION_ROLE: dict[str, str] = {
     "markets": "market", "markets_global": "market", "paper_bets": "market",
     "paper_bet_placement": "market", "forecasts": "market",
     # physical-world / OSINT sensors
-    "conflict": "osint", "acled": "osint", "firms": "osint",
+    "conflict": "osint", "acled": "osint", "conflict_events": "osint", "firms": "osint",
     "vip_flights": "osint", "ukraine_theater": "osint", "weather": "physical",
     "gdelt_regions": "reported", "gdelt_gkg": "reported",
     # analytic
@@ -272,6 +272,7 @@ def build_claims(
 
     # 4. grade each multi-record cluster into a claim
     claims: list[Claim] = []
+    used_keys: set[str] = set()
 
     def _ev(m: dict) -> Evidence:
         return Evidence(
@@ -309,8 +310,17 @@ def build_claims(
         claim_type = ROLE_TO_TYPE.get(chosen_role, "reported_fact")
         # stable identity: the most common non-hub key across the cluster
         keycnt = Counter(k for m in members for k in m["keys"] if k not in hubs)
-        claim_key = keycnt.most_common(1)[0][0] if keycnt else (
-            members[0]["rid"] or "claim")
+        ranked_keys = [k for k, _ in keycnt.most_common(3)]
+        claim_key = ranked_keys[0] if ranked_keys else (members[0]["rid"] or "claim")
+        # Two unrelated clusters can share a most-common key ("israel"); the
+        # claim id is a hash of the key, so the second overwrote the first in
+        # the lake. A taken key is extended with the cluster's next keys.
+        if claim_key in used_keys:
+            for extra_key in ranked_keys[1:] + [members[0]["rid"] or f"cluster-{len(claims)}"]:
+                claim_key = f"{claim_key} | {extra_key}"
+                if claim_key not in used_keys:
+                    break
+        used_keys.add(claim_key)
         sup_ev = [_ev(m) for m in supports]
         ref_ev = [_ev(m) for m in refutes]
         claim_text = _representative_title(sup_ev) or claim_key

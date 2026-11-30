@@ -28,14 +28,14 @@ DEFAULT_LAKE = REPO / "lake" / "db" / "worldscope.sqlite"
 # section -> coarse domain (mirror of the board's domains; kept local so this
 # module has no import cycle with the renderer)
 SECTION_DOMAIN = {
-    "conflict": "war", "acled": "war", "ukraine_theater": "war", "firms": "war",
+    "conflict": "war", "acled": "war", "conflict_events": "war", "ukraine_theater": "war", "firms": "war",
     "vip_flights": "war",
-    "foreign_news": "geo", "people": "geo", "political_figures": "geo",
+    "foreign_news": "geo", "theater_news": "geo", "people": "geo", "political_figures": "geo",
     "commentary": "geo", "gdelt_regions": "geo", "gdelt_gkg": "geo", "mediacloud": "geo",
     "markets_global": "mkt", "macro": "mkt", "forecasts": "mkt", "paper_bets": "mkt",
     "markets": "mkt", "billionaires": "mkt", "congressional_trades": "mkt", "form4": "mkt",
     "cisa_kev": "cyber", "epss": "cyber",
-    "who_don": "health", "reliefweb": "health", "promed": "health",
+    "who_don": "health", "reliefweb": "health", "promed": "health", "outbreaks": "health",
     "usgs_quakes": "earth", "weather": "earth", "gdacs": "earth",
     "federal_register": "usgov", "state_bills": "usgov", "state_news": "usgov",
     "local_news": "usgov", "courtlistener": "usgov", "fec": "usgov",
