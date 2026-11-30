@@ -14,7 +14,7 @@ state: fresh
 - **NEW**  [[DeepStateMap] frontline snapshot, 524 polygons](https://deepstatemap.live/) — *2026-10-14*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[acled exception] UpstreamAuthError]() — *2026-10-14*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 403 Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 403 Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-10-14*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - **NEW**  [[FIRMS] thermal anomaly 52.847, 29.989 (FRP 1.25 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@29.989,52.847,9z) — *2026-10-13*

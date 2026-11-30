@@ -14,7 +14,7 @@ state: fresh
 - **NEW**  [[DeepStateMap] frontline snapshot, 523 polygons](https://deepstatemap.live/) — *2026-11-28*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[acled exception] UpstreamAuthError]() — *2026-11-28*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 403 Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 403 Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-28*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - **NEW**  [[Liveuamap] Coalition spokesperson: The coalition intercepted and destroyed a Houthi-launched drone targeting the Riyadh area. - Liveuamap](https://yemen.liveuamap.com) — *2026-11-27*

@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-05*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-11-05*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] A fire at the Samara oil pumping and dispatch station (LPDS), one of Europe&039;s largest fuel storage facilities, is continuing for a second day following a drone attack – Samara Oblast, Russia - Liveuamap](https://liveuamap.com) — *2026-11-03*
   > <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xU3pmQ0NDQUc0RkZROU9xTDN3eDFOYkMzdVZjeFFyV1ZJM2pVdWFZMmFqNGNFYUpiTERxLTlkQ2ZmM2JsbDRHY0tESkRkWDE1YVFEMXdDWXgycHA0d3Bn?oc=5" target="_blank">A fire at the Samara oil pumping and dispatch station (LPDS), one of Europe&039
 - **NEW**  [[Liveuamap] Ukraine&039;s National Anti-Corruption Bureau (NABU) detained Serhii Duka, first deputy head of the Security Service of Ukraine&039;s (SBU) Department for the Protection of National Statehood, law enforcement sources told Babel. Also among ](https://liveuamap.com) — *2026-11-04*

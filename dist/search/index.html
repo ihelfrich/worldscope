@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" data-theme="heritage"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>WORLDSCOPE · Search</title>
+<meta name="description" content="Search WORLDSCOPE">
+<link rel="canonical" href="https://ihelfrich.github.io/worldscope/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Search">
+<meta property="og:description" content="Search WORLDSCOPE">
+<meta property="og:url" content="https://ihelfrich.github.io/worldscope/">
+<meta property="og:site_name" content="WORLDSCOPE">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/tailwind.css">
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+<script src="https://unpkg.com/lucide@0.452.0/dist/umd/lucide.min.js" defer></script>
+</head><body class="bg-parchment">
+<div class="ws-bg" aria-hidden="true">
+  <canvas id="ws-network"></canvas>
+</div>
+<script type="application/json" id="ws-network-seed">{"day": "2026-11-30", "recurrences": [{"name": "Ukraine", "type": "place", "sections": 10}, {"name": "President", "type": "person", "sections": 9}, {"name": "United Kingdom", "type": "place", "sections": 8}, {"name": "Pakistan", "type": "place", "sections": 8}, {"name": "Australia", "type": "place", "sections": 8}, {"name": "Saudi Arabia", "type": "place", "sections": 7}, {"name": "New York", "type": "place", "sections": 7}, {"name": "Nigeria", "type": "place", "sections": 6}, {"name": "Donald Trump", "type": "person", "sections": 6}, {"name": "New Zealand", "type": "place", "sections": 6}, {"name": "Colombia", "type": "place", "sections": 6}, {"name": "California", "type": "place", "sections": 6}, {"name": "Washington", "type": "place", "sections": 6}, {"name": "Georgia", "type": "place", "sections": 6}, {"name": "Philippines", "type": "place", "sections": 5}, {"name": "Administration", "type": "person", "sections": 5}, {"name": "Thailand", "type": "place", "sections": 5}, {"name": "England", "type": "person", "sections": 5}, {"name": "Lawrence", "type": "person", "sections": 5}, {"name": "Singapore", "type": "place", "sections": 4}, {"name": "Hong Kong", "type": "place", "sections": 4}, {"name": "Charles", "type": "person", "sections": 4}, {"name": "Belgium", "type": "place", "sections": 4}, {"name": "Michael", "type": "person", "sections": 4}, {"name": "Vietnam", "type": "place", "sections": 4}, {"name": "Transportation", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Florida", "type": "place", "sections": 4}, {"name": "Agriculture", "type": "person", "sections": 4}]}</script>
+<script src="../assets/network.js" defer></script>
+<header class="ws-navbar" x-data="{ open: false }">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 flex items-center gap-6 py-3">
+    <a href="../index.html" class="ws-brand text-sm">WORLDSCOPE</a>
+    <nav class="hidden lg:flex items-center gap-5 text-sm font-sans" aria-label="Primary">
+      <a href="../index.html">Today</a>
+      <a href="../theaters/">Theaters</a>
+      <a href="../threads/">Threads</a>
+      <a href="../research/">Research</a>
+      <a href="../sections/">Sections</a>
+      <a href="../briefings/">Archive</a>
+      <a href="../search/">Search</a>
+    </nav>
+    <div class="flex-1"></div>
+    <a class="hidden lg:inline-block text-xs text-mist hover:text-white pl-4 ml-2 border-l border-white/20"
+       href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer"
+       aria-label="Personal hub (opens in new tab)">helfrich.github.io →</a>
+    <button type="button" class="ws-mobile-toggle" @click="open = !open"
+            :aria-expanded="open.toString()" aria-controls="ws-mobile-menu"
+            aria-label="Toggle navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="!open" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="open" x-cloak aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <nav id="ws-mobile-menu" class="lg:hidden border-t border-white/10 bg-navy-soft"
+       x-show="open" x-cloak x-transition>
+    <ul class="flex flex-col px-5 py-3 gap-2 text-sm font-sans">
+      <li><a href="../index.html" class="block py-1.5">Today</a></li>
+      <li><a href="../theaters/" class="block py-1.5">Theaters</a></li>
+      <li><a href="../threads/" class="block py-1.5">Threads</a></li>
+      <li><a href="../research/" class="block py-1.5">Research</a></li>
+      <li><a href="../sections/" class="block py-1.5">Sections</a></li>
+      <li><a href="../briefings/" class="block py-1.5">Archive</a></li>
+      <li><a href="../search/" class="block py-1.5">Search</a></li>
+      <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="ws-shell">
+  <nav class="ws-crumbs" aria-label="Breadcrumb"><a href="../index.html">Today</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Search</span></nav>
+  <main>
+  
+<h1 class="font-serif text-3xl text-navy mb-1">Search</h1>
+<p class="font-sans text-sm text-slate mb-4">Every headline collected in the last 21 days, across all
+sources and languages. Words are matched against the headline and the outlet; all words must appear.</p>
+<div class="flex flex-wrap gap-2 mb-3">
+<input id="q" type="search" autofocus placeholder="e.g. el fasher, sanctions, cholera"
+       aria-label="Search headlines" class="font-sans text-base border border-mist bg-white px-3 py-2 flex-1"
+       style="min-width:16rem">
+<select id="f-theater" aria-label="Theater" class="font-sans text-sm border border-mist bg-white px-2 py-1.5"><option value="">All theaters</option></select>
+<select id="f-section" aria-label="Section" class="font-sans text-sm border border-mist bg-white px-2 py-1.5"><option value="">All sections</option></select>
+<select id="f-lang" aria-label="Language" class="font-sans text-sm border border-mist bg-white px-2 py-1.5"><option value="">All languages</option></select>
+</div>
+<p id="status" class="font-sans text-xs text-slate mb-2" role="status">Loading the index…</p>
+<ol id="results" class="list-none p-0 m-0"></ol>
+<button id="more" type="button" hidden
+        class="font-sans text-sm border border-mist bg-white px-3 py-1.5 mt-4">Search more days</button>
+<script>
+(function () {
+  var base = 'days/', loaded = [], manifest = null, next = 0, rows = [];
+  var q = document.getElementById('q'), out = document.getElementById('results'),
+      status = document.getElementById('status'), more = document.getElementById('more'),
+      fTheater = document.getElementById('f-theater'), fSection = document.getElementById('f-section'),
+      fLang = document.getElementById('f-lang');
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) {
+    return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]; }); }
+  function fill(select, values, labels) {
+    values.forEach(function (v) { var o = document.createElement('option'); o.value = v;
+      o.textContent = (labels && labels[v]) || v; select.appendChild(o); });
+  }
+  function loadDays(n) {
+    var batch = manifest.days.slice(next, next + n); next += batch.length;
+    return Promise.all(batch.map(function (d) {
+      return fetch(base + d.date + '.json').then(function (r) { return r.json(); })
+        .then(function (list) { list.forEach(function (row) { row.push(d.date); rows.push(row); });
+          loaded.push(d.date); });
+    })).then(function () {
+      more.hidden = next >= manifest.days.length;
+      more.textContent = 'Search ' + Math.min(7, manifest.days.length - next) + ' more days';
+      run();
+    });
+  }
+  function run() {
+    var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    var th = fTheater.value, sec = fSection.value, lang = fLang.value, hits = [];
+    if (!terms.length && !th && !sec && !lang) {
+      out.innerHTML = ''; status.textContent = rows.length.toLocaleString() + ' records from ' +
+        loaded.length + ' of ' + manifest.days.length + ' days. Type to search.'; return;
+    }
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      if (th && r[5] !== th) continue;
+      if (sec && r[2] !== sec) continue;
+      if (lang && r[4] !== lang) continue;
+      var hay = (r[0] + ' ' + r[3]).toLowerCase(), ok = true;
+      for (var t = 0; t < terms.length; t++) { if (hay.indexOf(terms[t]) < 0) { ok = false; break; } }
+      if (ok) hits.push(r);
+    }
+    hits.sort(function (a, b) { return a[6] < b[6] ? 1 : a[6] > b[6] ? -1 : 0; });
+    status.textContent = hits.length.toLocaleString() + ' matches in ' + loaded.length + ' of ' +
+      manifest.days.length + ' days' + (hits.length > 200 ? ' (showing the newest 200)' : '');
+    out.innerHTML = hits.slice(0, 200).map(function (r) {
+      var safe = /^https?:\/\//.test(r[1]) ? esc(r[1]) : '#';
+      return '<li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="' +
+        safe + '" rel="noopener noreferrer">' + esc(r[0]) + '</a><div class="font-sans text-xs text-slate">' +
+        esc(r[6]) + ' · ' + esc(r[3]) + ' · ' + esc(r[2].replace(/_/g, ' ')) +
+        (r[4] !== 'en' ? ' · ' + esc(r[4]) : '') +
+        (r[5] ? ' · ' + esc(manifest.theaters[r[5]] || r[5]) : '') + '</div></li>';
+    }).join('');
+  }
+  fetch('manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+    manifest = m;
+    fill(fTheater, Object.keys(m.theaters), m.theaters);
+    fill(fSection, m.sections); fill(fLang, m.languages);
+    var params = new URLSearchParams(location.search);
+    if (params.get('q')) q.value = params.get('q');
+    if (params.get('theater')) fTheater.value = params.get('theater');
+    return loadDays(3);
+  }).catch(function () { status.textContent = 'The search index could not be loaded.'; });
+  [q, fTheater, fSection, fLang].forEach(function (el) { el.addEventListener('input', run); });
+  more.addEventListener('click', function () { more.textContent = 'Loading…'; loadDays(7); });
+})();
+</script>
+
+  </main>
+  <footer class="ws-foot mt-16 pt-5 border-t border-mist font-sans text-xs text-slate flex flex-wrap justify-between gap-3" role="contentinfo">
+    <div>WORLDSCOPE · all records cited inline · raw bundles available per day</div>
+    <div><a href="../index.html" class="text-navy hover:text-gold no-underline">↑ home</a></div>
+  </footer>
+</div>
+<script>document.addEventListener('DOMContentLoaded',function(){if(window.lucide)window.lucide.createIcons();});</script>
+</body></html>

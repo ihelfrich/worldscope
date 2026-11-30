@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-29*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-11-29*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - [[ISW] Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-11-28*
   > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOF
 - [[ISW] Russian Offensive Campaign Assessment, November 27, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-11-28*

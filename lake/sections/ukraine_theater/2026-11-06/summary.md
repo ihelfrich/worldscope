@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-06*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-11-06*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] Explosion was reported near Kalynivka, Vinnytsia region – Vinnytsia Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-11-04*
   > <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNUU5zWUNlYTJNSVNFc25VS2RLdmU0djNBLTFnX09MT1d2R05uUnBtTlBsSm9pQkFwUzI3QjFBN0ZSTXRqZEJYWW9wUVNYLWwtMGZyay1YaUt6ZXhJOVRYanljeDNMQTh2QXl6REJOd0dUWXp6cWN3bHdxT0QtMVVVZlEwUWsya1BBMXROamJnSGZnZDZiY2c?oc=5" target="_blank">Expl
 - **NEW**  [[Liveuamap] Russian President Putin met with Iran&039;s Supreme National Security Council Secretary Mohsen Rezaei in Moscow. Shortly after the meeting, Russia&039;s Foreign Ministry advised its citizens against traveling to Iran – Moscow, Russia - Live](https://iran.liveuamap.com) — *2026-11-05*

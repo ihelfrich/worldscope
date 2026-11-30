@@ -16,7 +16,7 @@ state: fresh
 - **NEW**  [[DeepStateMap] frontline snapshot, 524 polygons](https://deepstatemap.live/) — *2026-11-24*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[acled exception] UpstreamAuthError]() — *2026-11-24*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] Zelenskyy: An exemplary… – Kyiv, Ukraine - Liveuamap](https://liveuamap.com) — *2026-11-23*
   > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNZTdRMmo0YUo4ZngtNGxldW5tbkx6OGc2bW42anNpdmNKOFZtdjN4RHpaMTV1eVMtWHhjZ2ZObGM4blNDZmNUcDg3WUZBSjUtbkFaNUs3U2tIa2tRMEtLdG5Wdmx6cldnZ2h3R3FBQVBPRk0tNDM4b1dZTVpLMUw0emxoYjdDb2hPZ1FaQjBCQllGd0d2U3Q4aGZ3Yw?oc=5" target="_blan
 - [[Liveuamap] Eastern Libyan Government: Demands UN Security… - Liveuamap](https://libya.liveuamap.com) — *2026-11-22*

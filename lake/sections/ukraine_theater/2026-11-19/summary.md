@@ -26,7 +26,7 @@ state: fresh
 - [[ISW] Home | Institute for the Study of War - Institute for the Study of War](https://understandingwar.org) — *2012-05-19*
   > <a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBRX2plQTEzNGhLQVN0dDVYcGFKZTZHbDByUk9DVDVPVUF5MjFoZnQ2ZGdJb3pHdThXWGhDT3NtcjUtSVk?oc=5" target="_blank">Home | Institute for the Study of War</a>&nbsp;&nbsp;<font color="#6f6f6f">Institute for the Study of War</font>
 - [[acled exception] UpstreamAuthError]() — *2026-11-19*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] At least 8 powerful explosions were reported in Kerch – Kerch, Crimea - Liveuamap](https://liveuamap.com) — *2026-11-18*
   > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmtTQVBhYm1ocllQQktlcTJFZEwxLVVLZkVjQWd5Y0R1UGs4VnZzSnM1T2ItemtzLTd0MWtsTDZ0QjN2STlseVZrel9tM1V6U2Jad0Mwcl9RekJkRFloX2VRUGI0YTFtb25GYUt6Zmx5ZXVkc19wY3U5eUpSbzN1SmZEdE1lMWdZLVdLYkh6U3RadDQ?oc=5" target="_blank">At least
 - **NEW**  [[Liveuamap] Zelenskyy met with Macron… – Berlin, Berlin - Liveuamap](https://liveuamap.com) — *2026-11-19*

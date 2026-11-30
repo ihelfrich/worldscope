@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-theme="heritage"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>WORLDSCOPE · Armenia, Azerbaijan and Georgia</title>
+<meta name="description" content="WORLDSCOPE theater view: Armenia, Azerbaijan and Georgia">
+<link rel="canonical" href="https://ihelfrich.github.io/worldscope/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Armenia, Azerbaijan and Georgia">
+<meta property="og:description" content="WORLDSCOPE theater view: Armenia, Azerbaijan and Georgia">
+<meta property="og:url" content="https://ihelfrich.github.io/worldscope/">
+<meta property="og:site_name" content="WORLDSCOPE">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/tailwind.css">
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+<script src="https://unpkg.com/lucide@0.452.0/dist/umd/lucide.min.js" defer></script>
+</head><body class="bg-parchment">
+<div class="ws-bg" aria-hidden="true">
+  <canvas id="ws-network"></canvas>
+</div>
+<script type="application/json" id="ws-network-seed">{"day": "2026-11-30", "recurrences": [{"name": "Ukraine", "type": "place", "sections": 10}, {"name": "President", "type": "person", "sections": 9}, {"name": "United Kingdom", "type": "place", "sections": 8}, {"name": "Pakistan", "type": "place", "sections": 8}, {"name": "Australia", "type": "place", "sections": 8}, {"name": "Saudi Arabia", "type": "place", "sections": 7}, {"name": "New York", "type": "place", "sections": 7}, {"name": "Nigeria", "type": "place", "sections": 6}, {"name": "Donald Trump", "type": "person", "sections": 6}, {"name": "New Zealand", "type": "place", "sections": 6}, {"name": "Colombia", "type": "place", "sections": 6}, {"name": "California", "type": "place", "sections": 6}, {"name": "Washington", "type": "place", "sections": 6}, {"name": "Georgia", "type": "place", "sections": 6}, {"name": "Philippines", "type": "place", "sections": 5}, {"name": "Administration", "type": "person", "sections": 5}, {"name": "Thailand", "type": "place", "sections": 5}, {"name": "England", "type": "person", "sections": 5}, {"name": "Lawrence", "type": "person", "sections": 5}, {"name": "Singapore", "type": "place", "sections": 4}, {"name": "Hong Kong", "type": "place", "sections": 4}, {"name": "Charles", "type": "person", "sections": 4}, {"name": "Belgium", "type": "place", "sections": 4}, {"name": "Michael", "type": "person", "sections": 4}, {"name": "Vietnam", "type": "place", "sections": 4}, {"name": "Transportation", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Florida", "type": "place", "sections": 4}, {"name": "Agriculture", "type": "person", "sections": 4}]}</script>
+<script src="../../assets/network.js" defer></script>
+<header class="ws-navbar" x-data="{ open: false }">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 flex items-center gap-6 py-3">
+    <a href="../../index.html" class="ws-brand text-sm">WORLDSCOPE</a>
+    <nav class="hidden lg:flex items-center gap-5 text-sm font-sans" aria-label="Primary">
+      <a href="../../index.html">Today</a>
+      <a href="../../theaters/">Theaters</a>
+      <a href="../../threads/">Threads</a>
+      <a href="../../research/">Research</a>
+      <a href="../../sections/">Sections</a>
+      <a href="../../briefings/">Archive</a>
+      <a href="../../search/">Search</a>
+    </nav>
+    <div class="flex-1"></div>
+    <a class="hidden lg:inline-block text-xs text-mist hover:text-white pl-4 ml-2 border-l border-white/20"
+       href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer"
+       aria-label="Personal hub (opens in new tab)">helfrich.github.io →</a>
+    <button type="button" class="ws-mobile-toggle" @click="open = !open"
+            :aria-expanded="open.toString()" aria-controls="ws-mobile-menu"
+            aria-label="Toggle navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="!open" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="open" x-cloak aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <nav id="ws-mobile-menu" class="lg:hidden border-t border-white/10 bg-navy-soft"
+       x-show="open" x-cloak x-transition>
+    <ul class="flex flex-col px-5 py-3 gap-2 text-sm font-sans">
+      <li><a href="../../index.html" class="block py-1.5">Today</a></li>
+      <li><a href="../../theaters/" class="block py-1.5">Theaters</a></li>
+      <li><a href="../../threads/" class="block py-1.5">Threads</a></li>
+      <li><a href="../../research/" class="block py-1.5">Research</a></li>
+      <li><a href="../../sections/" class="block py-1.5">Sections</a></li>
+      <li><a href="../../briefings/" class="block py-1.5">Archive</a></li>
+      <li><a href="../../search/" class="block py-1.5">Search</a></li>
+      <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="ws-shell">
+  <nav class="ws-crumbs" aria-label="Breadcrumb"><a href="../../index.html">Today</a><span class="sep" aria-hidden="true">/</span><a href="../">Theaters</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Armenia, Azerbaijan and Georgia</span></nav>
+  <main>
+  
+<h1 class="font-serif text-3xl text-navy mb-1">Armenia, Azerbaijan and Georgia</h1>
+<p class="font-sans text-sm text-slate mb-4">Theater view for 2026-11-30.
+0 conflict incidents reported today,
+30 local reports, 0 humanitarian or health reports.</p>
+<ul class="font-sans text-sm mb-5 list-disc pl-5">
+
+<li><strong>Conflict incidents:</strong> 0 incidents today, no baseline yet (0 days of history so far)</li>
+<li><strong>Fire detections:</strong> no data today</li>
+</ul>
+<div id="theater-map" data-world="../../assets/vendor/countries-50m.json"
+     class="border border-mist mb-2" style="max-width:900px"></div>
+<p class="font-sans text-xs text-slate mb-6">Red: conflict incidents reported by two or more outlets in
+the last 3 days, machine-coded from news by GDELT and not verified. Orange: VIIRS fire
+clusters in the last 24 hours (NASA FIRMS); most fires are agricultural or seasonal, which is why the
+baseline above matters more than the dots.</p>
+<div class="grid lg:grid-cols-2 gap-8">
+<section><h2 class="font-serif text-xl text-navy mb-2">Conflict incidents</h2>
+<p class="text-slate text-sm">Nothing today.</p>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Local reporting</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://jam-news.net/news-in-azerbaijan-armenia-georgia-30-november-4-december-2026/" rel="noopener noreferrer">Armenia, Azerbaijan, and Georgia, top stories this morning</a><div class="text-xs text-slate font-sans">JAMnews · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/asia/26-killed-in-major-road-accident-in-india-539327" rel="noopener noreferrer">26 killed in major road accident in India</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/infrastructure/azal-reveals-reason-for-return-of-baku-tel-aviv-flight-539326" rel="noopener noreferrer">AZAL reveals reason for return of Baku–Tel Aviv flight</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/science-and-education/expert-incorporating-state-examination-center-into-azerbaijans-ministry-of-science-and-education-could-yield-positive-results-539324" rel="noopener noreferrer">Expert: Incorporating State Examination Center into Azerbaijan&#x27;s Ministry of Science and Education could yield positive results</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/infrastructure/azerbaijan-railways-trains-applied-emergency-braking-128-times-in-ten-months-539321" rel="noopener noreferrer">Azerbaijan Railways trains applied emergency braking 128 times in ten months</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/infrastructure/pasha-bank-banks-should-join-efforts-to-finance-new-businesses-along-middle-corridor-539318" rel="noopener noreferrer">PASHA Bank: Banks should join efforts to finance new businesses along Middle Corridor</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/bcg-separate-security-mechanisms-should-be-established-for-ai-powered-payments-539316" rel="noopener noreferrer">BCG: Separate security mechanisms should be established for AI-powered payments</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/energy-and-industry/socar-final-investment-decision-on-green-corridor-project-to-be-made-in-2029-539313" rel="noopener noreferrer">SOCAR: Final investment decision on Green Corridor project to be made in 2029</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/kpmg-azerbaijan-will-be-well-positioned-to-adopt-ai-powered-payments-539312" rel="noopener noreferrer">KPMG: Azerbaijan will be well positioned to adopt AI-powered payments</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/cba-we-do-not-want-azerbaijan-to-become-a-cryptocurrency-haven-539309" rel="noopener noreferrer">CBA: We do not want Azerbaijan to become a cryptocurrency haven</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/cba-finalizing-ai-regulatory-framework-for-financial-sector-539306" rel="noopener noreferrer">CBA finalizing AI regulatory framework for financial sector</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/energy-and-industry/azerbaijan-reveals-total-volume-of-gas-transported-through-tanap-539305" rel="noopener noreferrer">Azerbaijan reveals total volume of gas transported through TANAP</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/azerbaijan-integrates-instant-payment-system-with-those-of-other-countries-539304" rel="noopener noreferrer">Azerbaijan integrates instant payment system with those of other countries</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/azerbaijani-banks-assets-reach-azn-654-billion-539302" rel="noopener noreferrer">Azerbaijani banks’ assets reach AZN 65.4 billion</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/net-profit-of-azerbaijani-banks-approaches-azn-12-billion-in-first-10-months-539299" rel="noopener noreferrer">Net profit of Azerbaijani banks approaches AZN 1.2 billion in first 10 months</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/foreign-policy/malaysia-interested-in-expanding-economic-ties-with-azerbaijan-539297" rel="noopener noreferrer">Malaysia interested in expanding economic ties with Azerbaijan</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/entrepreneurship/entrepreneur-company-i-invested-in-was-sold-for-more-than-750-million-539295" rel="noopener noreferrer">Entrepreneur: Company I invested in was sold for more than $750 million</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/foreign-policy/azerbaijans-supreme-court-chairman-inam-karimov-visits-china-539292" rel="noopener noreferrer">Azerbaijan’s Supreme Court Chairman Inam Karimov visits China</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/social/jabrayil-to-host-job-fair-up-to-90-vacancies-to-be-offered-539290" rel="noopener noreferrer">Jabrayil to host job fair, up to 90 vacancies to be offered</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/cba-deputy-governor-azerbaijan-aims-to-transition-from-open-banking-to-open-finance-539288" rel="noopener noreferrer">CBA Deputy Governor: Azerbaijan aims to transition from open banking to open finance</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/infrastructure/azcon-holding-executive-director-shahin-babayev-meets-with-mediterranean-shipping-company-539287" rel="noopener noreferrer">AZCON Holding Executive Director Shahin Babayev meets with Mediterranean Shipping Company</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/america/trump-welcomes-pedro-sanchezs-election-defeat-539286" rel="noopener noreferrer">Trump welcomes Pedro Sanchez&#x27;s election defeat</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/finance/cba-aims-to-introduce-ai-across-all-azerbaijani-banks-539285" rel="noopener noreferrer">CBA aims to introduce AI across all Azerbaijani banks</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/ict/cba-ai-models-generate-millions-in-revenue-in-azerbaijans-financial-sector-539283" rel="noopener noreferrer">CBA: AI models generate millions in revenue in Azerbaijan&#x27;s financial sector</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/ict/ministers-deputy-nearly-90000-azerbaijani-citizens-have-participated-in-digital-education-programs-539282" rel="noopener noreferrer">Minister&#x27;s deputy: Nearly 90,000 Azerbaijani citizens have participated in digital education programs</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://en.apa.az/asia/iran-threatens-us-with-economic-crisis-worse-than-that-of-1929-539280" rel="noopener noreferrer">Iran threatens US with economic crisis worse than that of 1929</a><div class="text-xs text-slate font-sans">APA (Azerbaijan) · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://civil.ge/archives/762404" rel="noopener noreferrer">Georgian Foreign Ministry ‘Invites’ Turkish Ambassador Over Batumi Football Match Unrest</a><div class="text-xs text-slate font-sans">Civil.ge · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://civil.ge/archives/762332" rel="noopener noreferrer">In Photos: Crowds Mark Second Anniversary of Georgia’s Protests</a><div class="text-xs text-slate font-sans">Civil.ge · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://jam-news.net/deaths-of-two-residents-at-specialised-care-centre-in-armenia-came-to-light-seven-months-later/" rel="noopener noreferrer">Deaths of two residents at specialised care centre in Armenia came to light seven months later</a><div class="text-xs text-slate font-sans">JAMnews · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://jam-news.net/thousands-march-in-protest-in-tbilisi-mark-two-years-since-government-halted-eu-accession-process-video-photo/" rel="noopener noreferrer">Massive protest march in Tbilisi marks two years since government halted EU accession process. Video/photo</a><div class="text-xs text-slate font-sans">JAMnews · en</div></li></ul>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Humanitarian and health</h2>
+<p class="text-slate text-sm">Nothing today.</p>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Wider press</h2>
+<p class="text-slate text-sm">Nothing today.</p>
+</section>
+</div>
+<script type="application/json" id="theater-data">{"name": "Armenia, Azerbaijan and Georgia", "bbox": [39.5, 38.3, 50.7, 43.7], "incidents": [], "fires": []}</script>
+<script src="../../assets/vendor/d3.min.js"></script>
+<script src="../../assets/vendor/topojson-client.min.js"></script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('theater-data').textContent);
+  var el = document.getElementById('theater-map');
+  if (!window.d3 || !window.topojson || !el) return;
+  var w = el.clientWidth || 720, h = Math.round(w * 0.6);
+  var b = data.bbox;
+  var box = {type: 'Feature', geometry: {type: 'Polygon', coordinates: [[
+    [b[0], b[1]], [b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]]]}};
+  var proj = d3.geoMercator().fitSize([w, h], box);
+  var path = d3.geoPath(proj);
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + w + ' ' + h)
+    .attr('role', 'img').attr('aria-label', 'Map of ' + data.name);
+  svg.append('rect').attr('width', w).attr('height', h).attr('fill', '#eef2f6');
+  d3.json(el.dataset.world).then(function (world) {
+    svg.append('g').selectAll('path')
+      .data(topojson.feature(world, world.objects.countries).features)
+      .join('path').attr('d', path).attr('fill', '#fbfaf6').attr('stroke', '#9aa5b1')
+      .attr('stroke-width', 0.6);
+    var fires = svg.append('g');
+    data.fires.forEach(function (f) {
+      if (f.lat == null || f.lon == null) return;
+      var p = proj([f.lon, f.lat]);
+      fires.append('circle').attr('cx', p[0]).attr('cy', p[1])
+        .attr('r', Math.max(2, Math.min(9, Math.sqrt(f.frp) / 3)))
+        .attr('fill', '#d97706').attr('fill-opacity', 0.45)
+        .append('title').text('Fire cluster: ' + f.detections + ' detections, ' + Math.round(f.frp) + ' MW');
+    });
+    var inc = svg.append('g');
+    data.incidents.forEach(function (i) {
+      if (i.lat == null || i.lon == null) return;
+      var p = proj([i.lon, i.lat]);
+      inc.append('a').attr('href', i.url).attr('rel', 'noopener noreferrer')
+        .append('circle').attr('cx', p[0]).attr('cy', p[1])
+        .attr('r', Math.max(4, Math.min(11, 3 + i.outlets / 2)))
+        .attr('fill', '#b91c1c').attr('fill-opacity', 0.75).attr('stroke', '#fff')
+        .append('title').text(i.kind + ' reported at ' + i.place + ' (' + i.outlets + ' outlets, ' + i.date + ')');
+    });
+  });
+})();
+</script>
+
+  </main>
+  <footer class="ws-foot mt-16 pt-5 border-t border-mist font-sans text-xs text-slate flex flex-wrap justify-between gap-3" role="contentinfo">
+    <div>WORLDSCOPE · all records cited inline · raw bundles available per day</div>
+    <div><a href="../../index.html" class="text-navy hover:text-gold no-underline">↑ home</a></div>
+  </footer>
+</div>
+<script>document.addEventListener('DOMContentLoaded',function(){if(window.lucide)window.lucide.createIcons();});</script>
+</body></html>

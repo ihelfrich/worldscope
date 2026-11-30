@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-26*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-11-26*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] General Staff of the Armed Forces of Ukraine… - Liveuamap](https://liveuamap.com) — *2026-11-25*
   > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFZwOUZucGZINWkzQjljdUxrZlViZDlZeV9qY01CX2Rzb2N3ak1zYmRzaHVzekI4SnBfZG1JS3NNYnlYdFNWN2pvNDhULWVvR1hQVjZQSFhDRTZCY1NlQk9rQ215UDQzUlpJLTBQSjlsZ3V1NU9UZTFSWkhZVjgzRWNTcGJXazRaM0pSbkdkSExwYzQ?oc=5" target="_blank">General 
 - **NEW**  [[Liveuamap] 3 people wounded as result of MLRS shelling in Zaporizhzhia – Zaporizhzhia,Zaporiz&039;ka oblast - Liveuamap](https://liveuamap.com) — *2026-11-25*

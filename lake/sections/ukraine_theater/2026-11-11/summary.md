@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-11*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-11-11*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] Explosions were reported in Zaporizhia – Zaporizhia Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-11-10*
   > <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTFPX2otdnBNTTY0bTNZd2ZfMjBCMjFOam94Q3pKTml4T0duYzE1Mmk4RElJbmM1MVo4azdaUFZKSXFtTGJTcjd4bUc2N2ppOUVzS212VkUyNXZrdVBHRm9IR2toY0U0X2VOTzhhMkFsbkYwOUlubTF4ZXQ4WERHSXhEcGRHMFhnNk8w?oc=5" target="_blank">Explosions were rep
 - **NEW**  [[Liveuamap] Big fires at Ust-Luga port as result of overnight drones strikes – Leningrad Oblast, Russia - Liveuamap](https://liveuamap.com) — *2026-11-11*

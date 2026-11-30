@@ -26,7 +26,7 @@ state: fresh
 - [[ISW] Russian Offensive Campaign Assessment, November 22, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-11-23*
   > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNODdQVTd4c1pRclVKdzQ5cmhsTDRCOFVSS2R2NGhDV19WVmktTVZ5TEp5X0pzakdHT2U4WVFRWDkyaWNwV0dBc1NpRkJmczJRWnU4T2JuOEI3MXdaZmo2UzZaSXhJYWhHeVIzaU5Ic053emtFY0F5em9rLVJvMnRIQm1ldmRhd0FBc1JNRW5CMkxiTE96MTZlVWx0NVpJSTFKS0lDVm5rWXNnSG
 - [[acled exception] UpstreamAuthError]() — *2026-11-25*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] IAEA: The Zaporizhzhia Nuclear Power Plant… - Liveuamap](https://liveuamap.com) — *2026-11-25*
   > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWliMDYxTHY4THo0WU9hM1ZnVzl1TnNuUXhEbGVZdTNsWEotZFBDSUZEOWdIbW0zZWNYTWdZRUFYUkZfWERnRkdHQ2p3YUJkekdsWFdsVmJxT3NNTFdpZFI3WG4wQmpzZmNlckgycHdHeTh2ZUJ2eHgtMEw1WXl1VGJJX2NiX05McnFfSGFsZw?oc=5" target="_blank">IAEA: The Zap
 - **NEW**  [[Liveuamap] A Russian drone… – Zhytomyr Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-11-24*

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-theme="heritage"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>WORLDSCOPE · Myanmar and its borders</title>
+<meta name="description" content="WORLDSCOPE theater view: Myanmar and its borders">
+<link rel="canonical" href="https://ihelfrich.github.io/worldscope/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Myanmar and its borders">
+<meta property="og:description" content="WORLDSCOPE theater view: Myanmar and its borders">
+<meta property="og:url" content="https://ihelfrich.github.io/worldscope/">
+<meta property="og:site_name" content="WORLDSCOPE">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/tailwind.css">
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+<script src="https://unpkg.com/lucide@0.452.0/dist/umd/lucide.min.js" defer></script>
+</head><body class="bg-parchment">
+<div class="ws-bg" aria-hidden="true">
+  <canvas id="ws-network"></canvas>
+</div>
+<script type="application/json" id="ws-network-seed">{"day": "2026-11-30", "recurrences": [{"name": "Ukraine", "type": "place", "sections": 10}, {"name": "President", "type": "person", "sections": 9}, {"name": "United Kingdom", "type": "place", "sections": 8}, {"name": "Pakistan", "type": "place", "sections": 8}, {"name": "Australia", "type": "place", "sections": 8}, {"name": "Saudi Arabia", "type": "place", "sections": 7}, {"name": "New York", "type": "place", "sections": 7}, {"name": "Nigeria", "type": "place", "sections": 6}, {"name": "Donald Trump", "type": "person", "sections": 6}, {"name": "New Zealand", "type": "place", "sections": 6}, {"name": "Colombia", "type": "place", "sections": 6}, {"name": "California", "type": "place", "sections": 6}, {"name": "Washington", "type": "place", "sections": 6}, {"name": "Georgia", "type": "place", "sections": 6}, {"name": "Philippines", "type": "place", "sections": 5}, {"name": "Administration", "type": "person", "sections": 5}, {"name": "Thailand", "type": "place", "sections": 5}, {"name": "England", "type": "person", "sections": 5}, {"name": "Lawrence", "type": "person", "sections": 5}, {"name": "Singapore", "type": "place", "sections": 4}, {"name": "Hong Kong", "type": "place", "sections": 4}, {"name": "Charles", "type": "person", "sections": 4}, {"name": "Belgium", "type": "place", "sections": 4}, {"name": "Michael", "type": "person", "sections": 4}, {"name": "Vietnam", "type": "place", "sections": 4}, {"name": "Transportation", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Florida", "type": "place", "sections": 4}, {"name": "Agriculture", "type": "person", "sections": 4}]}</script>
+<script src="../../assets/network.js" defer></script>
+<header class="ws-navbar" x-data="{ open: false }">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 flex items-center gap-6 py-3">
+    <a href="../../index.html" class="ws-brand text-sm">WORLDSCOPE</a>
+    <nav class="hidden lg:flex items-center gap-5 text-sm font-sans" aria-label="Primary">
+      <a href="../../index.html">Today</a>
+      <a href="../../theaters/">Theaters</a>
+      <a href="../../threads/">Threads</a>
+      <a href="../../research/">Research</a>
+      <a href="../../sections/">Sections</a>
+      <a href="../../briefings/">Archive</a>
+      <a href="../../search/">Search</a>
+    </nav>
+    <div class="flex-1"></div>
+    <a class="hidden lg:inline-block text-xs text-mist hover:text-white pl-4 ml-2 border-l border-white/20"
+       href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer"
+       aria-label="Personal hub (opens in new tab)">helfrich.github.io →</a>
+    <button type="button" class="ws-mobile-toggle" @click="open = !open"
+            :aria-expanded="open.toString()" aria-controls="ws-mobile-menu"
+            aria-label="Toggle navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="!open" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="open" x-cloak aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <nav id="ws-mobile-menu" class="lg:hidden border-t border-white/10 bg-navy-soft"
+       x-show="open" x-cloak x-transition>
+    <ul class="flex flex-col px-5 py-3 gap-2 text-sm font-sans">
+      <li><a href="../../index.html" class="block py-1.5">Today</a></li>
+      <li><a href="../../theaters/" class="block py-1.5">Theaters</a></li>
+      <li><a href="../../threads/" class="block py-1.5">Threads</a></li>
+      <li><a href="../../research/" class="block py-1.5">Research</a></li>
+      <li><a href="../../sections/" class="block py-1.5">Sections</a></li>
+      <li><a href="../../briefings/" class="block py-1.5">Archive</a></li>
+      <li><a href="../../search/" class="block py-1.5">Search</a></li>
+      <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="ws-shell">
+  <nav class="ws-crumbs" aria-label="Breadcrumb"><a href="../../index.html">Today</a><span class="sep" aria-hidden="true">/</span><a href="../">Theaters</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Myanmar and its borders</span></nav>
+  <main>
+  
+<h1 class="font-serif text-3xl text-navy mb-1">Myanmar and its borders</h1>
+<p class="font-sans text-sm text-slate mb-4">Theater view for 2026-11-30.
+1 conflict incidents reported today,
+18 local reports, 1 humanitarian or health reports.</p>
+<ul class="font-sans text-sm mb-5 list-disc pl-5">
+
+<li><strong>Conflict incidents:</strong> 1 incidents today, no baseline yet (0 days of history so far)</li>
+<li><strong>Fire detections:</strong> 732 detections today, no baseline yet (0 days of history so far)</li>
+</ul>
+<div id="theater-map" data-world="../../assets/vendor/countries-50m.json"
+     class="border border-mist mb-2" style="max-width:900px"></div>
+<p class="font-sans text-xs text-slate mb-6">Red: conflict incidents reported by two or more outlets in
+the last 3 days, machine-coded from news by GDELT and not verified. Orange: VIIRS fire
+clusters in the last 24 hours (NASA FIRMS); most fires are agricultural or seasonal, which is why the
+baseline above matters more than the dots.</p>
+<div class="grid lg:grid-cols-2 gap-8">
+<section><h2 class="font-serif text-xl text-navy mb-2">Conflict incidents</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://vz.ru/news/2026/11/30/1482384.html" rel="noopener noreferrer">Small-arms fighting reported at Pattaya, Chon Buri, Thailand</a><div class="text-xs text-slate font-sans">2026-11-30 · small-arms fighting · 2 outlets</div></li></ul>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Local reporting</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://myanmar-now.org/en/news/myanmar-junta-says-media-exaggerate-river-pollution-as-thailand-plans-chemical-export-ban/" rel="noopener noreferrer">Myanmar junta says media exaggerate river pollution as Thailand plans chemical export ban</a><div class="text-xs text-slate font-sans">Myanmar Now · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://myanmar-now.org/en/news/thailand-to-close-17-trade-gates-on-myanmar-border/" rel="noopener noreferrer">Thailand to close 17 trade gates on Myanmar border</a><div class="text-xs text-slate font-sans">Myanmar Now · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/myanmar-resistance-groups-hold-dialogue-in-philippines-after-icj-genocide-ruling/" rel="noopener noreferrer">Myanmar resistance groups hold dialogue in Philippines after ICJ genocide ruling</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/families-of-students-killed-in-bus-crash-plan-to-sue-mandalays-shwe-kankaung-private-school/" rel="noopener noreferrer">Families of students killed in bus crash plan to sue Mandalay’s Shwe Kant Kaw Private School</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/wirathu-leads-1000-strong-rally-in-bago-region-to-denounce-icj-genocide-ruling/" rel="noopener noreferrer">Wirathu leads 1,000-strong rally in Bago Region to denounce ICJ genocide ruling</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/after-the-icj-ruling-on-myanmar-whats-next-for-rohingya-audio/" rel="noopener noreferrer">After the ICJ ruling on Myanmar, what’s next for Rohingya? [AUDIO]</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/airstrikes-in-myanmar-kill-more-than-70-people-opposition-groups-say/" rel="noopener noreferrer">Airstrikes in Myanmar kill more than 70 people, opposition groups say</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/after-the-icj-ruling-on-myanmar-whats-next-for-rohingya/" rel="noopener noreferrer">After the ICJ ruling on Myanmar, what’s next for Rohingya?</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/resistance-forces-in-karenni-and-rakhine-states-condemn-myanmar-military-attacks/" rel="noopener noreferrer">Resistance forces in Karenni and Rakhine states condemn Myanmar military attacks</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/mob-party-unites-thai-and-myanmar-artists-in-chiang-mai-for-cross-border-solidarity/" rel="noopener noreferrer">MOB Party unites Thai and Myanmar artists in Chiang Mai for cross-border solidarity</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.bbc.co.uk/burmese/live/cm8e0ydj1ydlt?at_medium=RSS&amp;at_campaign=rss" rel="noopener noreferrer">ပြင်ဦးလွင် အိုးတလုံးကွေ့မှာ ကျောင်းသားတွေပါလာတဲ့ ကားမှောက်လို့ ၂၄ ဦး သေဆုံး</a><div class="text-xs text-slate font-sans">BBC Burmese · my · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.irrawaddy.com/news/burma/airstrikes-on-wedding-venue-other-sites-kill-at-least-30-in-myanmar.html" rel="noopener noreferrer">Airstrikes on wedding venue, other sites kill at least 30 in Myanmar</a><div class="text-xs text-slate font-sans">The Irrawaddy · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://myanmar-now.org/en/news/myanmar-junta-launches-wave-of-deadly-airstrikes-a-week-after-genocide-ruling/" rel="noopener noreferrer">Myanmar junta launches wave of deadly airstrikes a week after genocide ruling</a><div class="text-xs text-slate font-sans">Myanmar Now · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/waves-of-airstrikes-across-myanmar-kills-at-least-70-and-injures-over-110-civilians-since-november-26/" rel="noopener noreferrer">Waves of airstrikes across Myanmar kills at least 70 and injures over 110 civilians since November 26</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://english.dvb.no/karenni-iec-confirms-probe-into-death-of-cdm-member-in-police-custody/" rel="noopener noreferrer">Karenni IEC confirms probe into death of CDM member in police custody</a><div class="text-xs text-slate font-sans">DVB English · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.bbc.com/burmese/articles/c5j9mzez31jro?at_medium=RSS&amp;at_campaign=rss" rel="noopener noreferrer">တရုတ်နဲ့ အမေရိကန် ဖိအားပေးနေတဲ့ကြားက မြန်မာမှာ ကျားဖြန့်ဆိုက်တွေ ဘာကြောင့် ဆက်ရှိနေလဲ</a><div class="text-xs text-slate font-sans">BBC Burmese · my · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.bbc.com/burmese/articles/cq0l34njpr5jo?at_medium=RSS&amp;at_campaign=rss" rel="noopener noreferrer">ကိုယ်စွယ်စုံ မရတာ မဟုတ်ပါ၊ ဦးနှောက်ဖန်တီးထားသလောက်သာ</a><div class="text-xs text-slate font-sans">BBC Burmese · my · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.bbc.com/burmese/articles/cvglr1x60r03o?at_medium=RSS&amp;at_campaign=rss" rel="noopener noreferrer">ICC မှာ ဒူတာတေး ဘာဆက်ဖြစ်မလဲ</a><div class="text-xs text-slate font-sans">BBC Burmese · my · original language, not translated</div></li></ul>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Humanitarian and health</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://reliefweb.int/disaster/fl-2026-000141-mmr" rel="noopener noreferrer">Myanmar: Floods - Jul 2026</a><div class="text-xs text-slate font-sans">2026-07-30 · reliefweb</div></li></ul>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Wider press</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens" rel="noopener noreferrer">[Global] Myanmar military airstrikes on wedding and market kill at least 30</a><div class="text-xs text-slate font-sans">2026-11-28 · foreign-news:the-guardian--world</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss" rel="noopener noreferrer">[Global] Hundreds of Myanmar nationalists protest UN court’s genocide ruling</a><div class="text-xs text-slate font-sans">2026-11-30 · foreign-news:al-jazeera-english</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.channelnewsasia.com/asia/myanmar-bus-crash-student-school-staff-ravine-killed-6592191" rel="noopener noreferrer">[Singapore] Bus carrying students and school staff crashes in Myanmar ravine, killing 24 people</a><div class="text-xs text-slate font-sans">2026-11-30 · foreign-news:channel-newsasia</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://e.vnexpress.net/news/news/politics/vietnam-pm-proposes-three-links-to-build-joint-production-base-with-cambodia-laos-myanmar-5148822.html" rel="noopener noreferrer">[Vietnam] Vietnam PM proposes three links to build joint production base with Cambodia, Laos, Myanmar</a><div class="text-xs text-slate font-sans">2026-11-28 · foreign-news:vnexpress-international</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.corsicanadailysun.com/national/bus-carrying-students-and-school-staff-crashes-in-myanmar-ravine-killing-24-people/article_8ff18d60-aa16-5fbc-a227-03e9ec73d172.html" rel="noopener noreferrer">[Myanmar] Bus carrying students and school staff crashes in Myanmar ravine, killing 24 people</a><div class="text-xs text-slate font-sans">2026-11-30 · conflict</div></li></ul>
+</section>
+</div>
+<script type="application/json" id="theater-data">{"name": "Myanmar and its borders", "bbox": [92.0, 9.5, 101.5, 28.6], "incidents": [{"title": "Small-arms fighting reported at Pattaya, Chon Buri, Thailand", "url": "https://vz.ru/news/2026/11/30/1482384.html", "date": "2026-11-30", "source": "gdelt-events", "kind": "small-arms fighting", "place": "Pattaya, Chon Buri, Thailand", "lat": 12.9333, "lon": 100.883, "outlets": 2}], "fires": [{"lat": 27.73049, "lon": 101.33127, "frp": 103.6, "detections": 14, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@101.331,27.730,9z"}, {"lat": 19.5723, "lon": 100.15314, "frp": 103.6, "detections": 13, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.153,19.572,9z"}, {"lat": 27.35805, "lon": 92.61521, "frp": 74.5, "detections": 7, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@92.615,27.358,9z"}, {"lat": 27.7073, "lon": 101.32452, "frp": 58.9, "detections": 9, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@101.325,27.707,9z"}, {"lat": 21.93751, "lon": 99.86271, "frp": 39.9, "detections": 6, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@99.863,21.938,9z"}, {"lat": 27.70851, "lon": 101.35221, "frp": 39.1, "detections": 6, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@101.352,27.709,9z"}, {"lat": 17.07897, "lon": 97.22818, "frp": 38.0, "detections": 5, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@97.228,17.079,9z"}, {"lat": 17.39326, "lon": 96.73294, "frp": 37.4, "detections": 7, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@96.733,17.393,9z"}, {"lat": 20.76134, "lon": 94.76815, "frp": 35.0, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@94.768,20.761,9z"}, {"lat": 16.95315, "lon": 100.62898, "frp": 35.0, "detections": 3, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.629,16.953,9z"}, {"lat": 17.30734, "lon": 96.64986, "frp": 31.5, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@96.650,17.307,9z"}, {"lat": 24.17028, "lon": 97.66624, "frp": 27.1, "detections": 2, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@97.666,24.170,9z"}, {"lat": 17.41452, "lon": 100.15183, "frp": 26.0, "detections": 5, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.152,17.415,9z"}, {"lat": 17.18458, "lon": 100.07796, "frp": 25.4, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.078,17.185,9z"}, {"lat": 22.2319, "lon": 99.15752, "frp": 23.9, "detections": 3, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@99.158,22.232,9z"}, {"lat": 22.47995, "lon": 99.29559, "frp": 23.7, "detections": 2, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@99.296,22.480,9z"}, {"lat": 28.054, "lon": 96.96951, "frp": 23.1, "detections": 3, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@96.970,28.054,9z"}, {"lat": 23.10437, "lon": 94.03937, "frp": 23.1, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@94.039,23.104,9z"}, {"lat": 16.1573, "lon": 95.54665, "frp": 22.9, "detections": 3, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@95.547,16.157,9z"}, {"lat": 13.00405, "lon": 98.7521, "frp": 22.9, "detections": 2, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@98.752,13.004,9z"}, {"lat": 17.37371, "lon": 96.74329, "frp": 22.4, "detections": 5, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@96.743,17.374,9z"}, {"lat": 19.57826, "lon": 100.16096, "frp": 21.7, "detections": 3, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.161,19.578,9z"}, {"lat": 25.81661, "lon": 96.62685, "frp": 21.2, "detections": 2, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@96.627,25.817,9z"}, {"lat": 19.95574, "lon": 100.25924, "frp": 20.8, "detections": 3, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.259,19.956,9z"}, {"lat": 19.48797, "lon": 100.18619, "frp": 20.6, "detections": 2, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@100.186,19.488,9z"}]}</script>
+<script src="../../assets/vendor/d3.min.js"></script>
+<script src="../../assets/vendor/topojson-client.min.js"></script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('theater-data').textContent);
+  var el = document.getElementById('theater-map');
+  if (!window.d3 || !window.topojson || !el) return;
+  var w = el.clientWidth || 720, h = Math.round(w * 0.6);
+  var b = data.bbox;
+  var box = {type: 'Feature', geometry: {type: 'Polygon', coordinates: [[
+    [b[0], b[1]], [b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]]]}};
+  var proj = d3.geoMercator().fitSize([w, h], box);
+  var path = d3.geoPath(proj);
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + w + ' ' + h)
+    .attr('role', 'img').attr('aria-label', 'Map of ' + data.name);
+  svg.append('rect').attr('width', w).attr('height', h).attr('fill', '#eef2f6');
+  d3.json(el.dataset.world).then(function (world) {
+    svg.append('g').selectAll('path')
+      .data(topojson.feature(world, world.objects.countries).features)
+      .join('path').attr('d', path).attr('fill', '#fbfaf6').attr('stroke', '#9aa5b1')
+      .attr('stroke-width', 0.6);
+    var fires = svg.append('g');
+    data.fires.forEach(function (f) {
+      if (f.lat == null || f.lon == null) return;
+      var p = proj([f.lon, f.lat]);
+      fires.append('circle').attr('cx', p[0]).attr('cy', p[1])
+        .attr('r', Math.max(2, Math.min(9, Math.sqrt(f.frp) / 3)))
+        .attr('fill', '#d97706').attr('fill-opacity', 0.45)
+        .append('title').text('Fire cluster: ' + f.detections + ' detections, ' + Math.round(f.frp) + ' MW');
+    });
+    var inc = svg.append('g');
+    data.incidents.forEach(function (i) {
+      if (i.lat == null || i.lon == null) return;
+      var p = proj([i.lon, i.lat]);
+      inc.append('a').attr('href', i.url).attr('rel', 'noopener noreferrer')
+        .append('circle').attr('cx', p[0]).attr('cy', p[1])
+        .attr('r', Math.max(4, Math.min(11, 3 + i.outlets / 2)))
+        .attr('fill', '#b91c1c').attr('fill-opacity', 0.75).attr('stroke', '#fff')
+        .append('title').text(i.kind + ' reported at ' + i.place + ' (' + i.outlets + ' outlets, ' + i.date + ')');
+    });
+  });
+})();
+</script>
+
+  </main>
+  <footer class="ws-foot mt-16 pt-5 border-t border-mist font-sans text-xs text-slate flex flex-wrap justify-between gap-3" role="contentinfo">
+    <div>WORLDSCOPE · all records cited inline · raw bundles available per day</div>
+    <div><a href="../../index.html" class="text-navy hover:text-gold no-underline">↑ home</a></div>
+  </footer>
+</div>
+<script>document.addEventListener('DOMContentLoaded',function(){if(window.lucide)window.lucide.createIcons();});</script>
+</body></html>

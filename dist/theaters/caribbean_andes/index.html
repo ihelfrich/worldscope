@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-theme="heritage"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>WORLDSCOPE · Venezuela, Colombia, Ecuador and Haiti</title>
+<meta name="description" content="WORLDSCOPE theater view: Venezuela, Colombia, Ecuador and Haiti">
+<link rel="canonical" href="https://ihelfrich.github.io/worldscope/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Venezuela, Colombia, Ecuador and Haiti">
+<meta property="og:description" content="WORLDSCOPE theater view: Venezuela, Colombia, Ecuador and Haiti">
+<meta property="og:url" content="https://ihelfrich.github.io/worldscope/">
+<meta property="og:site_name" content="WORLDSCOPE">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://rsms.me/">
+<link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/tailwind.css">
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+<script src="https://unpkg.com/lucide@0.452.0/dist/umd/lucide.min.js" defer></script>
+</head><body class="bg-parchment">
+<div class="ws-bg" aria-hidden="true">
+  <canvas id="ws-network"></canvas>
+</div>
+<script type="application/json" id="ws-network-seed">{"day": "2026-11-30", "recurrences": [{"name": "Ukraine", "type": "place", "sections": 10}, {"name": "President", "type": "person", "sections": 9}, {"name": "United Kingdom", "type": "place", "sections": 8}, {"name": "Pakistan", "type": "place", "sections": 8}, {"name": "Australia", "type": "place", "sections": 8}, {"name": "Saudi Arabia", "type": "place", "sections": 7}, {"name": "New York", "type": "place", "sections": 7}, {"name": "Nigeria", "type": "place", "sections": 6}, {"name": "Donald Trump", "type": "person", "sections": 6}, {"name": "New Zealand", "type": "place", "sections": 6}, {"name": "Colombia", "type": "place", "sections": 6}, {"name": "California", "type": "place", "sections": 6}, {"name": "Washington", "type": "place", "sections": 6}, {"name": "Georgia", "type": "place", "sections": 6}, {"name": "Philippines", "type": "place", "sections": 5}, {"name": "Administration", "type": "person", "sections": 5}, {"name": "Thailand", "type": "place", "sections": 5}, {"name": "England", "type": "person", "sections": 5}, {"name": "Lawrence", "type": "person", "sections": 5}, {"name": "Singapore", "type": "place", "sections": 4}, {"name": "Hong Kong", "type": "place", "sections": 4}, {"name": "Charles", "type": "person", "sections": 4}, {"name": "Belgium", "type": "place", "sections": 4}, {"name": "Michael", "type": "person", "sections": 4}, {"name": "Vietnam", "type": "place", "sections": 4}, {"name": "Transportation", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Jackson", "type": "person", "sections": 4}, {"name": "Florida", "type": "place", "sections": 4}, {"name": "Agriculture", "type": "person", "sections": 4}]}</script>
+<script src="../../assets/network.js" defer></script>
+<header class="ws-navbar" x-data="{ open: false }">
+  <div class="mx-auto max-w-7xl px-5 lg:px-8 flex items-center gap-6 py-3">
+    <a href="../../index.html" class="ws-brand text-sm">WORLDSCOPE</a>
+    <nav class="hidden lg:flex items-center gap-5 text-sm font-sans" aria-label="Primary">
+      <a href="../../index.html">Today</a>
+      <a href="../../theaters/">Theaters</a>
+      <a href="../../threads/">Threads</a>
+      <a href="../../research/">Research</a>
+      <a href="../../sections/">Sections</a>
+      <a href="../../briefings/">Archive</a>
+      <a href="../../search/">Search</a>
+    </nav>
+    <div class="flex-1"></div>
+    <a class="hidden lg:inline-block text-xs text-mist hover:text-white pl-4 ml-2 border-l border-white/20"
+       href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer"
+       aria-label="Personal hub (opens in new tab)">helfrich.github.io →</a>
+    <button type="button" class="ws-mobile-toggle" @click="open = !open"
+            :aria-expanded="open.toString()" aria-controls="ws-mobile-menu"
+            aria-label="Toggle navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="!open" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+           stroke-linejoin="round" x-show="open" x-cloak aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <nav id="ws-mobile-menu" class="lg:hidden border-t border-white/10 bg-navy-soft"
+       x-show="open" x-cloak x-transition>
+    <ul class="flex flex-col px-5 py-3 gap-2 text-sm font-sans">
+      <li><a href="../../index.html" class="block py-1.5">Today</a></li>
+      <li><a href="../../theaters/" class="block py-1.5">Theaters</a></li>
+      <li><a href="../../threads/" class="block py-1.5">Threads</a></li>
+      <li><a href="../../research/" class="block py-1.5">Research</a></li>
+      <li><a href="../../sections/" class="block py-1.5">Sections</a></li>
+      <li><a href="../../briefings/" class="block py-1.5">Archive</a></li>
+      <li><a href="../../search/" class="block py-1.5">Search</a></li>
+      <li><a href="https://ihelfrich.github.io/" target="_blank" rel="noopener noreferrer" class="block py-1.5">helfrich.github.io</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="ws-shell">
+  <nav class="ws-crumbs" aria-label="Breadcrumb"><a href="../../index.html">Today</a><span class="sep" aria-hidden="true">/</span><a href="../">Theaters</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Venezuela, Colombia, Ecuador and Haiti</span></nav>
+  <main>
+  
+<h1 class="font-serif text-3xl text-navy mb-1">Venezuela, Colombia, Ecuador and Haiti</h1>
+<p class="font-sans text-sm text-slate mb-4">Theater view for 2026-11-30.
+0 conflict incidents reported today,
+27 local reports, 2 humanitarian or health reports.</p>
+<ul class="font-sans text-sm mb-5 list-disc pl-5">
+
+<li><strong>Conflict incidents:</strong> 0 incidents today, no baseline yet (0 days of history so far)</li>
+<li><strong>Fire detections:</strong> 1170 detections today, no baseline yet (0 days of history so far)</li>
+</ul>
+<div id="theater-map" data-world="../../assets/vendor/countries-50m.json"
+     class="border border-mist mb-2" style="max-width:900px"></div>
+<p class="font-sans text-xs text-slate mb-6">Red: conflict incidents reported by two or more outlets in
+the last 3 days, machine-coded from news by GDELT and not verified. Orange: VIIRS fire
+clusters in the last 24 hours (NASA FIRMS); most fires are agricultural or seasonal, which is why the
+baseline above matters more than the dots.</p>
+<div class="grid lg:grid-cols-2 gap-8">
+<section><h2 class="font-serif text-xl text-navy mb-2">Conflict incidents</h2>
+<p class="text-slate text-sm">Nothing today.</p>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Local reporting</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-el-lunes-30-de-noviembre-de-2026-conozca-las-placas-que-tienen-restriccion-y-los-horarios-3604914" rel="noopener noreferrer">Pico y placa en Bucaramanga para el lunes 30 de noviembre de 2026: conozca las placas que tienen restricción y los horarios</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-lunes-30-de-noviembre-de-2026-estos-carros-y-motos-no-pueden-circular-durante-14-horas-3604910" rel="noopener noreferrer">Pico y placa en Pereira para el lunes 30 de noviembre de 2026: estos carros y motos no pueden circular durante 14 horas</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/cali/evite-multas-pico-y-placa-en-cali-para-el-lunes-30-de-noviembre-de-2026-consulte-que-carros-no-pueden-circular-3604891" rel="noopener noreferrer">¡Evite multas! Pico y placa en Cali para el lunes 30 de noviembre de 2026: consulte qué carros no pueden circular</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-30-de-noviembre-de-2026-conozca-las-restricciones-y-los-horarios-para-carros-motos-y-taxis-3604885" rel="noopener noreferrer">Pico y placa en Medellín para el lunes 30 de noviembre de 2026: conozca las restricciones y los horarios para carros, motos y taxis</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/otras-ciudades/el-doloroso-relato-de-la-mama-de-kevin-acosta-el-nino-que-murio-sin-sus-medicamentos-senti-que-todo-mi-mundo-se-derrumbaba-3605443" rel="noopener noreferrer">El doloroso relato de la mamá de Kevin Acosta, el niño que murió sin sus medicamentos: &#x27;Sentí que todo mi mundo se derrumbaba&#x27;</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/otras-ciudades/balacera-en-montelibano-comerciante-enfrenta-a-tres-asaltantes-que-se-colaron-por-el-porton-electrico-de-su-casa-3605431" rel="noopener noreferrer">Balacera en Montelíbano: comerciante enfrenta a tres asaltantes que se colaron por el portón eléctrico de su casa</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/otras-ciudades/nuevos-detalles-sobre-la-doble-vida-de-jailer-muneton-senalado-secuestrador-y-abatido-en-la-toma-de-rehenes-en-el-exito-de-cartagena-18-millones-3605404" rel="noopener noreferrer">Nuevos detalles sobre la doble vida de Jailer Muñetón, señalado secuestrador y abatido en la toma de rehenes en el Éxito de Cartagena: $18 millones</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.alterpresse.org/Haiti-TiChezBa-Deus-Deronneth-s-interroge-sur-les-relations-entre-Fils-Aime-et-Bukele" rel="noopener noreferrer">Haïti - TiChèzBa : Déus Déronneth s&#x27;interroge sur les relations entre Fils-Aimé et Bukele</a><div class="text-xs text-slate font-sans">AlterPresse (Haiti) · fr · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/economia/cashea-responde-a-el-pitazo-sobre-los-retrasos-en-pagos-su-financiamiento-y-quien-supervisa-sus-operaciones/" rel="noopener noreferrer">Cashea responde a El Pitazo sobre los retrasos en pagos, su financiamiento y quién supervisa sus operaciones</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/internacionales/conservador-partido-popular-gana-en-espana-y-podra-gobernar-con-ultraderecha-con-mas-del-90-escrutado/" rel="noopener noreferrer">Conservador Partido Popular gana en España y podrá gobernar con ultraderecha con más del 90 % escrutado</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/deportes/muere-betulio-gonzalez-tricampeon-mundial-de-boxeo-venezolano/" rel="noopener noreferrer">Muere Betulio González, tricampeón mundial de boxeo venezolano</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/regiones/trabajadores-de-ferrominera-denuncian-presencia-de-hombres-armados-durante-protesta-en-bolivar/" rel="noopener noreferrer">Trabajadores de Ferrominera denuncian presencia de hombres armados durante protesta en Bolívar</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/migracion/plus-ultra-deja-varados-a-18-peloteros-venezolanos-menores-de-edad-en-tenerife-tras-suspension-de-vuelos/" rel="noopener noreferrer">Plus Ultra deja varados a 18 peloteros venezolanos menores de edad en Tenerife tras suspensión de vuelos</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/migracion/venezuela-elimina-el-requisito-de-visa-a-panamenos-que-otras-nacionalidades-la-necesitan/" rel="noopener noreferrer">Venezuela elimina el requisito de visa a panameños: ¿Qué otras nacionalidades la necesitan?</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/opinion/chavismo-pitiyanqui-fase-superior-de-la-delincuencia-en-venezuela/" rel="noopener noreferrer">Chavismo pitiyanqui, fase superior de la delincuencia en Venezuela</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/economia/mapas-de-poder-investiga-quien-financia-a-cashea-como-circula-el-dinero-y-quien-supervisa-sus-operaciones/" rel="noopener noreferrer">Mapas de Poder investiga quién financia a Cashea, cómo circula el dinero y quién supervisa sus operaciones</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/economia/pensionados-denuncian-exterminio-silencioso-con-ingresos-de-14-centavos-de-dolar/" rel="noopener noreferrer">Pensionados denuncian «exterminio silencioso» con ingresos de 14 centavos de dólar</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://elpitazo.net/politica/maria-corina-machado-proyecta-eleccion-presidencial-en-2027-sera-el-ano-de-la-libertad/" rel="noopener noreferrer">María Corina Machado proyecta elección presidencial en 2027: «Será el año de la libertad»</a><div class="text-xs text-slate font-sans">El Pitazo · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/medellin/reves-en-su-propio-fortin-votantes-del-oriente-hundieron-el-area-metropolitana-impulsada-por-uribe-y-rendon-3605402" rel="noopener noreferrer">Revés en su propio fortín: votantes del Oriente hundieron el Área Metropolitana impulsada por Uribe y Rendón</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/barranquilla/su-barrio-esta-en-la-lista-cortes-de-luz-de-hasta-12-horas-este-lunes-30-de-noviembre-en-varios-sectores-de-barranquilla-y-el-area-metropolitana-3605375" rel="noopener noreferrer">¿Su barrio está en la lista? Cortes de luz de hasta 12 horas este lunes 30 de noviembre en varios sectores de Barranquilla y el área metropolitana</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.eltiempo.com/colombia/pereira-despidio-a-su-emblematico-edificio-invico-tras-el-terremoto-cronica-de-una-implosion-controlada-3605382" rel="noopener noreferrer">Pereira despidió a su emblemático edificio Invico tras el terremoto: crónica de una implosión controlada</a><div class="text-xs text-slate font-sans">El Tiempo (Colombia) · es · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://haitiantimes.com/2026/11/29/la-piscine-de-bethesda-church-of-god-29th-anniversary-east-flatbush/" rel="noopener noreferrer">With praise in the streets, La Piscine de Bethesda, Church of God celebrates 29 years on East Flatbush | Photo</a><div class="text-xs text-slate font-sans">Haitian Times · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://lenouvelliste.com/article/274384/salvadoran-president-bukele-issues-new-warning-to-haitian-gangs" rel="noopener noreferrer">Salvadoran President Bukele Issues New Warning to Haitian Gangs</a><div class="text-xs text-slate font-sans">Le Nouvelliste (Haiti) · fr · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.alterpresse.org/Haiti-Bukele-qualifie-de-laches-les-gangs-armes-accuses-de-s-attaquer-aux-personnes-vulnerables" rel="noopener noreferrer">Haïti : Bukele qualifie de « lâches » les gangs armés, accusés de s&#x27;attaquer aux personnes vulnérables</a><div class="text-xs text-slate font-sans">AlterPresse (Haiti) · fr · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.alterpresse.org/Haiti-Insecurite-Elections-la-CEH-reconnait-des-avancees-une-lueur-n-est-pas-encore-le-plein-jour" rel="noopener noreferrer">Haïti-Insécurité-Élections : la CEH reconnaît des avancées, « une lueur n&#x27;est pas encore le plein jour »</a><div class="text-xs text-slate font-sans">AlterPresse (Haiti) · fr · original language, not translated</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://haitiantimes.com/2026/11/28/haiti-petit-goave-vulnerability/" rel="noopener noreferrer">A year after Hurricane Melissa, Haiti’s Petit-Goâve hasn’t moved past emergency phase</a><div class="text-xs text-slate font-sans">Haitian Times · en</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://haitiantimes.com/2026/11/28/haiti-mexico-2026-concacaf-w-quarterfinal/" rel="noopener noreferrer">Haiti faces Mexico in rematch for 2027 Women’s World Cup spot</a><div class="text-xs text-slate font-sans">Haitian Times · en</div></li></ul>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Humanitarian and health</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-situation-report-no-3-july-september-2026" rel="noopener noreferrer">[Haiti] UNICEF Haiti Humanitarian Situation Report No. 3 - July-September 2026</a><div class="text-xs text-slate font-sans">2026-11-30 · reliefweb</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://reliefweb.int/disaster/fl-2026-000201-hti" rel="noopener noreferrer">Haiti: Floods - Oct 2026</a><div class="text-xs text-slate font-sans">2026-10-24 · reliefweb</div></li></ul>
+</section>
+<section><h2 class="font-serif text-xl text-navy mb-2">Wider press</h2>
+<ul class="list-none p-0 m-0"><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss" rel="noopener noreferrer">[Global] Robot dogs join the fight against Haitian gangs</a><div class="text-xs text-slate font-sans">2026-11-30 · foreign-news:al-jazeera-english</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://reliefweb.int/report/haiti/unicef-haiti-humanitarian-situation-report-no-3-july-september-2026" rel="noopener noreferrer">[UN] UNICEF Haiti Humanitarian Situation Report No. 3 - July-September 2026</a><div class="text-xs text-slate font-sans">2026-11-30 · foreign-news:reliefweb--un-ocha</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://economictimes.indiatimes.com/industry/energy/oil-gas/west-asia-crisis-may-push-india-to-source-more-oil-from-us-brazil-and-venezuela-bob/articleshow/136283212.cms" rel="noopener noreferrer">[Brazil] West Asia crisis may push India to source more oil from US, Brazil and Venezuela: BoB</a><div class="text-xs text-slate font-sans">2026-11-30 · gdelt_regions</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://themunicheye.com/breaking-news/bukele-warns-haitian-gang-members-to-surrender-or-face-consequences-1131" rel="noopener noreferrer">[Latin America: narcoeconomy + politics · keywords] Bukele warns Haitian gang members to surrender or face consequences</a><div class="text-xs text-slate font-sans">2026-11-30 · gdelt_gkg</div></li><li class="py-1.5 border-b border-mist/60"><a class="text-navy hover:text-gold" href="https://www.hindustantimes.com/world-news/venezuelans-sour-on-trump-s-post-maduro-strategy-101796008677984.html" rel="noopener noreferrer">[Latin America: narcoeconomy + politics · keywords] Venezuelans Sour on Trump&#x27;s Post-Maduro Strategy</a><div class="text-xs text-slate font-sans">2026-11-30 · gdelt_gkg</div></li></ul>
+</section>
+</div>
+<script type="application/json" id="theater-data">{"name": "Venezuela, Colombia, Ecuador and Haiti", "bbox": [-82.0, -5.1, -59.5, 20.2], "incidents": [], "fires": [{"lat": 9.64342, "lon": -63.56038, "frp": 341.0, "detections": 66, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.560,9.643,9z"}, {"lat": 9.36843, "lon": -67.41455, "frp": 300.4, "detections": 29, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-67.415,9.368,9z"}, {"lat": 9.64931, "lon": -63.62798, "frp": 256.0, "detections": 15, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.628,9.649,9z"}, {"lat": 9.65441, "lon": -63.62404, "frp": 238.4, "detections": 25, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.624,9.654,9z"}, {"lat": 9.62483, "lon": -63.72544, "frp": 217.2, "detections": 22, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.725,9.625,9z"}, {"lat": 11.63275, "lon": -70.23392, "frp": 188.7, "detections": 15, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-70.234,11.633,9z"}, {"lat": 8.6062, "lon": -65.21991, "frp": 153.4, "detections": 15, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-65.220,8.606,9z"}, {"lat": 9.61928, "lon": -63.72336, "frp": 132.6, "detections": 11, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.723,9.619,9z"}, {"lat": 8.55805, "lon": -64.13607, "frp": 124.1, "detections": 13, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-64.136,8.558,9z"}, {"lat": -0.82127, "lon": -78.32271, "frp": 122.8, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-78.323,-0.821,9z"}, {"lat": -0.07615, "lon": -77.6639, "frp": 119.0, "detections": 15, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-77.664,-0.076,9z"}, {"lat": 11.73715, "lon": -70.19425, "frp": 114.7, "detections": 14, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-70.194,11.737,9z"}, {"lat": 8.66818, "lon": -66.4097, "frp": 89.8, "detections": 10, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-66.410,8.668,9z"}, {"lat": 9.37694, "lon": -67.39705, "frp": 85.2, "detections": 10, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-67.397,9.377,9z"}, {"lat": 9.73321, "lon": -63.47267, "frp": 81.7, "detections": 15, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.473,9.733,9z"}, {"lat": 1.86833, "lon": -61.38777, "frp": 81.3, "detections": 7, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-61.388,1.868,9z"}, {"lat": 8.80996, "lon": -68.83553, "frp": 80.9, "detections": 6, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-68.836,8.810,9z"}, {"lat": -2.0037, "lon": -78.34534, "frp": 77.8, "detections": 8, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-78.345,-2.004,9z"}, {"lat": 7.82135, "lon": -63.48353, "frp": 71.3, "detections": 6, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-63.484,7.821,9z"}, {"lat": 9.40116, "lon": -67.33214, "frp": 68.1, "detections": 5, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-67.332,9.401,9z"}, {"lat": 8.49795, "lon": -66.84762, "frp": 68.0, "detections": 7, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-66.848,8.498,9z"}, {"lat": 7.82085, "lon": -66.64365, "frp": 65.3, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-66.644,7.821,9z"}, {"lat": 5.52617, "lon": -68.28656, "frp": 62.3, "detections": 9, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-68.287,5.526,9z"}, {"lat": 9.4524, "lon": -74.81621, "frp": 59.1, "detections": 4, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-74.816,9.452,9z"}, {"lat": 10.05569, "lon": -64.85712, "frp": 57.8, "detections": 9, "url": "https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-64.857,10.056,9z"}]}</script>
+<script src="../../assets/vendor/d3.min.js"></script>
+<script src="../../assets/vendor/topojson-client.min.js"></script>
+<script>
+(function () {
+  var data = JSON.parse(document.getElementById('theater-data').textContent);
+  var el = document.getElementById('theater-map');
+  if (!window.d3 || !window.topojson || !el) return;
+  var w = el.clientWidth || 720, h = Math.round(w * 0.6);
+  var b = data.bbox;
+  var box = {type: 'Feature', geometry: {type: 'Polygon', coordinates: [[
+    [b[0], b[1]], [b[0], b[3]], [b[2], b[3]], [b[2], b[1]], [b[0], b[1]]]]}};
+  var proj = d3.geoMercator().fitSize([w, h], box);
+  var path = d3.geoPath(proj);
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + w + ' ' + h)
+    .attr('role', 'img').attr('aria-label', 'Map of ' + data.name);
+  svg.append('rect').attr('width', w).attr('height', h).attr('fill', '#eef2f6');
+  d3.json(el.dataset.world).then(function (world) {
+    svg.append('g').selectAll('path')
+      .data(topojson.feature(world, world.objects.countries).features)
+      .join('path').attr('d', path).attr('fill', '#fbfaf6').attr('stroke', '#9aa5b1')
+      .attr('stroke-width', 0.6);
+    var fires = svg.append('g');
+    data.fires.forEach(function (f) {
+      if (f.lat == null || f.lon == null) return;
+      var p = proj([f.lon, f.lat]);
+      fires.append('circle').attr('cx', p[0]).attr('cy', p[1])
+        .attr('r', Math.max(2, Math.min(9, Math.sqrt(f.frp) / 3)))
+        .attr('fill', '#d97706').attr('fill-opacity', 0.45)
+        .append('title').text('Fire cluster: ' + f.detections + ' detections, ' + Math.round(f.frp) + ' MW');
+    });
+    var inc = svg.append('g');
+    data.incidents.forEach(function (i) {
+      if (i.lat == null || i.lon == null) return;
+      var p = proj([i.lon, i.lat]);
+      inc.append('a').attr('href', i.url).attr('rel', 'noopener noreferrer')
+        .append('circle').attr('cx', p[0]).attr('cy', p[1])
+        .attr('r', Math.max(4, Math.min(11, 3 + i.outlets / 2)))
+        .attr('fill', '#b91c1c').attr('fill-opacity', 0.75).attr('stroke', '#fff')
+        .append('title').text(i.kind + ' reported at ' + i.place + ' (' + i.outlets + ' outlets, ' + i.date + ')');
+    });
+  });
+})();
+</script>
+
+  </main>
+  <footer class="ws-foot mt-16 pt-5 border-t border-mist font-sans text-xs text-slate flex flex-wrap justify-between gap-3" role="contentinfo">
+    <div>WORLDSCOPE · all records cited inline · raw bundles available per day</div>
+    <div><a href="../../index.html" class="text-navy hover:text-gold no-underline">↑ home</a></div>
+  </footer>
+</div>
+<script>document.addEventListener('DOMContentLoaded',function(){if(window.lucide)window.lucide.createIcons();});</script>
+</body></html>

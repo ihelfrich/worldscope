@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-10-17*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-10-17*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - [[Liveuamap] Iranian President Masoud Pezeshkian said Tehran is facing its toughest siege since the 1979 revolution, accusing Washington of trying to fuel public anger and protests by intensifying economic pressure. - iran.liveuamap.com](https://iran.liveuamap.com) — *2026-10-15*
   > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOZUpORnFwMjBwc1ZzWVdTWGVTUVBGZktsN2N5YnhUY3N6MGdZWm5FZENnMGFRUmdmRHFnWXRlYWNfYnFyY3htTDJQVkVTTEdDUE1fMmNPaFRSWHFHTG0yeW9JbGpCVnBPXzRuSEhJMktRd3ZkV3RuNEJwdjdic1l3Y2sycmc0Vi1neGZYQTF2QzRPVW5HdWR1Ry1WeGY?oc=5" target="_bla
 - [[Liveuamap] A Russian drone attack sparked a fire at an oil depot in the Shepetivka district of Ukraine's Khmelnytskyi region, regional governor Serhii Tiurin reported - Liveuamap](https://liveuamap.com) — *2026-10-15*

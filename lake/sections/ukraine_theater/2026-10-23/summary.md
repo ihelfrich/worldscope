@@ -36,7 +36,7 @@ state: fresh
 - **NEW**  [[FIRMS] thermal anomaly 44.259, 22.715 (FRP 2.61 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@22.715,44.259,9z) — *2026-10-23*
   > VIIRS S-NPP NRT, sat N, acquired 2026-10-23 1147Z, FRP 2.61 MW
 - [[acled exception] UpstreamAuthError]() — *2026-10-23*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] US Secretary of State Marco Rubio and NATO Secretary General Mark Rutte discussed security in the Black Sea. - Liveuamap](https://liveuamap.com) — *2026-10-22*
   > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXM0bXp6MHh4ZnpGYmtIRUFBMF92OU5ndnJwS3M3WFVUWVhNRGgta0hoejBpTnZjVmVIVUhSRFlIRTBsTzZnN2RsVEZlQ0RqVjJ0eVB2d2lnODhUT2xuNERzUmRqZ3Q4WUs3b1k0MEFEc25TbHBCR2ctMWx2RGl2VzVZUEw2N0VTYXU5XzZQblFlUQ?oc=5" target="_blank">US Secret
 - **NEW**  [[Liveuamap] Russia and Ukraine have conducted another exchange of bodies of deceased military personnel in Nova Huta, Belta reports. The exchange took place at the Nova Huta crossing point. The Russian side handed over 252 bodies to Ukraine, while Ukra](https://liveuamap.com) — *2026-10-22*

@@ -16,7 +16,7 @@ state: fresh
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-11-13*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-11-13*
-  > ACLED rejected credentials for Ianthelfrich@gmail.com: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] Ukraine&039;s General Staff: Ukrainian Navy… - Liveuamap](https://liveuamap.com) — *2026-11-13*
   > <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tSjFRYTVTZ3NtRGFCcnBEQW4zRzR6ZWdoMjgwUGY3dHJxRlA4WE9qTUU5U18xbkNJOWR1LTQtcG43SWZvSk9RTHJ4UWZLTXBUY0s5U3IycFpvYXZCM2tR?oc=5" target="_blank">Ukraine&039;s General Staff: Ukrainian Navy…</a>&nbsp;&nbsp;<font color="#6f6f6
 - [[Liveuamap] UKMTO has received a delayed… – Persian Gulf - Liveuamap](https://iran.liveuamap.com) — *2026-11-12*
