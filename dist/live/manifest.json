@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-01T03:09:52Z",
- "generated_ts": 1796094592,
+ "generated_at": "2026-12-01T21:58:18Z",
+ "generated_ts": 1796162298,
  "days": 7,
  "network": true,
  "layers": [
   {
    "layer": "firms",
    "file": "layers/firms.geojson",
-   "count": 364,
-   "freshest_ts": 1796017800,
-   "freshest_at": "2026-11-30T05:50:00Z",
+   "count": 731,
+   "freshest_ts": 1796112540,
+   "freshest_at": "2026-12-01T08:09:00Z",
    "inputs": [
     "lake:firms",
     "live:eonet"
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 108,
-   "freshest_ts": 1796088718,
-   "freshest_at": "2026-12-01T01:31:58Z",
+   "count": 110,
+   "freshest_ts": 1796140781,
+   "freshest_at": "2026-12-01T15:59:41Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,9 +31,9 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 547,
-   "freshest_ts": 1796045761,
-   "freshest_at": "2026-11-30T13:36:01Z",
+   "count": 640,
+   "freshest_ts": 1796122875,
+   "freshest_at": "2026-12-01T11:01:15Z",
    "inputs": [
     "lake:gdacs",
     "live:gdacs_rss",
@@ -44,9 +44,9 @@
   {
    "layer": "conflict",
    "file": "layers/conflict.geojson",
-   "count": 35,
-   "freshest_ts": 1796029416,
-   "freshest_at": "2026-11-30T09:03:36Z",
+   "count": 57,
+   "freshest_ts": 1796122824,
+   "freshest_at": "2026-12-01T11:00:24Z",
    "inputs": [
     "lake:acled",
     "lake:conflict_events",
@@ -64,9 +64,9 @@
   {
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
-   "count": 116,
-   "freshest_ts": 1796094592,
-   "freshest_at": "2026-12-01T03:09:52Z",
+   "count": 119,
+   "freshest_ts": 1796162298,
+   "freshest_at": "2026-12-01T21:58:18Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -76,9 +76,9 @@
   {
    "layer": "flights",
    "file": "layers/flights.geojson",
-   "count": 84,
-   "freshest_ts": 1796029418,
-   "freshest_at": "2026-11-30T09:03:38Z",
+   "count": 92,
+   "freshest_ts": 1796122827,
+   "freshest_at": "2026-12-01T11:00:27Z",
    "inputs": [
     "lake:vip_flights"
    ],
@@ -87,9 +87,9 @@
   {
    "layer": "weather_alerts",
    "file": "layers/weather_alerts.geojson",
-   "count": 9,
-   "freshest_ts": 1796091900,
-   "freshest_at": "2026-12-01T02:25:00Z",
+   "count": 25,
+   "freshest_ts": 1796161500,
+   "freshest_at": "2026-12-01T21:45:00Z",
    "inputs": [
     "lake:weather",
     "live:nws_alerts"
@@ -100,8 +100,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1796094592,
-   "freshest_at": "2026-12-01T03:09:52Z",
+   "freshest_ts": 1796162298,
+   "freshest_at": "2026-12-01T21:58:18Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -113,21 +113,21 @@
    "name": "lake:firms",
    "layer": "firms",
    "ok": true,
-   "count": 364,
+   "count": 738,
    "error": null
   },
   {
    "name": "lake:usgs_quakes+weather",
    "layer": "quakes",
    "ok": true,
-   "count": 90,
+   "count": 106,
    "error": null
   },
   {
    "name": "lake:gdacs",
    "layer": "gdacs",
    "ok": true,
-   "count": 411,
+   "count": 511,
    "error": null
   },
   {
@@ -141,21 +141,21 @@
    "name": "lake:conflict_events",
    "layer": "conflict",
    "ok": true,
-   "count": 35,
+   "count": 59,
    "error": null
   },
   {
    "name": "lake:ukraine_theater",
    "layer": "ukraine",
    "ok": true,
-   "count": 53,
+   "count": 66,
    "error": null
   },
   {
    "name": "lake:vip_flights",
    "layer": "flights",
    "ok": true,
-   "count": 84,
+   "count": 92,
    "error": null
   },
   {
@@ -176,7 +176,7 @@
    "name": "live:usgs",
    "layer": "quakes",
    "ok": true,
-   "count": 35,
+   "count": 10,
    "error": null,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
   },
@@ -184,7 +184,7 @@
    "name": "live:gdacs_rss",
    "layer": "gdacs",
    "ok": true,
-   "count": 158,
+   "count": 180,
    "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
@@ -264,7 +264,7 @@
    "name": "live:nws_alerts",
    "layer": "weather_alerts",
    "ok": true,
-   "count": 9,
+   "count": 25,
    "error": null,
    "url": "https://api.weather.gov/alerts/active?status=actual&severity=Extreme,Severe"
   },
@@ -277,13 +277,13 @@
   }
  ],
  "counts": {
-  "firms": 364,
-  "quakes": 108,
-  "gdacs": 547,
-  "conflict": 35,
-  "ukraine": 116,
-  "flights": 84,
-  "weather_alerts": 9,
+  "firms": 731,
+  "quakes": 110,
+  "gdacs": 640,
+  "conflict": 57,
+  "ukraine": 119,
+  "flights": 92,
+  "weather_alerts": 25,
   "watch_areas": 6
  },
  "note": "Analytic context only. Not safety or navigation guidance."
