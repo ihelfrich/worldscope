@@ -1,0 +1,65 @@
+---
+section: theater_news
+title: Local and regional reporting by theater
+date: 2026-12-03
+record_count: 825
+new_today: 650
+state: fresh
+---
+
+## Local and regional reporting by theater
+
+650 new of 825 total items today.
+
+- **NEW**  [الأمم المتحدة تكشف عن تعرض دار ضيافة إنسانية في نيالا لهجوم بمسيرة](https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%aa%d8%b9%d8%b1%d8%b6-%d8%af%d8%a7%d8%b1-%d8%b6%d9%8a%d8%a7%d9%81%d8%a9-%d8%a5%d9%86) — *2026-12-03*
+  > نيالا-3 ديسمبر 2026-راديو دبنقاكشفت المنسقة المقيمة للأمم المتحدة ومنسقة الشؤون الإنسانية في السودان، دينيس براون... The post الأمم المتحدة تكشف عن تعرض دار ضيافة إنسانية في نيالا لهجوم بمسيرة appeared first on Dabanga Radio TV Online .
+- **NEW**  [السودان يرحب بانسحاب الامارات من الرباعية وواشنطن تدعو لهدنة إنسانية](https://www.dabangasudan.org/ar/all-news/article/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%b1%d8%ad%d8%a8-%d8%a8%d8%a7%d9%86%d8%b3%d8%ad%d8%a7%d8%a8-%d8%a7%d9%84%d8%a7%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d8%a8) — *2026-12-03*
+  > أمستردام-3 ديسمبر 2026-راديو دبنقارحبت وزارة الخارجية السودانية بإعلان دولة الإمارات انسحابها من الرباعية مبينة أن... The post السودان يرحب بانسحاب الامارات من الرباعية وواشنطن تدعو لهدنة إنسانية appeared first on Dabanga Radio TV Online .
+- **NEW**  [Kenya begins commercial oil production under 75:20:5 revenue-sharing formula](https://eyeradio.org/kenya-begins-commercial-oil-production-under-75205-revenue-sharing-formula/?utm_source=rss&utm_medium=rss&utm_campaign=kenya-begins-commercial-oil-production-under-75205-revenue-sharing-formula) — *2026-12-03*
+  > Kenya has officially begun commercial oil production from fields in the South Lokichar Basin in Turkana County, under a proposed revenue-sharing arrangement that allocates 75 per cent to the national government, 20 per cent to Turkana County and 5 per cent to the local community.
+- **NEW**  [SPLM gubernatorial spirant Mujung calls for delegate verification ahead of primaries](https://eyeradio.org/splm-gubernatorial-spirant-mujung-calls-for-delegate-verification-ahead-of-primaries/?utm_source=rss&utm_medium=rss&utm_campaign=splm-gubernatorial-spirant-mujung-calls-for-delegate-verification-ahead-of-primaries) — *2026-12-03*
+  > Central Equatoria State SPLM governorship candidate, Rabi Mujung Emmanuel, has called for thorough verification of delegates ahead of the party’s upcoming primaries and congress, warning against possible irregularities in the electoral process. The call follows concerns raised by
+- **NEW**  [Juba to form national body to coordinate with AU-IGAD-UN peace task force](https://eyeradio.org/juba-to-form-national-body-to-coordinate-with-au-igad-un-peace-task-force/?utm_source=rss&utm_medium=rss&utm_campaign=juba-to-form-national-body-to-coordinate-with-au-igad-un-peace-task-force) — *2026-12-03*
+  > The South Sudan government is expected to establish a national body to work directly with a joint African Union, Intergovernmental Authority on Development (IGAD) and United Nations Task Force tasked with supporting the country’s political transition and implementation of the Rev
+- **NEW**  [60,000 people living with HIV in Kogi, says agency](https://www.premiumtimesng.com/regional/north-central/929764-60000-people-living-with-hiv-in-kogi-says-agency.html) — *2026-12-03*
+  > The state agency says about 40,000 people are receiving treatment, while new national figures show that one in five Nigerians living with HIV remains unaware of their status. The post 60,000 people living with HIV in Kogi, says agency appeared first on Premium Times Nigeria .
+- **NEW**  [Nigeria rejects US pressure to delegitimise ICC](https://www.premiumtimesng.com/foreign/world-foreign/929762-nigeria-rejects-us-pressure-to-delegitimise-icc.html) — *2026-12-03*
+  > He said the pressure aims to weaken the global institution. The post Nigeria rejects US pressure to delegitimise ICC appeared first on Premium Times Nigeria .
+- **NEW**  [CAF Awards: Motsepe hails Nigeria’s football heritage](https://www.premiumtimesng.com/sports/football/929757-caf-awards-motsepe-hails-nigerias-football-heritage.html) — *2026-12-03*
+  > Mr Motsepe spoke on Wednesday on the sidelines of the awards ceremony at the Wole Soyinka Centre for Culture and the Creative Arts, Iganmu, Lagos The post CAF Awards: Motsepe hails Nigeria’s football heritage appeared first on Premium Times Nigeria .
+- **NEW**  [Nigeria’s creative economy can generate $250bn, NIPSS says](https://www.premiumtimesng.com/regional/north-central/929753-nigerias-creative-economy-can-generate-250bn-nipss-says.html) — *2026-12-03*
+  > NIPSS Director-General, Ayo Omotayo, said the sector could become a major contributor to Nigeria’s ambition of building a $1 trillion economy by 2030 The post Nigeria’s creative economy can generate $250bn, NIPSS says appeared first on Premium Times Nigeria .
+- **NEW**  [Yilwatda denies backing rainbow coalition, insists APC united in Plateau](https://www.premiumtimesng.com/regional/north-central/929750-yilwatda-denies-backing-rainbow-coalition-insists-apc-united-in-plateau.html) — *2026-12-03*
+  > Mr Yilwatda spoke on Wednesday while addressing APC stakeholders from Plateau South Senatorial District during meetings in Shendam and Langtang North local government areas The post Yilwatda denies backing rainbow coalition, insists APC united in Plateau appeared first on Premium
+- **NEW**  [Court restrains EFCC from investigating archbishop suspended for alleged corruption](https://www.premiumtimesng.com/regional/ssouth-east/929746-court-restrains-efcc-from-investigating-archbishop-suspended-for-alleged-corruption.html) — *2026-12-03*
+  > The judge said the anti-graft agency should stay all actions, including sending an invitation letter, prosecuting, arresting or detaining Alexander Ibezim, the suspended bishop of the Anglican Diocese of Awka, until the substantive matter was determined. The post Court restrains 
+- **NEW**  [Police arrest 41 suspected bandits, informants; uncover arms in Kaduna](https://www.premiumtimesng.com/regional/nwest/929741-police-arrest-41-suspected-bandits-informants-uncover-arms-in-kaduna.html) — *2026-12-03*
+  > The commissioner said the Anti-Kidnapping Unit intercepted and arrested two suspects in Zaria on 21 November at about 5 a.m., following credible intelligence. The post Police arrest 41 suspected bandits, informants; uncover arms in Kaduna appeared first on Premium Times Nigeria .
+- **NEW**  [Nigeria suffers major “blackout” at 2026 CAF Awards](https://www.premiumtimesng.com/sports/football/929736-nigeria-suffers-major-blackout-at-2026-caf-awards.html) — *2026-12-03*
+  > Nigeria’s absence was particularly significant in the Women’s Player of the Year category, where the country had dominated since the award’s inception in 2001, winning it a record 13 times. The post Nigeria suffers major “blackout” at 2026 CAF Awards appeared first on Premium Tim
+- **NEW**  [Impressive Semi Ajayi wins Hull City Player of the Month](https://www.premiumtimesng.com/sports/football/929733-impressive-semi-ajayi-wins-hull-city-player-of-the-month.html) — *2026-12-03*
+  > The Nigerian international featured in every minute of Hull City's four matches during the month, earning recognition for his consistency and commanding displays at the back under head coach Sergej Jakirović The post Impressive Semi Ajayi wins Hull City Player of the Month appear
+- **NEW**  [After CAF Awards, Sanwo-Olu targets FIFA competition for Lagos](https://www.premiumtimesng.com/sports/football/929728-after-caf-awards-sanwo-olu-targets-fifa-competition-for-lagos.html) — *2026-12-03*
+  > The governor's ambition stretches beyond the CAF Awards, with Lagos hoping to position itself as a future host of one of FIFA's major competitions The post After CAF Awards, Sanwo-Olu targets FIFA competition for Lagos appeared first on Premium Times Nigeria .
+- **NEW**  [CAF Awards: Teboho Mokoena celebrates historic double, targets AFCON glory for South Africa](https://www.premiumtimesng.com/sports/football/929725-caf-awards-teboho-mokoena-celebrates-historic-double-targets-afcon-glory-for-south-africa.html) — *2026-12-03*
+  > Mokoena made it clear that he does not intend to rest on his achievements, with his immediate ambition extending beyond individual honours to a major international prize with South Africa The post CAF Awards: Teboho Mokoena celebrates historic double, targets AFCON glory for Sout
+- **NEW**  [Nigerian businessman, seven others charged for allegedly transporting illegal crude worth N1.5 billion](https://www.premiumtimesng.com/regional/south-south-regional/929640-nigerian-businessman-seven-others-charged-for-allegedly-transporting-illegal-crude-worth-n1-5-billion.html) — *2026-12-03*
+  > The defendants are accused of conspiring to deal in petroleum products without lawful authority or an appropriate licence, transporting crude oil without a licence and carrying out loading or trans-shipment operations at an unauthorised location. The post Nigerian businessman, se
+- **NEW**  [Morocco dominate CAF Awards in Lagos as Hakimi retains top prize](https://www.premiumtimesng.com/sports/football/929719-morocco-dominate-caf-awards-in-lagos-as-hakimi-retains-top-prize.html) — *2026-12-03*
+  > Achraf Hakimi claimed Men’s Player of the Year, while Morocco also grabbed team, coaching and club honours at the ceremony in Lagos The post Morocco dominate CAF Awards in Lagos as Hakimi retains top prize appeared first on Premium Times Nigeria .
+- **NEW**  [2027: INEC receives over 847 accreditation applications – Amupitan](https://www.premiumtimesng.com/news/more-news/929717-2027-inec-receives-over-847-accreditation-applications-amupitan.html) — *2026-12-03*
+  > Mr Amupitan says accreditation of journalists comes with a responsibility to uphold accuracy, fairness, professional ethics and security protocols, particularly on election days when public reliance on credible journalism is highest The post 2027: INEC receives over 847 accredita
+- **NEW**  [Tchad : le ministère de la Culture veut sortir les promoteurs culturels de l’informel](https://tchadinfos.com/2026/12/03/tchad-le-ministere-de-la-culture-veut-sortir-les-promoteurs-culturels-de-linformel/) — *2026-12-03*
+  > Au Tchad, de nombreux promoteurs culturels exercent encore dans l’informel. Une situation qui fragilise l’industrie culturelle et entraîne des difficultés dans l’organisation des activités, la gestion des contrats et les relations entre les différents acteurs du secteur. Face à c
+- **NEW**  [Justice : au lendemain de sa libération, Idriss Youssouf Boy quitte le pays](https://tchadinfos.com/2026/12/03/justice-au-lendemain-de-sa-liberation-idriss-youssouf-boy-quitte-le-pays/) — *2026-12-03*
+  > L’ancien directeur de cabinet civil de la présidence tchadienne, Idriss Youssouf Boy, a quitté N’Djamena ce jeudi 3 décembre au matin à destination de l’étranger, pour y effectuer un bilan de santé et retrouver sa famille, a appris Tchadinfos. Ce départ intervient quelques heures
+- **NEW**  [Senate fixes Dec. 29 for 2027 budget presentation](https://dailytrust.com/senate-fixes-dec-29-for-2027-budget-presentation/) — *2026-12-03*
+  > The Senate has fixed December 29, 2026, for President Bola Tinubu to present the 2027 Appropriation Bill to a joint session of the National Assembly. Senate President Godswill Akpabio announced the date on Wednesday after the Senate suspended plenary to allow lawmakers to partici
+- **NEW**  [Three-day gridlock on Abuja-Kaduna road](https://dailytrust.com/three-day-gridlock-on-abuja-kaduna-road/) — *2026-12-03*
+  > For three days running, trips along the Kaduna-Abuja highway were crippled by gridlock due to ongoing road construction, impatient driving and numerous heavy-duty vehicles, with many travellers stranded in traffic for hours. The situation also provided an opportunity for commerci
+- **NEW**  [Qaramada Midoobay oo ka digtay macluul sii xoogeysanaysa oo ka jirta Soomaaliya, Suudaan iyo Koonfurta Suudaan](https://shabellemedia.com/qaramada-midoobay-oo-ka-digtay-macluul-sii-xoogeysanaysa-oo-ka-jirta-soomaaliya-suudaan-iyo-koonfurta-suudaan/) — *2026-12-03*
+  > NEW YORK – Xoghayaha Guud ee Qaramada Midoobay, Antonio Guterres, ayaa Arbacadii ka digay in malaayiin qof oo ku nool Soomaaliya, Suudaan iyo Koonfurta Suudaan ay wajahaan xaalad macluul oo sii xumaanaysa, isaga oo beesha caalamka ugu baaqay in ay si degdeg ah u tallaabo qaaddo k
+- **NEW**  [UN chief warns of famine threat in Somalia, South Sudan, Sudan](https://shabellemedia.com/un-chief-warns-of-famine-threat-in-somalia-south-sudan-sudan/) — *2026-12-03*
+  > NEW YORK – UN Secretary-General Antonio Guterres warned on Wednesday that millions of people in Somalia, South Sudan and Sudan are facing a worsening hunger crisis, urging the international community to act before famine takes hold. “The warning signs of famine are flashing red,”
+
+_(800 additional items in raw.jsonl)_
