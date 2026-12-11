@@ -1,0 +1,65 @@
+---
+section: theater_news
+title: Local and regional reporting by theater
+date: 2026-12-11
+record_count: 818
+new_today: 646
+state: fresh
+---
+
+## Local and regional reporting by theater
+
+646 new of 818 total items today.
+
+- **NEW**  [Dabanga marks 18 years of giving Sudan’s marginalised a voice](https://www.dabangasudan.org/en/all-news/article/dabanga-marks-18-years-of-giving-sudans-marginalised-a-voice) — *2026-12-11*
+  > Dabanga has marked 18 years of continuous broadcasting, with former government officials, journalists and displaced... The post Dabanga marks 18 years of giving Sudan’s marginalised a voice appeared first on Dabanga Radio TV Online .
+- **NEW**  [Dinka Ngok-Messiriyia conference ends with call for peaceful coexistence](https://www.radiotamazuj.org/en/news/article/dinka-ngok-messiriyia-conference-ends-with-call-for-peaceful-coexistence) — *2026-12-11*
+  > The Dinka Ngok in South Sudan’s Abyei area and their neighboring Messiriya tribesmen from Sudan The post Dinka Ngok-Messiriyia conference ends with call for peaceful coexistence appeared first on Radio Tamazuj .
+- **NEW**  [Buay’s group says Juba return is peace deal, not surrender](https://www.radiotamazuj.org/en/news/article/buays-group-says-juba-return-is-peace-deal-not-surrender) — *2026-12-11*
+  > The former rebel group led by Gen. Stephen Buay Rolnyang has defended its return to The post Buay’s group says Juba return is peace deal, not surrender appeared first on Radio Tamazuj .
+- **NEW**  [AMDISS awards two journalists in 2026 court reporting competition](https://www.radiotamazuj.org/en/news/article/amdiss-awards-two-journalists-in-2026-court-reporting-competition) — *2026-12-11*
+  > The Association for Media Development in South Sudan (AMDISS) has awarded two journalists for their The post AMDISS awards two journalists in 2026 court reporting competition appeared first on Radio Tamazuj .
+- **NEW**  [One killed, another wounded in Abiemnhom ambush](https://www.radiotamazuj.org/en/news/article/one-killed-another-wounded-in-abiemnhom-ambush) — *2026-12-11*
+  > Local authorities and the police in Ruweng Administrative Area said one person was killed and The post One killed, another wounded in Abiemnhom ambush appeared first on Radio Tamazuj .
+- **NEW**  [IDPs and refugees’ coordination body wants Al-Bashir, Haroun surrendered to ICC](https://www.radiotamazuj.org/en/news/article/idps-and-refugees-coordination-body-wants-al-bashir-haroun-surrendered-to-icc) — *2026-12-11*
+  > The General Coordination of Displaced Persons and Refugees in Sudan has renewed calls for the The post IDPs and refugees’ coordination body wants Al-Bashir, Haroun surrendered to ICC appeared first on Radio Tamazuj .
+- **NEW**  [Voter registration officials in Leer complain of unpaid wages](https://www.radiotamazuj.org/en/news/article/voter-registration-officials-in-leer-complain-of-unpaid-wages) — *2026-12-11*
+  > More than 300 people employed by the National Elections Commission (NEC) to conduct voter registration The post Voter registration officials in Leer complain of unpaid wages appeared first on Radio Tamazuj .
+- **NEW**  [Troika urges South Sudan leaders to focus on peace, accountability](https://www.radiotamazuj.org/en/news/article/troika-urges-south-sudan-leaders-to-focus-on-peace-accountability) — *2026-12-11*
+  > The Embassies of the Kingdom of Norway, the United Kingdom of Great Britain and Northern The post Troika urges South Sudan leaders to focus on peace, accountability appeared first on Radio Tamazuj .
+- **NEW**  [Hemedti denies foreign backing, responsibility for El Fasher killings](https://www.radiotamazuj.org/en/news/article/hemedti-denies-foreign-backing-responsibility-for-el-fasher-killings) — *2026-12-11*
+  > The leader of Sudan’s paramilitary Rapid Support Forces (RSF), Mohamed Hamdan Dagalo, has denied receiving The post Hemedti denies foreign backing, responsibility for El Fasher killings appeared first on Radio Tamazuj .
+- **NEW**  [Sudan’s Burhan rejects truce he says RSF could exploit](https://www.radiotamazuj.org/en/news/article/sudans-burhan-rejects-truce-he-says-rsf-could-exploit) — *2026-12-11*
+  > Sudan’s military leader Abdel Fattah al-Burhan has rejected any externally imposed humanitarian truce, saying the The post Sudan’s Burhan rejects truce he says RSF could exploit appeared first on Radio Tamazuj .
+- **NEW**  [Op-Ed| Innovation and investment for the EAC dingle digital market: Why East Africa’s digital transformation matters beyond its borders](https://www.radiotamazuj.org/en/news/article/op-ed-innovation-and-investment-for-the-eac-dingle-digital-market-why-east-africas-digital-transformation-matters-beyond-its-borders) — *2026-12-11*
+  > East Africa is a global leader in digital financial innovation. According to the GSMA (Global The post Op-Ed| Innovation and investment for the EAC dingle digital market: Why East Africa’s digital transformation matters beyond its borders appeared first on Radio Tamazuj .
+- **NEW**  [RJMEC warns ceasefire monitoring suspension could threaten peace ahead of elections](https://eyeradio.org/rjmec-warns-ceasefire-monitoring-suspension-could-threaten-peace-ahead-of-elections/?utm_source=rss&utm_medium=rss&utm_campaign=rjmec-warns-ceasefire-monitoring-suspension-could-threaten-peace-ahead-of-elections) — *2026-12-11*
+  > The Reconstituted Joint Monitoring and Evaluation Commission (RJMEC) has warned that the planned suspension of ceasefire monitoring operations could undermine peace and security as South Sudan prepares for the February 2027 elections. The warning follows an announcement by the Ce
+- **NEW**  [Luri residents urged to report and boycott child marriages](https://eyeradio.org/luri-residents-urged-to-report-and-boycott-child-marriages/?utm_source=rss&utm_medium=rss&utm_campaign=luri-residents-urged-to-report-and-boycott-child-marriages) — *2026-12-11*
+  > An advocate has urged community members in Luri Payam of Juba County to report parents and individuals arranging marriages for underage girls and refuse to attend such ceremonies to discourage child marriage. Nyadiew Thomas, Executive Director of Action for Child Development, mad
+- **NEW**  [Tut Gatluak says reconciliation among Unity State leaders is key to lasting peace](https://eyeradio.org/tut-gatluak-says-reconciliation-among-unity-state-leaders-is-key-to-lasting-peace/?utm_source=rss&utm_medium=rss&utm_campaign=tut-gatluak-says-reconciliation-among-unity-state-leaders-is-key-to-lasting-peace) — *2026-12-11*
+  > South Sudan’s Presidential Security Advisor, Tut Gatluak Manime, has described his reconciliation with Lieutenant General Stephen Buay and the caretaker governor of Unity State as an important step towards promoting peace and unity in the state. Gatluak made the remarks after the
+- **NEW**  [Chief Justice appoints judges to handle 2027 election disputes](https://eyeradio.org/chief-justice-appoints-judges-to-handle-2027-election-disputes/?utm_source=rss&utm_medium=rss&utm_campaign=chief-justice-appoints-judges-to-handle-2027-election-disputes) — *2026-12-11*
+  > Chief Justice Dr. Benjamin Baak Deng has appointed judges to preside over special competent courts across the country to handle disputes arising from the February 2027 elections. The appointments were announced in an Administrative Order issued on Thursday, following recommendati
+- **NEW**  [Lady Kola wins international award in Tanzania](https://eyeradio.org/lady-kola-wins-international-award-in-tanzania/?utm_source=rss&utm_medium=rss&utm_campaign=lady-kola-wins-international-award-in-tanzania) — *2026-12-11*
+  > Musician Lady Kola has won an international award at the 2026 Zikomo Africa and Caribbean Awards held in Dar es Salaam, Tanzania. The Afrobeat and Dancehall artist announced the achievement on social media following the awards ceremony held on December 9, expressing pride in repr
+- **NEW**  [Innovation and Investment for the EAC Single Digital Market: Why East Africa’s Digital Transformation Matters Beyond Its Borders](https://eyeradio.org/innovation-and-investment-for-the-eac-single-digital-market-why-east-africas-digital-transformation-matters-beyond-its-borders/?utm_source=rss&utm_medium=rss&utm_campaign=innovation-and-investment-for-the-eac-single-digital-market-why-east-africas-digital-transformation-matters-beyond-its-borders) — *2026-12-11*
+  > East Africa is a global leader in digital financial innovation. According to the GSMA (Global System for Mobile Communications Association), the region accounted for almost half of the global increase in monthly active mobile money accounts in 2025. Over 200 million people use di
+- **NEW**  [PDM leader Josephine Lagu suspends presidential bid, cites father’s death](https://eyeradio.org/pdm-leader-josephine-lagu-suspends-presidential-bid-cites-fathers-death/?utm_source=rss&utm_medium=rss&utm_campaign=pdm-leader-josephine-lagu-suspends-presidential-bid-cites-fathers-death) — *2026-12-11*
+  > The People’s Democratic Movement (PDM) says its leader, Josephine Lagu Yanga, has suspended her bid for the presidency in South Sudan’s February 2027 general elections, citing the death of her father, General Joseph Lagu Yanga. In a statement dated December 8, 2026, the party sai
+- **NEW**  [“We cannot care more than you do”: US Ambassador challenges South Sudan’s leaders](https://eyeradio.org/we-cannot-care-more-than-you-do-us-ambassador-challenges-south-sudans-leaders/?utm_source=rss&utm_medium=rss&utm_campaign=we-cannot-care-more-than-you-do-us-ambassador-challenges-south-sudans-leaders) — *2026-12-11*
+  > US Ambassador to South Sudan Michael Adler has challenged the government to take greater responsibility for addressing the country’s worsening humanitarian crisis, saying international partners cannot care more about the South Sudanese people than their own government. He blamed 
+- **NEW**  [“Talk of elections must not distract attention from public revenue accountability, humanitarian assistance” – Troika](https://eyeradio.org/talk-of-elections-must-not-distract-attention-from-public-revenue-accountability-humanitarian-assistance-troika/?utm_source=rss&utm_medium=rss&utm_campaign=talk-of-elections-must-not-distract-attention-from-public-revenue-accountability-humanitarian-assistance-troika) — *2026-12-11*
+  > The Embassies of Norway, the United Kingdom and the United States have called on South Sudan’s leaders to prioritise peace, accountability in the management of public revenue and unhindered humanitarian assistance, saying discussions about elections must not distract from the cou
+- **NEW**  [Netanyahu Ousted as Israel’s Prime Minister, Eisenkot Takes Over](https://eyeradio.org/netanyahu-ousted-as-israels-prime-minister-eisenkot-takes-over/?utm_source=rss&utm_medium=rss&utm_campaign=netanyahu-ousted-as-israels-prime-minister-eisenkot-takes-over) — *2026-12-11*
+  > Benjamin Netanyahu has been ousted as Israel’s prime minister after parliament approved a new government led by former military chief Gadi Eisenkot, ending Netanyahu’s latest period in power. The Knesset voted 58 to 50 in favour of Eisenkot’s coalition, with 11 lawmakers abstaini
+- **NEW**  [Berlin sans Berlin : Et si l'Afrique était au cœur d'un nouveau partage du monde ?](https://lefaso.net/spip.php?article151427) — *2026-12-11*
+  > Changer de partenaire, est-ce véritablement changer de système de dépendance ? Alors que les grandes puissances multiplient les offensives diplomatiques, économiques et stratégiques sur le continent africain, Lébouré Crépin Zanzé invite les dirigeants et les peuples africains à f
+- **NEW**  [11-Décembre 2026 au Burkina Faso : Suivez le défilé civilo-militaire en direct sur Lefaso.net](https://lefaso.net/spip.php?article151398) — *2026-12-11*
+  > À l'occasion de la célébration du 11-Décembre 2026, suivez en direct sur Lefaso.net le grand défilé civilo-militaire marquant la commémoration de la fête nationale du Burkina Faso. Un rendez-vous placé sous le signe du patriotisme, de la cohésion et de la célébration de la Nation
+- **NEW**  [Nuit des droits humains 2026 : L’Université Aube Nouvelle remporte la 4e édition à Ouagadougou](https://burkina24.com/2026/12/11/nuit-des-droits-humains-2026-luniversite-aube-nouvelle-remporte-la-4e-edition-a-ouagadougou/) — *2026-12-11*
+  > Organisée à l’occasion de la Journée internationale des droits de l’homme et de la campagne des seize jours d’activisme contre les violences basées sur le genre (VBG), la 4e édition de la Nuit des droits humains a rendu son verdict dans la soirée du jeudi 10 décembre 2026 à Ouaga
+- **NEW**  [« 16 films, une cause » : 16 œuvres distinguées au terme de la 5e édition](https://burkina24.com/2026/12/11/16-films-une-cause-16-oeuvres-distinguees-au-terme-de-la-5e-edition/) — *2026-12-11*
+  > La cinquième édition du Festival international « 16 films, une cause » a refermé ses portes le jeudi 10 décembre 2026 à l’Agence burkinabè de la cinématographie et de l’audiovisuel (ABCA), à Ouagadougou. Au terme de deux semaines de projections et de débats, les 16 films retenus 
+
+_(793 additional items in raw.jsonl)_
