@@ -2,64 +2,64 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-13
-record_count: 38
-new_today: 12
+record_count: 318
+new_today: 74
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-12 new of 38 total items today.
+74 new of 318 total items today.
 
-- [[FIRMS] thermal anomaly 48.973, 23.915 (FRP 1.27 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@23.915,48.973,9z) — *2026-12-12*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-12 0005Z, FRP 1.27 MW
-- [[FIRMS] thermal anomaly 48.974, 23.914 (FRP 1.17 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@23.914,48.974,9z) — *2026-12-12*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-12 0143Z, FRP 1.17 MW
-- **NEW**  [[FIRMS] thermal anomaly 44.449, 22.713 (FRP 5.09 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@22.713,44.449,9z) — *2026-12-12*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-12 1129Z, FRP 5.09 MW
-- **NEW**  [[FIRMS] thermal anomaly 49.371, 32.066 (FRP 1.02 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@32.066,49.371,9z) — *2026-12-12*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-12 2345Z, FRP 1.02 MW
-- **NEW**  [[FIRMS] thermal anomaly 45.374, 30.925 (FRP 1.56 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@30.925,45.374,9z) — *2026-12-12*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-12 2345Z, FRP 1.56 MW
-- **NEW**  [[FIRMS] thermal anomaly 45.358, 30.902 (FRP 2.99 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@30.902,45.358,9z) — *2026-12-12*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-12 2345Z, FRP 2.99 MW
-- **NEW**  [[FIRMS] thermal anomaly 49.374, 32.062 (FRP 1.93 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@32.062,49.374,9z) — *2026-12-13*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-13 0126Z, FRP 1.93 MW
-- **NEW**  [[FIRMS] thermal anomaly 49.374, 32.062 (FRP 2.52 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@32.062,49.374,9z) — *2026-12-13*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-13 0126Z, FRP 2.52 MW
-- **NEW**  [[FIRMS] thermal anomaly 45.123, 25.413 (FRP 1.33 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@25.413,45.123,9z) — *2026-12-13*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-13 0126Z, FRP 1.33 MW
-- [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-13*
-  > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-13*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[acled exception] UpstreamAuthError]() — *2026-12-13*
-  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
-- **NEW**  [[Copernicus EMS error] all endpoints 4xx/5xx](https://emergency.copernicus.eu/mapping/list-of-activations-rapid?title=&country=UKR) — *2026-12-13*
-  > all known activation-list URLs returned non-200
-- **NEW**  [[Liveuamap error] HTTP 503](https://news.google.com/rss/search?q=site%3Aliveuamap.com&hl=en-US&gl=US&ceid=US:en) — *2026-12-13*
-  > primary feed retired; Google News proxy also unreachable
-- **NEW**  [[UA Ministry of Defence] Бойові втрати ворога на 13 грудня 2026 року](https://mod.gov.ua/news/bojovi-vtrati-voroga-na-13-grudnya-2026-roku) — *2026-12-13*
-  > Втрати ворога за 12 грудня 2026 року: знищено 1 552 російських військових, 663 БПЛА, 14 артилерійських систем.
-- **NEW**  [[UA Ministry of Defence] Уряд підтримав ініціативу Міноборони щодо збільшення до 365 днів строків валютних розрахунків для підприємств ОПК](https://mod.gov.ua/news/uryad-pidtrimav-inicziativu-minoboroni-shhodo-zbilshennya-do-365-dniv-strokiv-valyutnih-rozrahunkiv-dlya-pidpriyemstv-opk) — *2026-12-12*
-  > Кабмін за ініціативою Міноборони рекомендував НБУ збільшити строк валютних розрахунків за імпортними операціями підприємств ОПК і Defence City до 365 днів.
-- [[UA Ministry of Defence] Міноборони стягнуло 169 млн грн з іноземного постачальника за рішенням міжнародного арбітражу](https://mod.gov.ua/news/minoborony-stiahnulo-169-mln-hrn-z-inozemnoho-postachalnyka-za-rishenniam-mizhnarodnoho-arbitrazhu) — *2026-12-12*
-  > Міжнародний арбітраж зобов'язав іноземного постачальника повернути передоплату та сплатити штрафні санкції. На рахунок Міноборони надійшло 169,4 млн грн.
-- [[UA Ministry of Defence] Бойові втрати ворога на 12 грудня 2026 року](https://mod.gov.ua/news/bojovi-vtrati-voroga-na-12-grudnya-2026-roku) — *2026-12-12*
-  > Втрати ворога за 11 грудня 2026 року: знищено 1 645 російських військових, 1 147 БПЛА, 30 артилерійських систем.
-- [[UA Ministry of Defence] АОЗ ДОТ отримала сертифікат відповідності міжнародному стандарту з інформаційної безпеки](https://mod.gov.ua/news/aoz-dot-otrymala-sertyfikat-vidpovidnosti-mizhnarodnomu-standartu-z-informatsiinoi-bezpeky) — *2026-12-11*
-  > Агенція оборонних закупівель ДОТ отримала сертифікат ISO/IEC 27001: він охоплює захист даних, зокрема в DOT-Chain, вимоги до постачальників і аудити.
-- [[UA Ministry of Defence] Як резидентам Defence City отримати державну підтримку для підвищення захищеності виробництва](https://mod.gov.ua/explanation/yak-rezydentam-defence-city-otrymaty-derzhavnu-pidtrymku-dlia-pidvyshchennia-zakhyshchenosti-vyrobnytstva) — *2026-12-11*
-  > Як резидентам Defence City отримати підтримку за постановою № 1746 для будівництва, реконструкції та капремонту захищених виробничих приміщень.
-- [[UA Ministry of Defence] Українські військові першими у світі провели низку операцій із використанням ШІ в НРК](https://mod.gov.ua/news/ukrainski-viiskovi-pershymy-u-sviti-provely-nyzku-boiovykh-operatsii-iz-vykorystanniam-shi-v-nrk) — *2026-12-11*
-  > Військові 429-ї бригади «Ахіллес» та полку «Лава» НГУ провели перші автономні бойові та логістичні місії НРК на базі ШІ за підтримки Brave1 і Міноборони.
-- [[UA Ministry of Defence] Бойові втрати ворога на 11 грудня 2026 року](https://mod.gov.ua/news/bojovi-vtrati-voroga-na-11-grudnya-2026-roku) — *2026-12-11*
-  > Втрати ворога за 10 грудня 2026 року: знищено 2 275 російських військових, 1 210 БПЛА, 33 артилерійських систем.
-- [[UA Ministry of Defence] Військовим спростять списання дронів і наземних роботизованих комплексів](https://mod.gov.ua/news/vijskovim-sprostyat-spisannya-droniv-i-nazemnih-robotizovanih-kompleksiv) — *2026-12-10*
-  > За ініціативи Міністерства оборони Уряд ухвалив постанову про запуск дворічного експериментального проєкту зі спрощеного списання окремих видів військового майна.
-- [[UA Ministry of Defence] Українська ППО перехопила понад 7 500 повітряних цілей у листопаді](https://mod.gov.ua/news/ukrainska-ppo-perekhopyla-ponad-7-500-povitrianykh-tsilei-u-lystopadi) — *2026-12-10*
-  > Українська ППО у листопаді 2026 року перехопила понад 7 500 ракет і дронів. Знищено 6 балістичних ракет «Іскандер», 28 «Калібрів» та 89 ракет Х-101.
-- [[UA Ministry of Defence] Коробки від безпілотників можна використовувати повторно: Міноборони затвердило алгоритм](https://mod.gov.ua/news/korobki-vid-bezpilotnikiv-mozhna-vikoristovuvati-povtorno-minoboroni-zatverdilo-algoritm) — *2026-12-10*
-  > Міністерство оборони України затвердило алгоритм щодо багаторазової тари від безпілотників: списання, утилізація або повторне використання.
+  > ACLED rejected the configured credentials: 403 Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+- [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-13*
+  > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
+- **NEW**  [[Liveuamap] Drones raid reported in Vladimir – Vladimir Oblast, Russia - Liveuamap](https://liveuamap.com) — *2026-12-11*
+  > <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQUk85OHE0aVBQakhWbllTSC1ZN0ozZXUtVW03YVdRQkhVSVVkRUs2SzFtS1NWdGpNMUF6NUNZR2k4bjJqeE9qTktLZEpIdzdUYkt0dFpibnlFTk5CRlFYY2tIUWx5Z2NsVXBKVUdWYk92ZWsyT3F5ZGQwVW5MRWhSdnFWVQ?oc=5" target="_blank">Drones raid reported in Vladi
+- [[Liveuamap] Trump says Putin has agreed… – Washington, DC - Liveuamap](https://liveuamap.com) — *2026-12-11*
+  > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0NjZGZUQV9weEtOVmo5bzJXcXNYMlRrRzBYeVJYejBEdnZiWUFlTEx3V3dfQkFvN3RtcnZWakpoNGtxX1RMT2hlQUUwMG5LZEpxNzJpYVJLbEk1bExHNjlBSnBlS1A1ZkFjZ1ZFU3dkSm83QnRGbjE1R0JSRjNQdHV2a0pvaWpBM19EVVFabFZxcm5sd2w0MlRmaw?oc=5" target="_blan
+- **NEW**  [[Liveuamap] Drones raid had been reported at Ust-Luga in Leningrad region – Leningrad Oblast, Russia - Liveuamap](https://liveuamap.com) — *2026-12-11*
+  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlFaY1c2dTdKd0t1NC00UW1Zemc4UGRnZ3BuVEVzWEpIc3Y5RTRLa3R0WTYyVVh5OG5CZ2U5dVdXVEdsTDB1UFBNQjRMaFM0VFVpejFwYW9vNGVOdEVmeVBiNlRaRlpTR0lmUkdROW9Jc1dQRDZKVkJROUJiU2hJQ2RUaWtNVlZoVUtXcU51TENaUQ?oc=5" target="_blank">Drones ra
+- [[Liveuamap] The Israeli parliament has voted to approve… | Liveuamap - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-10*
+  > <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjY5UWdZUDJ6MXN0M1VQek1paVVUdWZhWWFuNjRqNjIxWUpJaVpfemNnbWxyanlWX0QzUFozV0RtRXdCWExhaUkwTU9KTnh6Zks4RzRzRHVPR2NTdWlxbXRPQ2E1Z2s3LXFIMHZEeGRoVTJ1LXlYM0ZFR2V4R01TUENiMURMQV8xUkNvOHRlM2ZRVkxqbGZDRjZxTXFIWVpwa2hCZG9Zaw?oc=
+- **NEW**  [[Liveuamap] Chemical plant Akron was targeted in Velikyi Novgorod with drones – Novgorod Oblast, Russia - Liveuamap](https://liveuamap.com) — *2026-12-11*
+  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPbkNTdXkzVm1tRUlVZUFIX0dGNldZYmZrZU9UUVNRS0tiRWJKSVYzTmxiODZkbTlUcVJLRkNHUGdHekFGaUkxOWdDc3lFQ2xKNnUtZjNKOUMzU0ltX3M5R09OOTdOaHRkcVZ4aHNOdXBGbzJMc19mMElUNE9XVDczMVpvQklRdURUcFlhR19DMlpyUkE?oc=5" target="_blank">Chemical
+- [[Liveuamap] Russia struck the Southern… – Kyiv, Kyiv city - Liveuamap](https://liveuamap.com) — *2026-12-10*
+  > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlF2WnY2SnJzV3RkRUhJTmYyYTRNaVBPOTVoQjRDVmJ5SkhKVUhCLTFUM0I3a2JXdlA1TjBWUHFYb0h0b055X21PWFBpTEpJNDZjTE0weFdiM0JHV0RScjFONW1sc1FCQWwtWi1VNU1NeXB6YnplSHJIS2ZPeEEzSlRPLUZrMG5XN0pzVG42dw?oc=5" target="_blank">Russia struck
+- [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
+  > <a href="https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsdGdBOUMtUGIzaWpMRVRwa0x4VWY3SlRTTVdTYW83Y01rR0xpSWpXd2xNOWFkV0lWNUE?oc=5" target="_blank">Ukraine war live map: front line and news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] Iran news live map today | Liveuamap - Liveuamap](https://iran.liveuamap.com) — *2016-07-28*
+  > <a href="https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kU0J1MFhkT0JLY29aZnc5TzYzbE1KTTFaQ19pR0JEZ2Zaay1JWFJSSkp2eWp1S1BxVVlub3Y0djQ?oc=5" target="_blank">Iran news live map today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- [[Liveuamap] Iran&039;s Revolutionary Guard… – Strait of Hormuz… - Liveuamap](https://iran.liveuamap.com) — *2026-12-13*
+  > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3doRENmVUpOSGNrNkRwZzkyOE9ObDM2N2hRR1pvSWZXc09ENVFqZzRSRUtVZVVHTGk3NXVFM1FIdjljbGpvZ1p1WlhBUTZyYVBNSmFnNWlBT29HV04teUxRdW53Wm0ya3pwOUhZOFhsazdsYTZvVFdrZ1dZYVN6M1g5T1ljMWZQNlpGNjV0VXROWWQwbkM0ZDc1ekM?oc=5" target="_bla
+- **NEW**  [[Liveuamap] Yemen live map: Houthis and Red Sea today | Liveuamap - Liveuamap](https://yemen.liveuamap.com) — *2016-04-29*
+  > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LRjlBSWZaam5wd1ZUbTlHak5HbU50eDBnQlN5Z2I3UTJGTHhRTHRQSnZEeHNNZmRpSFUwWXQ4a2w2UQ?oc=5" target="_blank">Yemen live map: Houthis and Red Sea today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- [[Liveuamap] Israel and Gaza live map: news today | Liveuamap - Liveuamap](https://israelpalestine.liveuamap.com) — *2016-04-27*
+  > <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NcWp5WDZfanl1bHV4Skt0RG5yZGQtVnBTbUhsMFRQMUpSdDlxV2Nvc25Kd3hzQU9jM1pFRnh2eDRJbDUyN19VQ1hQVVI5LUU?oc=5" target="_blank">Israel and Gaza live map: news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</fon
+- **NEW**  [[Liveuamap] A source close to Abbas: The Palestinian… | Liveuamap - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-13*
+  > <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPUm9pZVA5MHIxT2JnNzhLREI0U3Q2bUM5TzU0OVFVbkJBQkdIbzRzaDNjd3pDcVk4clJpRHplaDlSN1QyQWpCRUZELWVpVGtUbXlfOHZoUnVYdVhseW1MZVJ1eGs4aHdKVTRHZXpRZEVlTFl1aEwtUE16RlV4NVdkN2I2NkpkOVo5Q0RhNEFPeVFZTzdHMjVkdGQtV2t4VVNjMmQ2cGRvUDhLYz
+- **NEW**  [[Liveuamap] Turkish Foreign Ministry: We condemn… – Ankara - Liveuamap](https://syria.liveuamap.com) — *2026-12-12*
+  > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNbExQRUpLcHpjVWxQZWJXT284elpEYWJVWW1RRC1KcXhmVjNJRGVHZnowbjNkanZqajRDVVc0cDBKZ0FWUWFveFNMRTVfV1ZzcGw5TkhWcUt1allRQlpDcWM2YmdyWUFGLUY0VE1nVnd2SG5mZWYyRTV2U2tHUHRNbEotd1NtTTVhZGZ2dWdTb0hvYTlLMG5fQmdPZzZOOEU?oc=5" target="
+- **NEW**  [[Liveuamap] Explosions heard in Khamis Mushait – Aseer Province Saudi Arabia - Liveuamap](https://yemen.liveuamap.com) — *2026-12-10*
+  > <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1pOSnlNNk5iWno4ckMtWnBfeXRoRzJGOXRmZ0dUSUpBc2lfZ2lCZEMxWXNUNDdGQ2ZxbU1DUXhnUzFzNE1qdEtVS0pzTTA0X3ZISmJSbnQ0SXk2WWlCU3FvMjdzWEVHWnZuendMei1fLXdIZHBySGtTa1dWSmNqbHdQZUZxR1lmSFVSb0tR?oc=5" target="_blank">Explosions hear
+- **NEW**  [[Liveuamap] Fire breaks out at Zastava Arms factory in Kragujevac – Kragujevac - Liveuamap](https://balkans.liveuamap.com) — *2026-12-12*
+  > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPRzdMMkVqSUdYaFItZFJZRkwxdzZkdE40UG1qVXY0QVlGZDRMZnVqZjdxR25xcXFDZURyUUFuS1VCb1lzYk0yeHVNQWMxTU1CaW0xNHV5aERKMHRhSmJMcWl2d293YWhqQ3FEb3FlUnYyOE02MVBVa2wxaWNNNThaSWFzUUc1aVU1SkpfWTVBbVRpa1NJbGxnZ2FQYw?oc=5" target="_blan
+- [[Liveuamap] Explosion was reported in Zaporizhzhia – Zaporizhzhia, Zaporiz&039;ka oblast - Liveuamap](https://liveuamap.com) — *2026-12-10*
+  > <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzhkcTE2UmJfOVV5NkcwM1pWYmVOSGxxZmFDSTdNZTlaMm16eXRaWFd4YUdiT1lmNXY5V0VFRzhnNWlycF9sY0dDSmdUTGxTT0lxSHhfam90OU1PTWM4Y3pIV3p2bWVXVi1rbTljSC1JMDhwaWcybWFiNE5XYzFDRkZ3Mi1ENGh0S1R3?oc=5" target="_blank">Explosion was repor
+- **NEW**  [[Liveuamap] Witkoff: Statement on the… – Washington, DC - Liveuamap](https://liveuamap.com) — *2026-12-09*
+  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0VBeDNYS3Y5Qk1ubFd2Mi0wak5ObnZGMndlMkxFdGhkV3ZBRjZNTF81NkN1YktZUVNpSjd4QVJJZnFQRFp0YjEwUG9OMTlsazZPZ2hJMmJWV2RzY3M3ZC1NVjVGR19QLWlaYlVKTjNYdUcxZ3dXeHo4bTRSdHVSWkc1UTVyMzU0T3VBXzlhV1ZRdw?oc=5" target="_blank">Witkoff: 
+- [[Liveuamap] At Sloviansk… – Sloviansk, Donetsk Oblast - Liveuamap](https://liveuamap.com) — *2026-12-10*
+  > <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmpLWjJkbzRCdzRhWV9fazIwaTFBQlZfLU5KOWdPMlVwSmZ5YUZ1R2NfSmRubDZzbHFIS2R6UUQ5ckF6aFlTRFg3WTdaMUJMWV9iNTBHRGo4WDJYSmlPTlZsMy1nUGhBVW40YTlrNG9ndVBjUE9MMHR4NDJMbS1nUEJPSURQTy04MlUzWVNRZkRDS09O?oc=5" target="_blank">At Slov
+- [[Liveuamap] Mapa války na Ukrajině - Ukrajina zprávy na mapě - liveuamap.com/cz - Liveuamap](https://liveuamap.com) — *2016-04-29*
+  > <a href="https://news.google.com/rss/articles/CBMiPEFVX3lxTE5YYzQ3UGZmVjFrVWo4bXJIU0xlSHdjUmM4TU0tZTVZOXMzaHV1QXVMb0ZiZE5ZX1hCQjZ0ZA?oc=5" target="_blank">Mapa války na Ukrajině - Ukrajina zprávy na mapě - liveuamap.com/cz</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] Significant police presence reported in Carbondale. - Liveuamap](https://illinois.liveuamap.com) — *2026-11-28*
+  > <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnJVbW5OVDd2UDZxanl1Y3lMRVk2LUdsZ3QzRk5PQmota1dFanJBT2RXUFlYTkFBODVlRUI4dTN6MkFiOHc4SjRwbENNSkxfODZmTF9EbUQwRmFlZGdocGJxNktBdDNuY3ppeTNfZktoRU1ibS1TQ3lxYUZuWTF0cmhEaWIwd2FqempHNTctSnQyS0Z6UWdUT0padzh4SUY0OFE?oc=5" targ
+- [[Liveuamap] Norwalk: Deputies are on… - Liveuamap](https://california.liveuamap.com) — *2026-11-30*
+  > <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzlKc2dEQWdFSHBDd1R1TEZGTzlZZll5RmNPaEtsOFZ5bWNkQVJ2d2pCZ0NScDFmaG9jX08zMFRKeEZQV0IyQnZ5TEdvdnJSNVZSUUQyT3NGYXY3SjRoUV9MTlRIWElQRWhSeUJyTW95OHNrbU1RZjFhUGdrU2xaUkthdjdJMHlGU2tDV1N5eUY2MHJvQXgxdU5fZVRkUG1CX28ySjViaUxBT0
+- [[Liveuamap] Polish PM Donald Tusk… – Beijing, Beijing Shi - Liveuamap](https://poland.liveuamap.com) — *2026-12-09*
+  > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQNmhlMk1Mbk1hNzJyTU81LUtkdlFNTDJMWUN1RFR3ZVBMNG1QWVJFSDgtY2ZCVXpKdDdZN2FWX1BSTE5sNUlSQ3lpTUp3WE00U3JDcERQTmFSbW9VVEFvOXZlT2Y1dmQ1cmhZSGJIcmxteXpmc1hLQ18wTy1XNjV4b3FQODFnODZSQTFMSjFnUHZtM2ZPQUduc3dUZ1FtZw?oc=5" target="_
 
-_(13 additional items in raw.jsonl)_
+_(293 additional items in raw.jsonl)_
