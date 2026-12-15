@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-14T09:10:58Z",
- "generated_ts": 1797239458,
+ "generated_at": "2026-12-15T07:03:39Z",
+ "generated_ts": 1797318219,
  "days": 7,
  "network": true,
  "layers": [
   {
    "layer": "firms",
    "file": "layers/firms.geojson",
-   "count": 1687,
-   "freshest_ts": 1797144240,
-   "freshest_at": "2026-12-13T06:44:00Z",
+   "count": 1694,
+   "freshest_ts": 1797232920,
+   "freshest_at": "2026-12-14T07:22:00Z",
    "inputs": [
     "lake:firms",
     "live:eonet"
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 115,
-   "freshest_ts": 1797231712,
-   "freshest_at": "2026-12-14T07:01:52Z",
+   "count": 112,
+   "freshest_ts": 1797315717,
+   "freshest_at": "2026-12-15T06:21:57Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,9 +31,9 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 732,
-   "freshest_ts": 1797206400,
-   "freshest_at": "2026-12-14T00:00:00Z",
+   "count": 739,
+   "freshest_ts": 1797292800,
+   "freshest_at": "2026-12-15T00:00:00Z",
    "inputs": [
     "lake:gdacs",
     "live:gdacs_rss",
@@ -44,9 +44,9 @@
   {
    "layer": "conflict",
    "file": "layers/conflict.geojson",
-   "count": 224,
-   "freshest_ts": 1797155065,
-   "freshest_at": "2026-12-13T09:44:25Z",
+   "count": 230,
+   "freshest_ts": 1797242637,
+   "freshest_at": "2026-12-14T10:03:57Z",
    "inputs": [
     "lake:acled",
     "lake:conflict_events",
@@ -64,9 +64,9 @@
   {
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
-   "count": 151,
-   "freshest_ts": 1797239458,
-   "freshest_at": "2026-12-14T09:10:58Z",
+   "count": 150,
+   "freshest_ts": 1797318219,
+   "freshest_at": "2026-12-15T07:03:39Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -76,9 +76,9 @@
   {
    "layer": "flights",
    "file": "layers/flights.geojson",
-   "count": 79,
-   "freshest_ts": 1797155070,
-   "freshest_at": "2026-12-13T09:44:30Z",
+   "count": 83,
+   "freshest_ts": 1797242640,
+   "freshest_at": "2026-12-14T10:04:00Z",
    "inputs": [
     "lake:vip_flights"
    ],
@@ -87,9 +87,9 @@
   {
    "layer": "weather_alerts",
    "file": "layers/weather_alerts.geojson",
-   "count": 15,
-   "freshest_ts": 1797239460,
-   "freshest_at": "2026-12-14T09:11:00Z",
+   "count": 36,
+   "freshest_ts": 1797318000,
+   "freshest_at": "2026-12-15T07:00:00Z",
    "inputs": [
     "lake:weather",
     "live:nws_alerts"
@@ -100,8 +100,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1797239458,
-   "freshest_at": "2026-12-14T09:10:58Z",
+   "freshest_ts": 1797318219,
+   "freshest_at": "2026-12-15T07:03:39Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -113,7 +113,7 @@
    "name": "lake:firms",
    "layer": "firms",
    "ok": true,
-   "count": 2438,
+   "count": 2470,
    "error": null
   },
   {
@@ -141,21 +141,21 @@
    "name": "lake:conflict_events",
    "layer": "conflict",
    "ok": true,
-   "count": 242,
+   "count": 248,
    "error": null
   },
   {
    "name": "lake:ukraine_theater",
    "layer": "ukraine",
    "ok": true,
-   "count": 120,
+   "count": 106,
    "error": null
   },
   {
    "name": "lake:vip_flights",
    "layer": "flights",
    "ok": true,
-   "count": 79,
+   "count": 83,
    "error": null
   },
   {
@@ -176,7 +176,7 @@
    "name": "live:usgs",
    "layer": "quakes",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": null,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
   },
@@ -184,7 +184,7 @@
    "name": "live:gdacs_rss",
    "layer": "gdacs",
    "ok": true,
-   "count": 195,
+   "count": 188,
    "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
@@ -209,7 +209,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=%22taiwan+strait%22&format=geojson&timespan=24h&maxpoints=250",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -264,7 +264,7 @@
    "name": "live:nws_alerts",
    "layer": "weather_alerts",
    "ok": true,
-   "count": 15,
+   "count": 36,
    "error": null,
    "url": "https://api.weather.gov/alerts/active?status=actual&severity=Extreme,Severe"
   },
@@ -277,13 +277,13 @@
   }
  ],
  "counts": {
-  "firms": 1687,
-  "quakes": 115,
-  "gdacs": 732,
-  "conflict": 224,
-  "ukraine": 151,
-  "flights": 79,
-  "weather_alerts": 15,
+  "firms": 1694,
+  "quakes": 112,
+  "gdacs": 739,
+  "conflict": 230,
+  "ukraine": 150,
+  "flights": 83,
+  "weather_alerts": 36,
   "watch_areas": 6
  },
  "note": "Analytic context only. Not safety or navigation guidance."
