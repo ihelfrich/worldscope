@@ -1,0 +1,65 @@
+---
+section: state_news
+title: State-Level News
+date: 2026-12-16
+record_count: 679
+new_today: 371
+state: fresh
+---
+
+## State-Level News
+
+371 new of 679 total items today.
+
+- **NEW**  [[California] Xavier Becerra hizo campaña prometiendo reducir las facturas de electricidad. ¿Protegerá a las compañías de servicios públicos de los costos de los incendios forestales para lograrlo?](https://calmatters.org/calmatters-en-espanol/2026/12/california-incendios-forestales-responsabilidad/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="608" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/02/AP-PGE-020122_CM.jpg?fit=1024%2C608&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Pacific Gas &amp; Electric vehicles are parked at the PG
+- **NEW**  [[California] Las inundaciones amenazan un barrio obrero en el condado de Marin pero hay pocas posibilidades de que reciban ayuda estatal](https://calmatters.org/calmatters-en-espanol/2026/12/inundaciones-condado-de-marin/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/112526_SanRafaelFlood_MM_CM_04.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person wearing a baseball cap and glasse
+- **NEW**  [[California] Can Becerra make the math work on utility bills and wildfire risk?](https://calmatters.org/newsletter/xavier-becerra-wildfire-utility-bills/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/010825_Eaton-Power-Lines_JH_CM_14.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="An electrical tower with power lines th
+- **NEW**  [[California] Olympic podiums are full of California athletes. The new era of college sports risks that pipeline](https://calmatters.org/commentary/2026/12/olympics-california-college-sports-regulations/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121026-Cal-Poly-Track-AS-Getty-CM-01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A row of runners run around a stadiu
+- **NEW**  [[California] Why California Supreme Court justices seem troubled by Newsom’s move to empty death row](https://calmatters.org/commentary/2026/12/newsom-commutation-troubles-california-justices/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/121426-Death-Penalty-Court-AP-CM-03.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A group of people stands in front of 
+- **NEW**  [[California] Xavier Becerra ran on lowering power bills. Will he shield utilities from wildfire costs to do it?](https://calmatters.org/politics/2026/12/california-wilfire-liability-package-new-legislature/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="608" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2022/02/AP-PGE-020122_CM.jpg?fit=1024%2C608&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Pacific Gas &amp; Electric vehicles are parked at the PG
+- **NEW**  [[California] Floods threaten a working-class neighborhood in Marin County. Don’t expect disaster aid](https://calmatters.org/environment/climate-change/2026/12/marin-canal-immigration-el-nino-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-15*
+  > <figure><img width="1024" height="683" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/112526_SanRafaelFlood_MM_CM_04.jpg?fit=1024%2C683&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A person wearing a baseball cap and glasse
+- [[California] High stakes for Newsom as death penalty cases hit CA Supreme Court](https://calmatters.org/newsletter/death-penalty-california-supreme-court-today/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-14*
+  > <figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/031319-San-Quentin-Death-Row-GETTY-CM.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A green padded gurney with black re
+- [[California] Why some former addicts think California is overdoing it with opioid withdrawal prescriptions](https://calmatters.org/health/2026/12/buprenorphine-opioid-prescriptions/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-14*
+  > <figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2026/12/042718_Suboxone_GETTY_CM_01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="A close-up of a person&#039;s hand holding an
+- [[California] California asks families to be resilient in an unstable economy. An anti-poverty agenda offers stability](https://calmatters.org/commentary/2026/12/child-poverty-agenda-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed) — *2026-12-14*
+  > <figure><img width="1024" height="682" src="https://i0.wp.com/calmatters.org/wp-content/uploads/2023/09/110119_ElVeranoFoodBank_AW_CM_01.jpg?fit=1024%2C682&amp;ssl=1" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="Romy Hernandez and her daughter push a b
+- **NEW**  [[Alabama] Governor Ivey Meets with Alabama Department of Revenue CHOOSE Act Team; Touts Program’s Growth, Impact and Continued Success](https://governor.alabama.gov/newsroom/2026/12/governor-ivey-meets-with-alabama-department-of-revenue-choose-act-team-touts-programs-growth-impact-and-continued-success/) — *2026-12-15*
+  > MONTGOMERY – Governor Kay Ivey on Tuesday met with members of the Alabama Department of Revenue&#8217;s CHOOSE Act team to discuss the education savings account (ESA) program’s growth, impact and continued success. “Every student deserves the opportunity to receive an &#8230; <a 
+- [[Alabama] Governor Ivey Honors Final Correctional Officer Class, Highlights Historic Decade of Corrections Reform](https://governor.alabama.gov/newsroom/2026/12/governor-ivey-honors-final-correctional-officer-class-highlights-historic-decade-of-corrections-reform/) — *2026-12-14*
+  > MONTGOMERY – Governor Kay Ivey on Monday hosted a graduation reception honoring 52 Alabama Department of Corrections (ADOC) correctional officer trainees, the final correctional officer class of her Administration. She also highlighted nearly a decade of investments and reforms t
+- [[Alabama] Alabama Day](https://governor.alabama.gov/newsroom/2026/12/alabama-day-3/) — *2026-12-14*
+  > Download
+- **NEW**  [[California] Governor Newsom announces appointments to ensure continuity of state government](https://www.gov.ca.gov/2026/12/15/governor-newsom-announces-appointments-to-ensure-continuity-of-state-government/) — *2026-12-15*
+  > <img width="150" height="150" src="https://www.gov.ca.gov/wp-content/uploads/2024/05/6C94C750-0DF8-46C6-A8E3-00EA4F1B1ADD-150x150.jpeg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="Blue graphic with a white California bear and star logo on the left and the words
+- **NEW**  [[Alaska] Governor Kreiss-Tomkins Names Brooke Ivy as Legislative Director and Shannon Mason as Communications Director](https://gov.alaska.gov/governor-kreiss-tomkins-names-brooke-ivy-as-legislative-director-and-shannon-mason-as-communications-director/) — *2026-12-15*
+  > Governor Kreiss-Tomkins Names Brooke Ivy as Legislative Director and Shannon Mason as Communications Director Ivy and Mason bring extensive experience in public policy, government affairs, and strategic communications to the administration. JUNEAU, Alaska — Today, Governor Jonath
+- **NEW**  [[Connecticut] For election answers, CT’s GOP looks everywhere but inside](https://ctmirror.org/2026/12/16/for-election-answers-ct-gop-looks-everywhere-but-the-inside/) — *2026-12-16*
+  > <figure><img width="992" height="648" src="https://ctmirror.org/wp-content/uploads/2026/12/ct-gop-report.jpg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://ctmirror.org/wp-content/uploads/2026/12/c
+- **NEW**  [[Connecticut] Increase state funding for CT’s trails and sidewalks](https://ctmirror.org/2026/12/16/increase-state-funding-for-cts-trails-and-sidewalks/) — *2026-12-16*
+  > <figure><img width="1024" height="768" src="https://ctmirror.org/wp-content/uploads/2026/12/E0918F6B-E954-40DE-AF50-6D97D79413E6-1024x768.jpeg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" srcset="https://ctmirror.org/wp-content/uplo
+- **NEW**  [[Connecticut] Moving people doesn’t solve homelessness—it moves the risk](https://ctmirror.org/2026/12/16/moving-people-doesnt-solve-homelessness-it-moves-the-risk/) — *2026-12-16*
+  > <figure><img width="1024" height="611" src="https://ctmirror.org/wp-content/uploads/2026/12/tent-city-nhi-1024x611.jpg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/uploads/2026/
+- **NEW**  [[Connecticut] UConn ‘breakthrough’ on solid-carbon fuel cells spurs new federal program](https://ctmirror.org/2026/12/15/uconn-breakthrough-solid-carbon-fuels-us-energy-department-funding/) — *2026-12-15*
+  > <figure><img width="1024" height="768" src="https://ctmirror.org/wp-content/uploads/2026/12/RTX_Corp-1024x768.jpeg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/uploads/2026/12/R
+- **NEW**  [[Connecticut] New report shows concerns remain at CT teen psychiatric facility](https://ctmirror.org/2026/12/15/solnit-south-uconn-health-reports/) — *2026-12-15*
+  > <figure><img width="1024" height="768" src="https://ctmirror.org/wp-content/uploads/2026/11/SOLNIT-DRONE-1029-SG-02-1024x768.jpg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/upl
+- **NEW**  [[Connecticut] Katharine Hepburn Cultural Arts Center plans $6.3 million expansion](https://ctmirror.org/2026/12/15/kate-old-saybrook-expansion-theater/) — *2026-12-15*
+  > <figure><img width="1024" height="576" src="https://ctmirror.org/wp-content/uploads/2026/12/KATE-EXPANSION-0608-SG-01-1024x576.jpg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/u
+- **NEW**  [[Connecticut] Living the reality of unaffordable housing](https://ctmirror.org/2026/12/15/living-the-reality-of-unaffordable-housing/) — *2026-12-15*
+  > <figure><img width="1024" height="682" src="https://ctmirror.org/wp-content/uploads/2021/02/20210218_Eviction_NorthEnd_YK_006.jpg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/up
+- **NEW**  [[Connecticut] How this urban hydroponic farm helps a Bridgeport food pantry](https://ctmirror.org/2026/12/15/how-an-urban-hydroponic-farm-helps-a-bridgeport-food-pantry/) — *2026-12-15*
+  > <figure><img width="1024" height="683" src="https://ctmirror.org/wp-content/uploads/2026/12/CT-Public-Bridgeport-food-pantry-1-1024x683.webp" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp
+- **NEW**  [[Connecticut] Where dinosaurs roamed, solar energy plan raises preservation questions](https://ctmirror.org/2026/12/15/where-dinosaurs-roamed-solar-energy-plan-raises-preservation-questions/) — *2026-12-15*
+  > <figure><img width="1024" height="683" src="https://ctmirror.org/wp-content/uploads/2026/12/CT-Public-dinosaur-park-2-1024x683.webp" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/
+- **NEW**  [[Connecticut] CT ‘volunteer hub’ aims to help Medicaid recipients keep coverage](https://ctmirror.org/2026/12/15/ct-volunteer-hub-medicaid-husky-d-volunteer-united-way/) — *2026-12-15*
+  > <figure><img width="1024" height="768" src="https://ctmirror.org/wp-content/uploads/2026/11/United-Way1029-SG-04-1024x768.jpg" class="attachment-rss-image-size size-rss-image-size wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://ctmirror.org/wp-content/upload
+
+_(654 additional items in raw.jsonl)_
