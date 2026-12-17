@@ -3,16 +3,14 @@ section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-17
 record_count: 312
-new_today: 92
+new_today: 88
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-92 new of 312 total items today.
+88 new of 312 total items today.
 
-- **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-17*
-  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[FIRMS] thermal anomaly 45.376, 30.927 (FRP 2.19 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@30.927,45.376,9z) — *2026-12-16*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-16 0030Z, FRP 2.19 MW
 - [[FIRMS] thermal anomaly 45.356, 30.904 (FRP 2.65 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@30.904,45.356,9z) — *2026-12-16*
@@ -21,18 +19,24 @@ state: fresh
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-16 0030Z, FRP 3.27 MW
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-17*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
-- [[acled exception] UpstreamAuthError]() — *2026-12-17*
-  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+- **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-17*
+  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[Liveuamap] Zaporizhzhia region: Mandatory evacuation of… - Liveuamap](https://liveuamap.com) — *2026-12-15*
   > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1F4dGFKbUxJc2VhUVctc2o3TWx5aW11dTlBY3ZVLVhCRmNHZmw3OEVTTUFlOG5oLXhNS2p6RDZPdVZEVXFnN0F6cWh4OWZGbWRfODNhdExCLXljZHBFOUZMc0ctUU1tUnplLTFxaWNiLTFLaXpmR0xQNTVpYjlYWWNhUGxqaTFyX0lKcms3WnJJQQ?oc=5" target="_blank">Zaporizhz
+- **NEW**  [[Liveuamap] 9 people wounded as result of Russian airstrikes in Zaporizhzhia – Zaporizhzhia,Zaporiz&039;ka oblast - Liveuamap](https://liveuamap.com) — *2026-12-15*
+  > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHlacDc3c21RMVFpWWdqbWEzVFZCbVo5VkJaMnZfWENqSXJjX1M1LUdRLW9EWlIwdFJrNkQtZmZBRHM2VDhuMkhtMjRLbE5wTnpfdUJmWmlfdmtJb3g5QU9IX0t1cWxtVE00aDRIbkstSjFIb2pLVi1KTi1lU2lUVXI3QnNyemxCV3djbzBUeldzdDdXOElzZA?oc=5" target="_blank">9
 - [[Liveuamap] Explosions reported in Odesa region – Odesa Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-15*
   > <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDZLdllNTkNaQTdSU1dXYl82UnE4ZjBJeXROU01xTWM1VDhSRmoxcE1TVktGWHJLRW5xdDFNd212UnZrbndFWFl2MktyVjlFalVWMVlacUVtenBjRXVVelcxZW1CZ3pzX0UyQjRCZ29uc2RRTjJrZnFlR0lrSlNGdUxuQ2dPT2s?oc=5" target="_blank">Explosions reported in O
 - [[Liveuamap] 2 policemen killed as result of shooting in Kamianske yesterday - Liveuamap](https://liveuamap.com) — *2026-12-15*
   > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1FnNXFwRUhmTXg4RUotUl9RX2R4SzFOX1pXWWk0MnMzWWdFM3hPeTNoZW5KUHVfQm9QelRRdW8xR2JCOFNZOUJrOFRpY1FOWEhyTGRSY3huR2VISkNqYUFyZF9QaE9fcnE3SXB3TzM0MXlYLVJidU4wNkM1eE1GYnBtTElqemdEdlVaUy05M29OQQ?oc=5" target="_blank">2 policem
+- [[Liveuamap] German Foreign Minister… – Berlin, Berlin - Liveuamap](https://liveuamap.com) — *2026-12-14*
+  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPREFtSUNYYVVYV3NXUXlsUDV2YUUxdjA0XzB0RmxpSVp1d25WZmVIMDV6S1VCRldYSDJ5NTZoUDR2NUk1TUtRQWkxVTE5ZWZjVW1RT2F6TjRaS005VUdUdUVvdFM3MGFYakRwdTBlbzRDTVFCYlRhZ1BJWks3QS1fV0ljNlVQUlBXSXJGZTVEcXFuaFk?oc=5" target="_blank">German F
+- **NEW**  [[Liveuamap] General Staff of the Armed Forces of Ukraine… - Liveuamap](https://liveuamap.com) — *2026-12-14*
+  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxONFFDNFVVMGFYRW41SHpfWWdyTjJLQ0RydkxRSGx3N1VfWTVYaXA1T1JncTRjTTNuVDFneTA0WDZ2OVgxTGxWMUZVMzJEd29JcGdjZXRCbzBaZFpIa25wV3VhUTNYSUtDUGpPTzJqVG1ack9oc1ViVi1XNldCZFo4SWYxMEUzTnpwc01tSGs3WUxJdEk?oc=5" target="_blank">General 
 - **NEW**  [[Liveuamap] At Lyman direction… – Donetsk Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-15*
   > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOaHd0YVRMc3ZtN0xMTlR5NjFGQzhleTY5MkVmX3k2MGZhWktIekpFdWd4SVpNNUpsVHRlbThYT0dYN1gyQTFJc2tfMUg0RzhFSWI3V0xMdDdMRFJGdGFudlM0RGI5cHNIcDl6clVjRUdqSDN3cUlmcTl4Q3IxX05teGhMdzNLd0VJVUxYWVdTQQ?oc=5" target="_blank">At Lyman dire
-- **NEW**  [[Liveuamap] Overnight Russia launched 131 strike drones of different types, - Ukrainian Air Force – Hvardiyske, Crimea - Liveuamap](https://liveuamap.com) — *2026-12-15*
-  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOQThpdV9mdHQzZTZJdzBLQXdBSng1QUVSMW9iSGk0dmZtTVgwRlBvMDBpVkI1dk4tTDZZdG1WbDVDb05saUp4WUdjLVBxbVE5RkZKd1JlaTUtUTBDY014ZW9kSVUzTmZfSUlZdTJla1FMRGhBdGQ2RXhDMW04cDF1NFFMdlFqcm5JbVcxaVdkdERzZw?oc=5" target="_blank">Overnight
+- [[Liveuamap] Merz: Putin was invited, but… – Doral,Florida - Liveuamap](https://liveuamap.com) — *2026-12-14*
+  > <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTg2QmFoQWJFU2MzcmxaV3JhMkRRaFJHbldpZ1ZBeUFrRlZwM2JSMHBOSlJqQnIwMlpBX2VaYmZ6V1NiZkt5R21iNlZacUJlUGxiaXdFenZfX0t6Z25vREdSbXdzR1otUm1MR2cyQmhUMTI1WmJIemFhZDVXLVU0WkZyemQ2N2h1cllfZVBuZWw?oc=5" target="_blank">Merz: Putin 
 - **NEW**  [[Liveuamap] UK PM Andy Burnham at G20… – Doral,Florida - Liveuamap](https://liveuamap.com) — *2026-12-14*
   > <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxONzRvUmxuUHNjY2l2UzlHcktxRGdQMXFRQ0dkOUpzVEJaMVlZbmkxZmZpbENsSDlNWmFnNjNOYWowR3pnN0VZUnBJY3pZanNLbjRidk0yZDRiMHMxVHFmLVZqMUZHVm1TTWgxa09DeFFoY1Fna25PR3N0VTBVVjFrdDNnaTNtRlZTNHlic0NQeW5ycFVy?oc=5" target="_blank">UK PM A
 - [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
@@ -57,9 +61,5 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNblNZZDRYZHdxWER0S0VjQm1TZmRHTTdsNDhILUtSRE1CVTdGcFkxckhPcWpzeHdwcEVMaTNBVXlaUGJZcE9SZDIyN3Qzc1Y0QmF5cElySjVweWUtdUotVzdIX2VQV1VlbWtJVUUzTzZHSnlGWkV6WHpMZERLMlcyUnRFT2NzUWNsRUFyRWpnT1FOd0ZmTEJSeGotSElxUjJKVnE2NFVpQWI3Mz
 - **NEW**  [[Liveuamap] Lebanese Prime Minister: We want to complete… | Liveuamap - Liveuamap](https://lebanon.liveuamap.com) — *2026-12-15*
   > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzlBelpWVHV4VzQtWnl4V0pvZGpZaU1INFd6V3MwYl95TW5UWDhhVVk2RWFxZ0VaQ3BnN2QyeHVXZXcxX3p1cDZBMWI2eEtNVlZSNnBlb2QwYlppbDF3TkxxZ2hGRFJhcW14MFJ1ZWM0MWUzQi1yZWdFa2RUaVRuMlBTd25Kb2VlbEtaQ3IyRVJZNFpPdFRxZ2IzT2c?oc=5" target="_bla
-- **NEW**  [[Liveuamap] King of Bahrain receives Abdullah bin Zayed of UAE and the Foreign Ministers of Saudi Arabia and Egypt - Liveuamap](https://qatar.liveuamap.com) — *2017-07-29*
-  > <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFFfc3RLSkV5b0s1aFpnSFJJam9PUUt4bjl3RmxmTWktRmZkSU1VSndGREtCTWtucEI5ZXNKdkJkUXh6YnRqVXRJQTVIVXVLS3gxZzk0aDN1bjlaMGZuRU03NXhBUktxNWRhTzN6bWtlRG42VEZhc0JycnFQRDNlZ1dZRHdHM2hFeEFHeGR3dUlheHlNdlg1ODln?oc=5" target="_blank"
-- [[Liveuamap] Fire (Dallas) Dallas Fire Rescue is working a fire in the area of Nagle Street and Denton Drive. Truck 43 reported out with a lot of trash on fire. 2nd alarm - Liveuamap](https://texas.liveuamap.com) — *2026-12-16*
-  > <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlY5aVFDaGRuZG1xeDhRQXQ4SENWaF9oVkFOYzAwdlJQQ01aRjJpUk9LWjdadDNGS3JpQXJPdElPZ0Zxa3R1YXRESUZFcjRhbUw3VUU4eEk5ZkJ1YlRYWWVzZHFsbXVsZUszWnY2M3dRQkRNbF9qbDBtZDY1ekgyWnh1YWp1RTRSZEFtNDJPdnFTRDFMTzRrV1BYMzMyaEtRelkxNA?oc=5" t
 
 _(287 additional items in raw.jsonl)_
