@@ -31,8 +31,6 @@ state: fresh
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-18 0132Z, FRP 3.65 MW
 - **NEW**  [[FIRMS] thermal anomaly 51.862, 25.763 (FRP 3.17 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@25.763,51.862,9z) — *2026-12-18*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-18 0132Z, FRP 3.17 MW
-- [[acled exception] UpstreamAuthError]() — *2026-12-18*
-  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - **NEW**  [[Liveuamap] The Council of the… – Brussels, Belgium - Liveuamap](https://liveuamap.com) — *2026-12-17*
   > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0E4T183aGEtSmZSenUzX1E4cVpIRmNYblVDS3hjTlcwTDE1ZUR5TWw3R3pocUtNQS1SQkFtalhFSDJ6elZ5RHRCWXpFZmQ1V2NnMElwUHdmY3ZlMER5V1hRY0E4a3JaUTA0bkM4TkZBQjdxYVpzSC1MdTR3YTUtWFdHbFFlUzJrZ1Nnc1JkWndiaGs?oc=5" target="_blank">The Coun
 - [[Liveuamap] General Staff of the… – Perm&039;,Permskiy kray - Liveuamap](https://liveuamap.com) — *2026-12-16*
@@ -61,5 +59,7 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQVTg2QmFoQWJFU2MzcmxaV3JhMkRRaFJHbldpZ1ZBeUFrRlZwM2JSMHBOSlJqQnIwMlpBX2VaYmZ6V1NiZkt5R21iNlZacUJlUGxiaXdFenZfX0t6Z25vREdSbXdzR1otUm1MR2cyQmhUMTI1WmJIemFhZDVXLVU0WkZyemQ2N2h1cllfZVBuZWw?oc=5" target="_blank">Merz: Putin 
 - **NEW**  [[Liveuamap] Syria live map: news and control map today | Liveuamap - Liveuamap](https://syria.liveuamap.com) — *2016-04-27*
   > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE9YdXlQcnlfZ1U0eXVyRmc1SnpsTzJYMk9hdG1LRlhNazZMRUZ0ejlQOElVejFtUElfbEpEMy05emxjUQ?oc=5" target="_blank">Syria live map: news and control map today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] UN Security Council renews… – New York, USA - Liveuamap](https://syria.liveuamap.com) — *2026-12-17*
+  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjZLQm4xZnZzU3lXNlhLcDNGRFlmZS1lTlJvekl3eE9mdHBrZm1hSlZxUkdCbXlDOUxFRnhPSUlWaW1SdklQTzExMHpqNzYzN1NpbWxSNEZXM3FZWktVQ1ltQzY0TXdjUDhNVWZHRVp1d1lvX2M4ZjZnekxJREVnNU95ZHhpTzlCSEJzVkVXbVQwYUV5d0JR?oc=5" target="_blank">UN 
 
 _(298 additional items in raw.jsonl)_
