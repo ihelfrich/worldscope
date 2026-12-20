@@ -2,27 +2,25 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-20
-record_count: 235
-new_today: 60
+record_count: 330
+new_today: 79
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-60 new of 235 total items today.
+79 new of 330 total items today.
 
-- **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-20*
-  > Daily community-maintained frontline cartography. Polygon coverage in extra.
-- [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-20*
-  > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - **NEW**  [[FIRMS] thermal anomaly 45.258, 31.673 (FRP 5.14 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@31.673,45.258,9z) — *2026-12-19*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-19 1057Z, FRP 5.14 MW
 - **NEW**  [[FIRMS] thermal anomaly 45.258, 31.672 (FRP 2.67 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@31.672,45.258,9z) — *2026-12-19*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-19 2313Z, FRP 2.67 MW
 - **NEW**  [[FIRMS] thermal anomaly 45.258, 31.668 (FRP 2.44 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@31.668,45.258,9z) — *2026-12-19*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-19 2313Z, FRP 2.44 MW
-- [[acled exception] UpstreamAuthError]() — *2026-12-20*
-  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+- [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-20*
+  > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
+- **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-20*
+  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - **NEW**  [[Liveuamap] U.S. intelligence officials have reportedly blamed Russian spies for deadly explosions at an explosives factory in Serbia. - Liveuamap](https://liveuamap.com) — *2026-12-19*
   > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPVjNtcGdtYmZlamFiSFh2TVQ5dUpYYmEwWm8xbXBaRnVDNEMzVlBXNk9XRlVMRklqdXQ4N2U3MHBxby1nSldZaDdqMGMyRml4Um1nQU5RdFlGMWdXVDNkR0tFWlBNbmFPd01yTHVia1N3dkgxVndKSFBobE9uWTQ5WERoQ0FjSDU1ZFIzNy1Udw?oc=5" target="_blank">U.S. intellig
 - **NEW**  [[Liveuamap] The Panama-flagged tanker ORIS… – Black Sea - Liveuamap](https://liveuamap.com) — *2026-12-18*
@@ -39,6 +37,8 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0E4T183aGEtSmZSenUzX1E4cVpIRmNYblVDS3hjTlcwTDE1ZUR5TWw3R3pocUtNQS1SQkFtalhFSDJ6elZ5RHRCWXpFZmQ1V2NnMElwUHdmY3ZlMER5V1hRY0E4a3JaUTA0bkM4TkZBQjdxYVpzSC1MdTR3YTUtWFdHbFFlUzJrZ1Nnc1JkWndiaGs?oc=5" target="_blank">The Coun
 - **NEW**  [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
   > <a href="https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsdGdBOUMtUGIzaWpMRVRwa0x4VWY3SlRTTVdTYW83Y01rR0xpSWpXd2xNOWFkV0lWNUE?oc=5" target="_blank">Ukraine war live map: front line and news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] Yemen live map: Houthis and Red Sea today | Liveuamap - Liveuamap](https://yemen.liveuamap.com) — *2016-04-29*
+  > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LRjlBSWZaam5wd1ZUbTlHak5HbU50eDBnQlN5Z2I3UTJGTHhRTHRQSnZEeHNNZmRpSFUwWXQ4a2w2UQ?oc=5" target="_blank">Yemen live map: Houthis and Red Sea today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
 - **NEW**  [[Liveuamap] Iran news live map today | Liveuamap - Liveuamap](https://iran.liveuamap.com) — *2016-07-28*
   > <a href="https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kU0J1MFhkT0JLY29aZnc5TzYzbE1KTTFaQ19pR0JEZ2Zaay1JWFJSSkp2eWp1S1BxVVlub3Y0djQ?oc=5" target="_blank">Iran news live map today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
 - **NEW**  [[Liveuamap] Situation assessment following overnight… - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-19*
@@ -62,4 +62,4 @@ state: fresh
 - [[Liveuamap] President of the… – Tubruq, Butnan District - Liveuamap](https://libya.liveuamap.com) — *2026-12-14*
   > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjVzRjhDZHhRUnl5Yl9YVkptZU1GbWU3Wk1lWS1ZNVNqYWpXMTZ4VjZWSWFJWVVDYjJaVzI3enRVWkR6cjBKbkplSTU3TFR6eDZIdTJ6bXV5X1gwT1dyaHVMYUJFaW1SdDR0MHBpSWI3XzVFdDFDRFdHUHlMLVpDNE56aVhRdThmcHRJeUhfTXFla1dmX0oydg?oc=5" target="_blank">P
 
-_(210 additional items in raw.jsonl)_
+_(305 additional items in raw.jsonl)_
