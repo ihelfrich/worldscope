@@ -3,16 +3,18 @@ section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-20
 record_count: 332
-new_today: 92
+new_today: 96
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-92 new of 332 total items today.
+96 new of 332 total items today.
 
 - **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-20*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
+- [[acled exception] UpstreamAuthError]() — *2026-12-20*
+  > ACLED rejected the configured credentials: 403 Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-20*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - **NEW**  [[FIRMS] thermal anomaly 45.258, 31.673 (FRP 5.14 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@31.673,45.258,9z) — *2026-12-19*
@@ -31,16 +33,10 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzBBQkFpLTBpUWdBajBHSlI5RmVIbE01RzZaQXBHRjNpdldkMVV3WFVwMFRHMWN5WnNlTHl1Vldta2lpNzZGRWJRSmNNTW9CalliOE5lNDB2MlVNSzEtM1NFU25EX2w4OWJZQ1Iyb0NpOWNXdjZmdlpqT1lpOU5Xdmt6cmQ5Y1ZXOG9TczdvOXJIdnM?oc=5" target="_blank">At Pokro
 - **NEW**  [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
   > <a href="https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsdGdBOUMtUGIzaWpMRVRwa0x4VWY3SlRTTVdTYW83Y01rR0xpSWpXd2xNOWFkV0lWNUE?oc=5" target="_blank">Ukraine war live map: front line and news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
-- [[Liveuamap] General Staff of the… – Ryazan Oblast, Russia - Liveuamap](https://liveuamap.com) — *2026-12-17*
-  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNa3Nwdk5TQ0sxUTdtTEtoQ29DdW9sb1owRkdBaDBDMFJFRWF6ejdTVWlXamZPZlRXa0lUcTZlLV9WS29rUjhNWmZhdUdkWmRrdEYzdmprTFFmc1dPalRFTkFHaXNIZ2NyNjVTZUtleU8zZXRmdWdmbFBCLUJpbHFjaDBLVENmRFRKT1BMS1lJc3dqOTQ?oc=5" target="_blank">General 
 - **NEW**  [[Liveuamap] Mass protests in Tel Aviv against the Eisenkot government – Tel Aviv-Yafo, Tel Aviv District - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-19*
   > <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTjhqeHd1NTVJQnhPbE9kVVcwZV8wWXN6MC1WbGt1TmdNRE02UDVtMVdzRWQyNjJtTk1XejFNMndmRVZaYklDekt1eDNrSTJFbm85ZFQzaEdLcU4zWGpPWXJROUM5LVVRYVdfVUp3ZEk0LXlfc3JXazBVc0V0aWY0QkFkOExReGlUTlB4Z2pFYlB4Rm9uazkxUk1qQU5OcDVYRmkxOXk0WC1Idl
-- **NEW**  [[Liveuamap] Heeding Netanyahu&039;s call, right-wing… - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-16*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGZIdU40ZjdOcjJUV3JiSkJ3Q2F1UWNIeGRuUlFFRmVxYTlzUzl2SnAzREhYS3JKLTZoMGpCcXRvWHRoOEhneVhDM29uTmJIT0ljSjFubTdfOTluZE81XzY5TmtlazN5UHdaMVlGWFFGSHAwMmVOZGU4NGVCNE5wWHdrSEpPTDJQTTk0OF9ObENia09SQWVJR1I1Ul9ieDdQQmhRcWJUY1I2TG
-- **NEW**  [[Liveuamap] NATO Secretary-General: Total military support from allies to Ukraine reaches $70 billion this year - Liveuamap](https://liveuamap.com) — *2026-12-17*
-  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPbkN1dTYyWU1ULXBHZDZLY3hsS0dZUlVlMmpaTWhVOE1ZZDZZbXVnbHFoYXR0ZDdlWWhWUGJLQnpEY1pJOFZZZW9Od0s5dkFRend6TkhiZkI0MVFBbG5PblBXVlpNTllwWE9DLXE1YmFza09JbVdCQUFRQS1QZmV1TUh3XzNocEcyQ1V4SlZLcHM5M2M?oc=5" target="_blank">NATO Sec
-- **NEW**  [[Liveuamap] Harta războiului din Ucraina - Ucraina știri pe hartă - liveuamap.com/ro - Liveuamap](https://liveuamap.com) — *2016-04-29*
-  > <a href="https://news.google.com/rss/articles/CBMiPEFVX3lxTE9YTjlzcXE0eXp6eFU1VEdMalNnSENKV1lUaDh6dFBlRDZGdVF5bEtKOTVTTnlBWnNScGtYWA?oc=5" target="_blank">Harta războiului din Ucraina - Ucraina știri pe hartă - liveuamap.com/ro</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font
+- [[Liveuamap] At South Slobozhansky… – Kharkiv Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-20*
+  > <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNekdodWZKaEFqdjR2MlQ0cWJGWTBycWNhZDQwYTVaMWVRREpxcHRiS0Nydm9XLTlzS3lYM3ZOVGJOeDA0amxMRmxyZHQ5SGlCeTRhblJ0djBrQnAxR2REQ0MzUkQtVnp1NWFzMzFnamlvb0luV0czOGY1N2dfaGstUFZkQmhvOTJiRUxOdklTTnBYSjMwOXc?oc=5" target="_blank">At S
 - [[Liveuamap] Kaja Kallas: An attempted… – Brussels, Belgium - Liveuamap](https://liveuamap.com) — *2026-12-14*
   > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVhQOVlVNFF0VGhwOHpaMER1R1F2d1o3UXhTcFg5RXdQZHhyNUZCcHIyclFKdWtwTWNnNEUxRFhkc0RfOHBoMkptT0lidmpJZktoNlBvekV5dU82VkhaTGY1MmlsU1F6Q2RDV2FnZGpFY3FzTHJjdWNWVGY4akRRdWduRnhVTkVlT0c0OExETnNuaGs3a292bA?oc=5" target="_blank">K
 - [[Liveuamap] Russian Ministry of Defense… – Moskva, Moscow - Liveuamap](https://liveuamap.com) — *2026-12-14*
@@ -61,5 +57,9 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnBkd2tKaEVwUldqd3VjcmVKUmE4a1dKQTltTTNEOFJudVJlU25SOE43Zm9fc0p3Y2doWG1xZ3JNTk1YYnVGRDlhVDkxZ0hUSnM1NzlMRFJKOHd1djh3QUljNnlOWmFCcWdnQjBSYnI3YjlyMG5adVhLck1QY2h1QldaX2RNaFNwNWhXNGt5XzlwYnZ1QUdyeXd3?oc=5" target="_blank"
 - [[Liveuamap] Police responding to reports of shots fired at Laurel Canyon & Stagg in Sun Valley - Liveuamap](https://california.liveuamap.com) — *2026-12-07*
   > <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXZVRTQ2VHV2SWlEX2ZzWjc0amNCamxTSjZnWlk5d0NoN3pFaEJJUUZVNGJ6dHIyS3RGOTBadHZXNlprdV96ZTVtMHU5VDJ5dE1JZGJrTVZkYl9lelMwazk3R3dqZ0ZxeGJ0MDlYcWpnR2NrZnR4QzNPcFQ5ZnJyYlpaS0JBY1lRVzJZdDlRWWdGRlRmd25ldVJVUDdzMWplckpaSF84MmN6MD
+- **NEW**  [[Liveuamap] Earthquake of magnitude 4.9 - Southwest Indian Ridge - Liveuamap](https://disasters.liveuamap.com) — *2026-12-20*
+  > <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPZS1UcFFqX0steEExeTh0SnFRNUNTSk8tNTNQV2V5OXBlcjR2Z21LNmxJZzFqMVU3dGNKUldzT1IxRTJFRXJDYjM3SnFvSzExbGdFTkJ2YTZuRXlqMjIteUtUWEdUWi1DN1NCX3MxM0hNOXpZb1BqZGhzV3B0TjMxNzd3?oc=5" target="_blank">Earthquake of magnitude 4.9 - S
+- [[Liveuamap] Explosion was reported in Dnipro city – Dnipropetrovsk Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-13*
+  > <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1piQVVNc0JvT3BfNG1iOTdtR0E4M3BwbEpNWjg1OTc3TlAxNXVzRTVTb3V6QUZyTUY4eG12Wm5yalNDQ0xvMTJleGhMdkYwVFZyZlE2blBuNGRUREdNODZHa1hUamJLNW1mVzJ2Y2tiX2VZNEJsUXZzajhxNFh1dDh3MzZRNW94Z3c?oc=5" target="_blank">Explosion was report
 
 _(307 additional items in raw.jsonl)_
