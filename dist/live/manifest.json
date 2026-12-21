@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-21T02:39:55Z",
- "generated_ts": 1797820795,
+ "generated_at": "2026-12-21T09:43:30Z",
+ "generated_ts": 1797846210,
  "days": 7,
  "network": true,
  "layers": [
   {
    "layer": "firms",
    "file": "layers/firms.geojson",
-   "count": 1742,
-   "freshest_ts": 1797743640,
-   "freshest_at": "2026-12-20T05:14:00Z",
+   "count": 1854,
+   "freshest_ts": 1797810720,
+   "freshest_at": "2026-12-20T23:52:00Z",
    "inputs": [
     "lake:firms",
     "live:eonet"
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 116,
-   "freshest_ts": 1797817725,
-   "freshest_at": "2026-12-21T01:48:45Z",
+   "count": 118,
+   "freshest_ts": 1797837791,
+   "freshest_at": "2026-12-21T07:23:11Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,7 +31,7 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 662,
+   "count": 941,
    "freshest_ts": 1797755470,
    "freshest_at": "2026-12-20T08:31:10Z",
    "inputs": [
@@ -44,9 +44,9 @@
   {
    "layer": "conflict",
    "file": "layers/conflict.geojson",
-   "count": 228,
-   "freshest_ts": 1797755451,
-   "freshest_at": "2026-12-20T08:30:51Z",
+   "count": 258,
+   "freshest_ts": 1797834308,
+   "freshest_at": "2026-12-21T06:25:08Z",
    "inputs": [
     "lake:acled",
     "lake:conflict_events",
@@ -65,8 +65,8 @@
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
    "count": 152,
-   "freshest_ts": 1797820795,
-   "freshest_at": "2026-12-21T02:39:55Z",
+   "freshest_ts": 1797846210,
+   "freshest_at": "2026-12-21T09:43:30Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -76,9 +76,9 @@
   {
    "layer": "flights",
    "file": "layers/flights.geojson",
-   "count": 86,
-   "freshest_ts": 1797755455,
-   "freshest_at": "2026-12-20T08:30:55Z",
+   "count": 88,
+   "freshest_ts": 1797834312,
+   "freshest_at": "2026-12-21T06:25:12Z",
    "inputs": [
     "lake:vip_flights"
    ],
@@ -100,8 +100,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1797820795,
-   "freshest_at": "2026-12-21T02:39:55Z",
+   "freshest_ts": 1797846210,
+   "freshest_at": "2026-12-21T09:43:30Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -113,14 +113,14 @@
    "name": "lake:firms",
    "layer": "firms",
    "ok": true,
-   "count": 2497,
+   "count": 2852,
    "error": null
   },
   {
    "name": "lake:usgs_quakes+weather",
    "layer": "quakes",
    "ok": true,
-   "count": 110,
+   "count": 121,
    "error": null
   },
   {
@@ -141,21 +141,21 @@
    "name": "lake:conflict_events",
    "layer": "conflict",
    "ok": true,
-   "count": 249,
+   "count": 284,
    "error": null
   },
   {
    "name": "lake:ukraine_theater",
    "layer": "ukraine",
    "ok": true,
-   "count": 105,
+   "count": 112,
    "error": null
   },
   {
    "name": "lake:vip_flights",
    "layer": "flights",
    "ok": true,
-   "count": 86,
+   "count": 88,
    "error": null
   },
   {
@@ -176,24 +176,24 @@
    "name": "live:usgs",
    "layer": "quakes",
    "ok": true,
-   "count": 15,
+   "count": 9,
    "error": null,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
   },
   {
    "name": "live:gdacs_rss",
    "layer": "gdacs",
-   "ok": false,
-   "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gdacs.org', port=443): Max retries exceeded with url: /xml/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gdacs.org', port=443) at 0x7f",
+   "ok": true,
+   "count": 279,
+   "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
   {
    "name": "live:eonet",
    "layer": "firms+gdacs",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='eonet.gsfc.nasa.gov', port=443): Max retries exceeded with url: /api/v3/events?days=3&status=open (Caused by NewConnectionError(\"HTTPSConnection(host='eonet.",
+   "error": null,
    "url": "https://eonet.gsfc.nasa.gov/api/v3/events?days=3&status=open"
   },
   {
@@ -225,7 +225,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=%22rare+earth%22&format=geojson&timespan=24h&maxpoints=250",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -277,12 +277,12 @@
   }
  ],
  "counts": {
-  "firms": 1742,
-  "quakes": 116,
-  "gdacs": 662,
-  "conflict": 228,
+  "firms": 1854,
+  "quakes": 118,
+  "gdacs": 941,
+  "conflict": 258,
   "ukraine": 152,
-  "flights": 86,
+  "flights": 88,
   "weather_alerts": 17,
   "watch_areas": 6
  },
