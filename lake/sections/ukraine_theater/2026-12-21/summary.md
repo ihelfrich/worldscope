@@ -2,14 +2,14 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-21
-record_count: 332
-new_today: 65
+record_count: 329
+new_today: 66
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-65 new of 332 total items today.
+66 new of 329 total items today.
 
 - **NEW**  [[DeepStateMap] frontline snapshot, 525 polygons](https://deepstatemap.live/) — *2026-12-21*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
@@ -21,6 +21,8 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPM0liZ2ZwbXlOcVAtTU80Sjk5V0tjT2p1VTFFTEItMWVaQTJuT2xrYkp3MVI4cU4tUnNFVzJQMm1BTkRNc1lScnJ1ZmY3TS1reUtMMko5b3RmY2tlT09OSmxvZXVDdm15UXJudWJVamRIWUJWaUJKSkNBUEtPcTdCQTdyY3J0WG1wUHg3U3lzTkNKRVNlYW9tUzBSSjk5dw?oc=5" target="_
 - [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
   > <a href="https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsdGdBOUMtUGIzaWpMRVRwa0x4VWY3SlRTTVdTYW83Y01rR0xpSWpXd2xNOWFkV0lWNUE?oc=5" target="_blank">Ukraine war live map: front line and news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- [[Liveuamap] Yemen live map: Houthis and Red Sea today | Liveuamap - Liveuamap](https://yemen.liveuamap.com) — *2016-04-29*
+  > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LRjlBSWZaam5wd1ZUbTlHak5HbU50eDBnQlN5Z2I3UTJGTHhRTHRQSnZEeHNNZmRpSFUwWXQ4a2w2UQ?oc=5" target="_blank">Yemen live map: Houthis and Red Sea today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
 - **NEW**  [[Liveuamap] Prime Minister Gadi Eisenkot met President… - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-20*
   > <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2lSb1FEb1JjN1BZcExvV193YTVMZ0hzVV92OTlIaVJUdlJ2RTg0azBDVVpHdlRBSXkwYmhfV2g0X2VBaUh6elJlSFB5N3k5QU1CUGptZTA2ZUJtWTcwZUZrVnZTT1pFXzIxeXlrcUM0MHNhX3BZZHptWkQzQVVtbTRDdVBscnpSTENpNjJMWnV0dFE3VVBYTVQ3QkRxZ3p5cDNjX0x3?oc=5"
 - **NEW**  [[Liveuamap] Mass protests in Tel Aviv against the Eisenkot government – Tel Aviv-Yafo, Tel Aviv District - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-19*
@@ -59,7 +61,5 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1piQVVNc0JvT3BfNG1iOTdtR0E4M3BwbEpNWjg1OTc3TlAxNXVzRTVTb3V6QUZyTUY4eG12Wm5yalNDQ0xvMTJleGhMdkYwVFZyZlE2blBuNGRUREdNODZHa1hUamJLNW1mVzJ2Y2tiX2VZNEJsUXZzajhxNFh1dDh3MzZRNW94Z3c?oc=5" target="_blank">Explosion was report
 - [[Liveuamap] Video from Gaza reportedly shows the two rocket launches toward the coast of Tel Aviv this morning - Liveuamap](https://israelpalestine.liveuamap.com) — *2022-01-01*
   > <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGhtNzVJUWRNbnpmNWg4QmJ2cGsxcEIwM0wyRHBBb1Y0SWRtZ1FoTFpPTkFJQVRGZm9TdU1kdEE5emVydVk5Z0NVQ1JoaHBUa2Zmc3BDMENyY29jdWJMN1NRNXdiMGJiSUZMTi1DOXZ4RzY2Q1lUY003eXRXanoxeVc0RmpIdHpfSWdHOWxfMWVTMm9SM1RRbUNnMmNBd0dmdzV5R2tn?oc=5"
-- [[Liveuamap] Earthquake of magnitude 4.9 - 249 km E of Levuka, Fiji - Liveuamap](https://disasters.liveuamap.com) — *2026-12-07*
-  > <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVNET1pweUszR0tZdkxfZVAzQlBuZUxZWkpVbDB4OFBOYTEtcXV2dFJ4bjFELUF0NDl4R0pqbnhfM1YtVlZDMGlKdXhoYnFfVU16dWRLN2JveXdKcEVTRmc4YzV6bnZMTlNjYjB5c3d0LWRKTmJuVTNFSDk4RE0?oc=5" target="_blank">Earthquake of magnitude 4.9 - 249 km
 
-_(307 additional items in raw.jsonl)_
+_(304 additional items in raw.jsonl)_
