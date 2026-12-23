@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:53:16Z",
- "generated_ts": 1798023196,
+ "generated_at": "2026-12-23T18:16:16Z",
+ "generated_ts": 1798049776,
  "days": 7,
  "network": true,
  "layers": [
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 109,
-   "freshest_ts": 1798017072,
-   "freshest_at": "2026-12-23T09:11:12Z",
+   "count": 115,
+   "freshest_ts": 1798042915,
+   "freshest_at": "2026-12-23T16:21:55Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,7 +31,7 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 895,
+   "count": 901,
    "freshest_ts": 1798007884,
    "freshest_at": "2026-12-23T06:38:04Z",
    "inputs": [
@@ -65,8 +65,8 @@
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
    "count": 168,
-   "freshest_ts": 1798023196,
-   "freshest_at": "2026-12-23T10:53:16Z",
+   "freshest_ts": 1798049776,
+   "freshest_at": "2026-12-23T18:16:16Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -87,9 +87,9 @@
   {
    "layer": "weather_alerts",
    "file": "layers/weather_alerts.geojson",
-   "count": 24,
-   "freshest_ts": 1798023240,
-   "freshest_at": "2026-12-23T10:54:00Z",
+   "count": 57,
+   "freshest_ts": 1798049760,
+   "freshest_at": "2026-12-23T18:16:00Z",
    "inputs": [
     "lake:weather",
     "live:nws_alerts"
@@ -100,8 +100,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1798023196,
-   "freshest_at": "2026-12-23T10:53:16Z",
+   "freshest_ts": 1798049776,
+   "freshest_at": "2026-12-23T18:16:16Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -176,7 +176,7 @@
    "name": "live:usgs",
    "layer": "quakes",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": null,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
   },
@@ -184,7 +184,7 @@
    "name": "live:gdacs_rss",
    "layer": "gdacs",
    "ok": true,
-   "count": 224,
+   "count": 230,
    "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
@@ -201,7 +201,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=hezbollah&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/geo/geo?query=hezbollah&format=geojson&timespan=24h&maxpoints=250 (Caused by ConnectT",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -209,7 +209,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=%22taiwan+strait%22&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -217,7 +217,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=sahel&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -264,7 +264,7 @@
    "name": "live:nws_alerts",
    "layer": "weather_alerts",
    "ok": true,
-   "count": 24,
+   "count": 57,
    "error": null,
    "url": "https://api.weather.gov/alerts/active?status=actual&severity=Extreme,Severe"
   },
@@ -278,12 +278,12 @@
  ],
  "counts": {
   "firms": 1942,
-  "quakes": 109,
-  "gdacs": 895,
+  "quakes": 115,
+  "gdacs": 901,
   "conflict": 285,
   "ukraine": 168,
   "flights": 77,
-  "weather_alerts": 24,
+  "weather_alerts": 57,
   "watch_areas": 6
  },
  "note": "Analytic context only. Not safety or navigation guidance."
