@@ -3,30 +3,32 @@ section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-24
 record_count: 324
-new_today: 78
+new_today: 71
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-78 new of 324 total items today.
+71 new of 324 total items today.
 
-- **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2026-12-24*
-  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - **NEW**  [[FIRMS] thermal anomaly 44.773, 33.860 (FRP 0.89 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@33.860,44.773,9z) — *2026-12-23*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-23 2339Z, FRP 0.89 MW
+- **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2026-12-24*
+  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-24*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[Liveuamap] Powerful explosions in Kyiv amid ballistic missile strikes – Kyiv, Kyiv city - Liveuamap](https://liveuamap.com) — *2026-12-22*
   > <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNX29lSEQ5T0d6WFZJWWd6UmpnaDMyVy1TUTRsM0QzOUxOV3k2bnF5WGhZeGJuOGdWOWNBZm9zMEd6NEZFUlZDTG9odno5cVRheTJyd3AxN09yRGN2Y2gtcHQ4UlZJQXNqcjU5MmMxMnhDb08zVk9kdi1sdUdfWkYtbTZFZmZQaG1EWVZPTmlOVWg?oc=5" target="_blank">Powerful exp
-- **NEW**  [[Liveuamap] South Africa says it has sentenced and deported 14 men who were attempting to travel to Russia to fight against Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-22*
-  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmloQlNMVWRReWhrREFNbS1uWUJhNzZSYzNHb0FvUkpKNDJIUUU1SEFMeWlNa1RQY2hMMUNRbTN6Y0RSY2hfSHpSSmw0YjgzWTBoWVJqMU9XdFI1M3FDYXlINHF2aTRjZXljRWVodjYwcndmTlRCa0JlZ240c0VFRjdHT1l4S1ZtN2tZaXYzZndDNEFrc2Jr?oc=5" target="_blank">Sou
-- **NEW**  [[Liveuamap] The Polish Internal Security Agency (ABW) has… - Liveuamap](https://liveuamap.com) — *2026-12-21*
-  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEs1Mkk3YkdZdXhFLU4xMy1BOVhLazFjQTBmY1NMdVJXa0tiNGtHbTB1RTNLRGctbGxVSUNheU1GYUp0NXFKdkt1eWZoWkVxRkZnSzA3MEJRZzkwenIwQVAxcDRWa0JGQ09LYmlQR0lxV3FkY3BiUHdBTTNIbjhBVkZBYVRqZmlTQkRnNzlyQWNBQQ?oc=5" target="_blank">The Polis
+- **NEW**  [[Liveuamap] General Staff of the Armed Forces of Ukraine… - Liveuamap](https://liveuamap.com) — *2026-12-22*
+  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHRUUExZNGhHczZ1azkzdGN4Y2JrajdJVE1VNkFpcjBvdEFpOE5zUF9IazAxdnd6eW1HNkxtSGt2NHNiZnRCb2d2QUI3QVFid3RXenVUaC1TbkljeFFvTUxleXV6UW5fVkE3ZGZ2U2phazViV3YtMzM2STNBdUxzQThYVDVsV2VBRDY4Zjd4Y0l4Snc?oc=5" target="_blank">General 
 - [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
   > <a href="https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsdGdBOUMtUGIzaWpMRVRwa0x4VWY3SlRTTVdTYW83Y01rR0xpSWpXd2xNOWFkV0lWNUE?oc=5" target="_blank">Ukraine war live map: front line and news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- [[Liveuamap] Ukraine&039;s Third Army… – Lyman, Donetsk region… - Liveuamap](https://liveuamap.com) — *2026-12-21*
+  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPUVc0dXJxc29WTkhGMzlnemZkWXdiRVc4SGJJYS1HVUc5eDMweXdBMklmNE5fZktSTko1X2JNTzRxVW5YamRENWpSODNWV2pvb3RjZXQxMjMzdUpmVkRaUldMczVWNFZIUDV4VzM4UzBsWDNaZUVVMmJEaW91eW9fMjRWTGdVZC0wdU1GaWRIbHBwcFg5bS13?oc=5" target="_blank">Ukr
 - **NEW**  [[Liveuamap] Yemen live map: Houthis and Red Sea today | Liveuamap - Liveuamap](https://yemen.liveuamap.com) — *2016-04-29*
   > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LRjlBSWZaam5wd1ZUbTlHak5HbU50eDBnQlN5Z2I3UTJGTHhRTHRQSnZEeHNNZmRpSFUwWXQ4a2w2UQ?oc=5" target="_blank">Yemen live map: Houthis and Red Sea today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] At least 14 people wounded as result of Russian strikes at the Zaporizhzhia national university - Liveuamap](https://liveuamap.com) — *2026-12-21*
+  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPOG1ONzVjYTFGTFRyWWpDSnNOMGdDdVpfYi1USlFUcUIwZE1pbmZ4YS03Nm5aY2wtMkNwQmVEeHU4cDhEZFVBQktIVVgyLUpOU1VVZmlfcGpHRVpmTjZvY01BZF85NHEzVFduVHdRUHZITFpZZDhseTU0MzExZXJSUGdRN2tnYmpqY08ySllWbXgzYlphOHBB?oc=5" target="_blank">At 
 - **NEW**  [[Liveuamap] Iranian experts killed in… – Tehran, Iran - Liveuamap](https://iran.liveuamap.com) — *2026-12-20*
   > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFRjNVVLVjY1RHIyMDR3NGxTSVhRdGJ6b2Nlek9yMnhhMUNnWjQ1ZldDSE5BSWRqcmFfYnBOa2ZyRE1fNVAxT3pHSV9KTDFnX1Jtcmt0cnJxMnBJeDFGSTZxOTRiSGEzNTA4NnZ6bUVVM18xNXNwaUVwY0lIaXlLaDJpTGZtbnNNN3M1SmUyMld2cWNzdnhDNHpobw?oc=5" target="_blan
 - [[Liveuamap] Africa live map: wars and news today | Liveuamap - Liveuamap](https://africa.liveuamap.com) — *2016-04-27*
@@ -53,13 +55,11 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWd5OHJaME41bGdUSTVCRkhQZFBSYTJZUEVtS2cxU3UyYmxEVWFjWGZINHZZeVFzMFBIZnUzOUxQaFQ1RmEzYWZuTjhMejBzbEUxNFU1Sm5Xb3hkbmozQmNpako4WDdvYkg1WHMyWUptUHZGRnJIZ3RhZENTbkRWZlJXQjdMTTV0VTZGa3ptTlJDMW5fTTBkQkQtbC1HSVJqaFNyZFlBdw?oc=
 - [[Liveuamap] Sound of loud explosions at Gaza City now. - Liveuamap](https://israelpalestine.liveuamap.com) — *2019-03-10*
   > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUNERzVrNVRxaHo3OEU4X2JLOU85TEdpV05Va0ZvY01zYTlFRjd1VE5aNnhMai1RN1BidU5hMnB5RkR0blNaNmxxeUZ5d0JUY19SRmZNVEY3bUhuVzVCMXZXWWY2YU1iNnF2ek03YURLUmdBOW55bFFlQmxSV1FTMjh4LXJqVjlwZmVwZFZhR1hEc01TblJWT2xIb0JvaGM?oc=5" target="
+- **NEW**  [[Liveuamap] Young men now sit in front of the Rafah… - Liveuamap](https://israelpalestine.liveuamap.com) — *2017-12-11*
+  > <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkRBNnlEZkRwaG1KMFZqMjFNYzZPUnZWZ2lDYkctcjdvdnE1eUNpbDk4RGdEeC11dnZ1NmtLeS1vSmpaU1gzbW5jUUl4N0JfY1d3XzlVLWlhNU1QTHV4dmw1dHFVZ0x3dWlRVDZib2g0cllJQ1A2cEJtUHAzVFhwOVFZZU1zVW45aHdDcVRRSjVZdWRVWUh1dWhZSDBYZk43LXQxS2l3M0tPZw
 - **NEW**  [[Liveuamap] "We&039;re working on unity in that part of the Middle East and I think it&039;s working out very well," says @POTUS of his relationship with Qatar amir – Washington, District of Columbia - Liveuamap](https://qatar.liveuamap.com) — *2018-04-10*
   > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzBmWk5tVFkwWkZOOVZvc3ZvTklFT05lcDZ3OHMyWEhvRW5jenFNZ2RRc3ByNzFjVERRa3AwUGthdjE2OUdlaGNIWHZGTVM0alpKVUQ0SUd2SEltd0t0OWd4aWtHX0gwT3JtcDBJOHMxdDhxbkttdTdEYjJreEJrVU5YTzBvRmpuSTJsSTBJYVpiMUZYSHF6ag?oc=5" target="_blank">"
 - [[Liveuamap] Sudan. 4 killed in a tribal conflict in Damir, River Nile State – Khartoum, Khartoum - Liveuamap](https://sudan.liveuamap.com) — *2021-08-06*
   > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxONFR2SW9zVVdyOUR2NkZvbzhxVUhabXRzVTdKd2hkSW4zQzhuWFJoQm9WV01LTjcwdWtGanByUF9KZUFCX3NJOGtOajM4ejQxdEl0NGRYNU93OHB4ck92NEx0MlNQVGpxOFBqTXJUZjBwbF9Wc0ZsT0U5TFJWMlQyUDZCTHZqWFl3ZnFDVVAxMFhmT1dRMHI2MFA3dw?oc=5" target="_blan
-- **NEW**  [[Liveuamap] IDF attack in the Gaza Strip continue - Liveuamap](https://israelpalestine.liveuamap.com) — *2019-01-22*
-  > <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQbF9uUVNFTHpRVlIxVVZ0cnMyZkV4ejVlNjFEb0FkQ2gzQ2xzQU5zNXk3N1pPLWpjWFZLRlhLNXpFM2VEUUhhQy02c3dMUjRybkxNbHJwTUdKWXRocFFZREU1bXpqYy02ZmF1RFc0VE5JQkE0bi1aTnlJWGdaUTEyYkxzOTZzZDFiN0lHR0FRd0lkaDQtdmIzLUln?oc=5" target="_blank"
-- **NEW**  [[Liveuamap] "March of rage" ongoing in Nablus West Bank – South District - Liveuamap](https://israelpalestine.liveuamap.com) — *2023-03-07*
-  > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPRjlOSURYUU5tZFZXN0lpQ0NOSUVBQTBVMTlQODhvTHU4VjN0MzM2UFFVVkNVWmpMRE1JcjFrSFM5VDJVd3ItMlRIYlpRV1ZnTzE4MDRFUHF3U0UzdHhaeF93NW1CVnQtR0FiLTBGeHNsY1FEazZjNS11Y0dIYnY2RHNhdlQzald4d0s3QXlxd0k4b3lYMVlXMUtfaw?oc=5" target="_blan
 
 _(299 additional items in raw.jsonl)_
