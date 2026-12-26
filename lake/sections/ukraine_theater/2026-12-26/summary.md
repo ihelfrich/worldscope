@@ -2,15 +2,17 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-26
-record_count: 335
-new_today: 310
+record_count: 336
+new_today: 311
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-310 new of 335 total items today.
+311 new of 336 total items today.
 
+- **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2026-12-26*
+  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[FIRMS] thermal anomaly 51.287, 25.154 (FRP 0.2 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@25.154,51.287,9z) — *2026-12-25*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-25 0100Z, FRP 0.2 MW
 - **NEW**  [[FIRMS] thermal anomaly 44.871, 34.295 (FRP 8.08 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@34.295,44.871,9z) — *2026-12-25*
@@ -29,20 +31,16 @@ state: fresh
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-12-26*
   > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
-- **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2026-12-26*
-  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - **NEW**  [[Liveuamap] Russia struck the office of the International Committee of the Red Cross (ICRC) on Khreshchatyk Street in Kyiv. - Liveuamap](https://liveuamap.com) — *2026-12-23*
   > <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGZYWEJRcV9GZ2pBNWtMVzZ1aktpSm9UR2M1RUQxZFFjaUVYd2dXem93V0VpbkNLNGRmTHhmdVkzVUN3ZmVsY0xfU3hSSkk1RjZkS0N4WTY2blFFaUlNRXNUZThWY3Ztd0tGNEpZOGpvMnNfZnkwLTVVX2VFaWRTMlY5UzB6Q1A0aW1JNnY1c1FMZGxy?oc=5" target="_blank">Russia 
 - **NEW**  [[Liveuamap] At Huliaipole direction clashes yesterday near Dolynka, Hirke, - General Staff of Armed Forces of Ukraine reports - Liveuamap](https://liveuamap.com) — *2026-12-23*
   > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWRZZ3k3U1RRV19pSzlNanF0TzVPaXBITmowaFVJMjRXWFB6Zkc0OVNZU1Nab2JxVW1HWFdUQVd2eHI1RFFXMC1Gb0Rxb05FNC1vb3NrWEdoNmN1SE1IeVBQdHRUOUtieXN4aV9DZ1k1YzhhWU82LTVYNGNxdVgwckt5aDhJVGxJOV9GbGhrMA?oc=5" target="_blank">At Huliaipole
-- **NEW**  [[Liveuamap] 4 people wounded by Russian missile debris in Kyiv City - Liveuamap](https://liveuamap.com) — *2026-12-23*
-  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFRsMFdmaVhxVzhEby1aRHJNcFZxYzY0dVNVSkdUaU1BWHlaUVBlZmQ4bl9ZWWJzV0NpVE15a3NvNUdmZm84Q1RYSzBZVzFoTDJSbjdubHJOZ1puaDV6bUhnWG41OU1ld1VJOGZsY1VRMS1WVW5TWHdrc29PY0M0YzJxQlFOakhwdThrLXNGWEI3Zw?oc=5" target="_blank">4 people 
 - **NEW**  [[Liveuamap] Iran news live map today | Liveuamap - Liveuamap](https://iran.liveuamap.com) — *2026-12-26*
   > <a href="https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kU0J1MFhkT0JLY29aZnc5TzYzbE1KTTFaQ19pR0JEZ2Zaay1JWFJSSkp2eWp1S1BxVVlub3Y0djQ?oc=5" target="_blank">Iran news live map today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
 - **NEW**  [[Liveuamap] Yemen: Intense clashes and airstrikes reported in Taiz as Houthi forces gain control of strategic sites - Liveuamap](https://yemen.liveuamap.com) — *2016-04-29*
   > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE5LRjlBSWZaam5wd1ZUbTlHak5HbU50eDBnQlN5Z2I3UTJGTHhRTHRQSnZEeHNNZmRpSFUwWXQ4a2w2UQ?oc=5" target="_blank">Yemen: Intense clashes and airstrikes reported in Taiz as Houthi forces gain control of strategic sites</a>&nbsp;&nbs
-- **NEW**  [[Liveuamap] Tu-22M3 bombers are airborne from Olenya airbase – Visotsky, Murmansk region - Liveuamap](https://liveuamap.com) — *2026-12-22*
-  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmtBZzdFeE5iV2RRMWZrWWZzZHlnSjM2UDdtMG9WUk1WZ0JBUlU0SHh2THFpMHluWk9pa0NxWWFqNXNQRGZsXzZheDBaSHdpcDJoOXBaUzdZVFg4akNYX0prOUxPbUt2MnNwc05FZDVQdGJDOVhmZTJZd3JKeHVwYUNlZlhzVjZQcUsyODAyY1EwQTFxWVlz?oc=5" target="_blank">Tu-
+- **NEW**  [[Liveuamap] South Africa says it has sentenced and deported 14 men who were attempting to travel to Russia to fight against Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-22*
+  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmloQlNMVWRReWhrREFNbS1uWUJhNzZSYzNHb0FvUkpKNDJIUUU1SEFMeWlNa1RQY2hMMUNRbTN6Y0RSY2hfSHpSSmw0YjgzWTBoWVJqMU9XdFI1M3FDYXlINHF2aTRjZXljRWVodjYwcndmTlRCa0JlZ240c0VFRjdHT1l4S1ZtN2tZaXYzZndDNEFrc2Jr?oc=5" target="_blank">Sou
 - **NEW**  [[Liveuamap] Syrian President Ahmed… – Damascus, Syria | Liveuamap - Liveuamap](https://syria.liveuamap.com) — *2026-12-21*
   > <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZBQVZTbVdXcy1HZmIyT2FZNXBzVi1UNE5GenFWV1FFbzBDcGNsTzNfckxQZVVxdGRRQXVEWDRfQlVNa0VQS2RLemo0UGx4RmhrWkltMFhTdTlpeU5yVmFXRFRkXzdaUFMyY1JmbUxxektxMlp6aExhWnVGRDU3MW1QQkJqb0RoVXNaeDVkZDJxOW1JVVV2U1NEbUZpaS1m?oc=5" target=
 - **NEW**  [[Liveuamap] Romanian Ministry of… – Odesa, Odesa Oblast - Liveuamap](https://liveuamap.com) — *2026-12-24*
@@ -61,5 +59,7 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2RmTl9OdkpYSmZQT2dvZVlBaDRzQTNicFpMWk84LURMLUwwdW14dHhnbDdRU0o1dE51dklDLUV3VGtmMUVKMzI3eVhGbDVTaXo0MGRvZEJaUWg4Z0JEUzBwZG9kQ1hJV0ZNZ3BJdEhRVEZyeXhLN3NrZVM1Rlo3V2FaczBfN18yX2dLejBtb3h0NkQ3S2N5SFl2Z00wc2RmNGxzUUNlT2ZvX1
 - **NEW**  [[Liveuamap] Situation in Gallabat: The Sudanese Armed Forces (SAF) announced a few hours ago that they had repelled the Rapid Support Forces (RSF) and released footage of several drone strikes in the area. In a statement issued three hours ago, the RSF](https://sudan.liveuamap.com) — *2026-12-25*
   > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWVMaGNWd1NBa3kxTWVCc2hKMEt3Yk1WN1k4MEp0M05uT3hUUEU3aHExU200VWE0akxMY2ZoQmRtYVZtZ3BfcVVldjFUd08taDc5Y1lFOVUzRVAyU0ZjQ2QxTTFxNjA4d1lDRTA1SjJ0X3NSMVVBTFY2bTNOTGtYVlplVmJuaHN6OVVyME9WbHNmN1lqYkpESHNieFFSUVU?oc=5" target="
+- **NEW**  [[Liveuamap] At Pokrovsk direction… – Donetsk Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-24*
+  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPczNDZjVCVF9ELXdKa09BWUs2cmtGOFNscEw0N2NZNnRRVE13UzNBdFJfdEVCVWRrZWZCdzU1WlNLSWV6c09XWmpOYy1abDQwZjEzWDdoaXA4RmVhWXZmUlduUEN6UVFFZy16UHVMWkFXeFA3c3FCdjhKRnBYby1jcGZrWE9MUEFiTzh4WTdpRXNXYUk?oc=5" target="_blank">At Pokro
 
-_(310 additional items in raw.jsonl)_
+_(311 additional items in raw.jsonl)_
