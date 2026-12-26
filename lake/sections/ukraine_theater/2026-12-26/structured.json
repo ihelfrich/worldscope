@@ -2,17 +2,17 @@
   "anomalies": [
     {
       "category": "feed-failure",
-      "description": "[acled exception] UpstreamAuthError",
+      "description": "[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)",
       "evidence": [
-        "acled-exception"
+        "alerts-fetch-error"
       ],
       "z_score": null
     },
     {
       "category": "feed-failure",
-      "description": "[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)",
+      "description": "[acled exception] UpstreamAuthError",
       "evidence": [
-        "alerts-fetch-error"
+        "acled-exception"
       ],
       "z_score": null
     }
@@ -28,16 +28,6 @@
       "type": "place"
     },
     {
-      "canonical_name": "DeepStateMap",
-      "id": "org:source-deepstatemap",
-      "metadata": {
-        "geo_resolution_m": 1000,
-        "kind": "frontline",
-        "latency_hours": 24.0
-      },
-      "type": "org"
-    },
-    {
       "canonical_name": "NASA FIRMS",
       "id": "org:source-nasa-firms",
       "metadata": {
@@ -48,12 +38,32 @@
       "type": "org"
     },
     {
+      "canonical_name": "DeepStateMap",
+      "id": "org:source-deepstatemap",
+      "metadata": {
+        "geo_resolution_m": 1000,
+        "kind": "frontline",
+        "latency_hours": 24.0
+      },
+      "type": "org"
+    },
+    {
       "canonical_name": "Liveuamap",
       "id": "org:source-liveuamap",
       "metadata": {
         "geo_resolution_m": 1000,
         "kind": "osint-feed",
         "latency_hours": 1.5
+      },
+      "type": "org"
+    },
+    {
+      "canonical_name": "Institute for the Study of War",
+      "id": "org:source-institute-for-the-study-of-war",
+      "metadata": {
+        "geo_resolution_m": 1000,
+        "kind": "analysis",
+        "latency_hours": 24.0
       },
       "type": "org"
     },
@@ -86,33 +96,14 @@
         "latency_hours": 1.0
       },
       "type": "org"
-    },
-    {
-      "canonical_name": "Institute for the Study of War",
-      "id": "org:source-institute-for-the-study-of-war",
-      "metadata": {
-        "geo_resolution_m": 1000,
-        "kind": "analysis",
-        "latency_hours": 24.0
-      },
-      "type": "org"
     }
   ],
   "entities_updated": [],
-  "new_count": 312,
+  "new_count": 315,
   "paper_bets": [],
   "predictions": [],
-  "record_count": 337,
+  "record_count": 338,
   "relationships": [
-    {
-      "evidence": [
-        "deepstatemap-2026-12-26"
-      ],
-      "from": "org:source-deepstatemap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
     {
       "evidence": [
         "firms-theater-2026-12-25-0100-51.287-25.154"
@@ -178,9 +169,18 @@
     },
     {
       "evidence": [
-        "liveuamap-ddd7f7480a94e89a"
+        "firms-theater-2026-12-26-1208-44.405-22.547"
       ],
-      "from": "org:source-liveuamap",
+      "from": "org:source-nasa-firms",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "deepstatemap-2026-12-26"
+      ],
+      "from": "org:source-deepstatemap",
       "to": "place:country-ukraine",
       "type": "reports-on",
       "weight": 1.0
@@ -205,7 +205,25 @@
     },
     {
       "evidence": [
-        "liveuamap-a7b2d0af5ef8136d"
+        "liveuamap-ddd7f7480a94e89a"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-19dcc941e79ca26c"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-58fa80724f586224"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -232,7 +250,7 @@
     },
     {
       "evidence": [
-        "liveuamap-af398674f6c49e4d"
+        "liveuamap-c54ac3fa8ab56671"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -241,7 +259,7 @@
     },
     {
       "evidence": [
-        "liveuamap-351cc03837d2a443"
+        "liveuamap-9acf95c907830953"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -250,16 +268,7 @@
     },
     {
       "evidence": [
-        "liveuamap-59ebd3cbfbb04039"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-326933c0a3a31df7"
+        "liveuamap-09fefd639ded1244"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -277,7 +286,16 @@
     },
     {
       "evidence": [
-        "liveuamap-f11fcae9563fd647"
+        "liveuamap-7fc58493251bf7e9"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-ea485754e4cf4e98"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -287,6 +305,15 @@
     {
       "evidence": [
         "liveuamap-d28350bc0bdf99ee"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-9bbf2e0374f82496"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -331,7 +358,7 @@
     },
     {
       "evidence": [
-        "liveuamap-38f267f8bc1cdec1"
+        "liveuamap-59ebd3cbfbb04039"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -340,7 +367,7 @@
     },
     {
       "evidence": [
-        "liveuamap-585cf6704258eacf"
+        "liveuamap-38f267f8bc1cdec1"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -394,7 +421,16 @@
     },
     {
       "evidence": [
-        "liveuamap-11345eaca30f8028"
+        "liveuamap-5dd7e09f1d6bac37"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-f4f7f3e0ad8c95fc"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -404,33 +440,6 @@
     {
       "evidence": [
         "liveuamap-6d4677c9b89b6e06"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-cf31b56c50a4cc4d"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-f36b58e67826ce54"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-d6462e76f2aa378f"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -484,6 +493,15 @@
     },
     {
       "evidence": [
+        "liveuamap-d3a6a7db54301f6c"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-13b22f2d0825c508"
       ],
       "from": "org:source-liveuamap",
@@ -503,6 +521,15 @@
     {
       "evidence": [
         "liveuamap-8d2baa375a74cb9e"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-552f0ed11348f0f6"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -538,25 +565,16 @@
     },
     {
       "evidence": [
-        "liveuamap-ed3a3d0bf3ad4ec2"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-adc2d7e7d532c204"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-b340fde21ec657a4"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-df21dd950525a583"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -709,7 +727,7 @@
     },
     {
       "evidence": [
-        "liveuamap-c2508d0c80f6add5"
+        "liveuamap-f493b8af969b04d2"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -718,7 +736,7 @@
     },
     {
       "evidence": [
-        "liveuamap-f493b8af969b04d2"
+        "liveuamap-14f51fedc08289ef"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -746,6 +764,15 @@
     {
       "evidence": [
         "liveuamap-b934e888148cc800"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-ae0999b8bc92ca9c"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -817,15 +844,6 @@
     },
     {
       "evidence": [
-        "liveuamap-027261fbb4ff8501"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-ab0116a51b400591"
       ],
       "from": "org:source-liveuamap",
@@ -880,6 +898,15 @@
     },
     {
       "evidence": [
+        "liveuamap-0ae2fe35a8feb74c"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-af54c2bd112e42f1"
       ],
       "from": "org:source-liveuamap",
@@ -907,34 +934,7 @@
     },
     {
       "evidence": [
-        "liveuamap-44389962c310f3e5"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-61aac4d73c46b05a"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-663da50b36398efd"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-e1abd449e51956e8"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -997,7 +997,7 @@
     },
     {
       "evidence": [
-        "liveuamap-445b5bf884e47b29"
+        "liveuamap-86130fb29b1769e5"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -1006,7 +1006,7 @@
     },
     {
       "evidence": [
-        "liveuamap-60d85ff3b209b848"
+        "liveuamap-445b5bf884e47b29"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -1078,6 +1078,60 @@
     },
     {
       "evidence": [
+        "liveuamap-e88320cceef261b7"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "isw-proxy-fd69871db0c6ea92"
+      ],
+      "from": "org:source-institute-for-the-study-of-war",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "isw-proxy-fd69871db0c6ea92"
+      ],
+      "from": "org:source-institute-for-the-study-of-war",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "isw-proxy-fd69871db0c6ea92"
+      ],
+      "from": "org:source-institute-for-the-study-of-war",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "isw-proxy-fd69871db0c6ea92"
+      ],
+      "from": "org:source-institute-for-the-study-of-war",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "isw-proxy-fd69871db0c6ea92"
+      ],
+      "from": "org:source-institute-for-the-study-of-war",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "official-ua-a55a2d8771516a59"
       ],
       "from": "org:source-zsu-general-staff",
@@ -1097,6 +1151,15 @@
     {
       "evidence": [
         "official-ua-74dddb0860a82421"
+      ],
+      "from": "org:source-zsu-general-staff",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "official-ua-d32782156a741ce9"
       ],
       "from": "org:source-zsu-general-staff",
       "to": "place:country-ukraine",
@@ -1312,6 +1375,15 @@
     },
     {
       "evidence": [
+        "official-ua-b31e37a364179b47"
+      ],
+      "from": "org:source-zsu-general-staff",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "official-ua-b32cafbdbf28d2e1"
       ],
       "from": "org:source-zsu-general-staff",
@@ -1429,6 +1501,15 @@
     },
     {
       "evidence": [
+        "official-ua-688669eb90217258"
+      ],
+      "from": "org:source-zsu-general-staff",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "official-ua-9719eb5e6ad43915"
       ],
       "from": "org:source-zsu-general-staff",
@@ -1484,6 +1565,15 @@
     {
       "evidence": [
         "official-ua-bd749d165f7a9171"
+      ],
+      "from": "org:source-zsu-general-staff",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "official-ua-89f51ec77747a013"
       ],
       "from": "org:source-zsu-general-staff",
       "to": "place:country-ukraine",
@@ -1592,6 +1682,15 @@
     {
       "evidence": [
         "official-ua-d0432ceb4ebf810a"
+      ],
+      "from": "org:source-zsu-general-staff",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "official-ua-4ad5c48589b9da38"
       ],
       "from": "org:source-zsu-general-staff",
       "to": "place:country-ukraine",
@@ -1933,45 +2032,18 @@
     },
     {
       "evidence": [
-        "official-ua-de60e5f04a8de474"
+        "official-ua-929b0e5a5962d513"
       ],
-      "from": "org:source-zsu-general-staff",
+      "from": "org:source-ua-ministry-of-defence",
       "to": "place:country-ukraine",
       "type": "reports-on",
       "weight": 1.0
     },
     {
       "evidence": [
-        "official-ua-45a9f51c363ebfdc"
+        "official-ua-23fab4a27a2f0325"
       ],
-      "from": "org:source-zsu-general-staff",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-9ab0b2facf319689"
-      ],
-      "from": "org:source-zsu-general-staff",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-d8a0494e38c238f2"
-      ],
-      "from": "org:source-zsu-general-staff",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-91c67eacd68d68de"
-      ],
-      "from": "org:source-zsu-general-staff",
+      "from": "org:source-ua-ministry-of-defence",
       "to": "place:country-ukraine",
       "type": "reports-on",
       "weight": 1.0
@@ -2150,24 +2222,6 @@
     {
       "evidence": [
         "official-ua-4c9214808e82ba10"
-      ],
-      "from": "org:source-ua-ministry-of-defence",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-7a2c108803e5a4e3"
-      ],
-      "from": "org:source-ua-ministry-of-defence",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-2d311c5508da4b9b"
       ],
       "from": "org:source-ua-ministry-of-defence",
       "to": "place:country-ukraine",
@@ -2455,6 +2509,15 @@
     },
     {
       "evidence": [
+        "official-ua-fc984a6f45cd2c2f"
+      ],
+      "from": "org:source-kyiv-city-state-administration",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "official-ua-01394e133e6ffbd9"
       ],
       "from": "org:source-kyiv-city-state-administration",
@@ -2537,15 +2600,6 @@
     {
       "evidence": [
         "official-ua-368a619510b3f711"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-55144d8fd3c0b3a3"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
@@ -2761,15 +2815,6 @@
     },
     {
       "evidence": [
-        "official-ua-00c2389a971bb272"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "official-ua-bd622aef9a140157"
       ],
       "from": "org:source-kyiv-city-state-administration",
@@ -2807,6 +2852,15 @@
     {
       "evidence": [
         "official-ua-46acca5cf4adef17"
+      ],
+      "from": "org:source-kyiv-city-state-administration",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "official-ua-09631253da73c560"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
@@ -2995,6 +3049,15 @@
     },
     {
       "evidence": [
+        "official-ua-17497f8d3cbabbc2"
+      ],
+      "from": "org:source-kyiv-city-state-administration",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "official-ua-8cfd4c69fb967811"
       ],
       "from": "org:source-kyiv-city-state-administration",
@@ -3061,60 +3124,6 @@
         "official-ua-59af53cb706c5ae1"
       ],
       "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-c764441af82c3831"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "isw-proxy-fd69871db0c6ea92"
-      ],
-      "from": "org:source-institute-for-the-study-of-war",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "isw-proxy-fd69871db0c6ea92"
-      ],
-      "from": "org:source-institute-for-the-study-of-war",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "isw-proxy-fd69871db0c6ea92"
-      ],
-      "from": "org:source-institute-for-the-study-of-war",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "isw-proxy-fd69871db0c6ea92"
-      ],
-      "from": "org:source-institute-for-the-study-of-war",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "isw-proxy-fd69871db0c6ea92"
-      ],
-      "from": "org:source-institute-for-the-study-of-war",
       "to": "place:country-ukraine",
       "type": "reports-on",
       "weight": 1.0
