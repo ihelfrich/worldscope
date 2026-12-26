@@ -2,14 +2,14 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-26
-record_count: 338
-new_today: 315
+record_count: 337
+new_today: 314
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-315 new of 338 total items today.
+314 new of 337 total items today.
 
 - [[FIRMS] thermal anomaly 51.287, 25.154 (FRP 0.2 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@25.154,51.287,9z) — *2026-12-25*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-25 0100Z, FRP 0.2 MW
@@ -43,23 +43,23 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFRsMFdmaVhxVzhEby1aRHJNcFZxYzY0dVNVSkdUaU1BWHlaUVBlZmQ4bl9ZWWJzV0NpVE15a3NvNUdmZm84Q1RYSzBZVzFoTDJSbjdubHJOZ1puaDV6bUhnWG41OU1ld1VJOGZsY1VRMS1WVW5TWHdrc29PY0M0YzJxQlFOakhwdThrLXNGWEI3Zw?oc=5" target="_blank">4 people 
 - **NEW**  [[Liveuamap] South Africa says it has sentenced and deported 14 men who were attempting to travel to Russia to fight against Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-22*
   > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmloQlNMVWRReWhrREFNbS1uWUJhNzZSYzNHb0FvUkpKNDJIUUU1SEFMeWlNa1RQY2hMMUNRbTN6Y0RSY2hfSHpSSmw0YjgzWTBoWVJqMU9XdFI1M3FDYXlINHF2aTRjZXljRWVodjYwcndmTlRCa0JlZ240c0VFRjdHT1l4S1ZtN2tZaXYzZndDNEFrc2Jr?oc=5" target="_blank">Sou
-- **NEW**  [[Liveuamap] Syrian President Ahmed… – Damascus, Syria | Liveuamap - Liveuamap](https://syria.liveuamap.com) — *2026-12-21*
-  > <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZBQVZTbVdXcy1HZmIyT2FZNXBzVi1UNE5GenFWV1FFbzBDcGNsTzNfckxQZVVxdGRRQXVEWDRfQlVNa0VQS2RLemo0UGx4RmhrWkltMFhTdTlpeU5yVmFXRFRkXzdaUFMyY1JmbUxxektxMlp6aExhWnVGRDU3MW1QQkJqb0RoVXNaeDVkZDJxOW1JVVV2U1NEbUZpaS1m?oc=5" target=
+- **NEW**  [[Liveuamap] Syria live map: news and control map today | Liveuamap - Liveuamap](https://syria.liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE9YdXlQcnlfZ1U0eXVyRmc1SnpsTzJYMk9hdG1LRlhNazZMRUZ0ejlQOElVejFtUElfbEpEMy05emxjUQ?oc=5" target="_blank">Syria live map: news and control map today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] No water supply at the eastern bank of Dnipro river in Kyiv as result of Russian missile strikes – Kyiv,Kyiv city - Liveuamap](https://liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3NuNktNUURNanlxRDdJV2hRSnZLc1NjVFRDa3NmQXZEVmJkd3l5OEZkd3FuLUpGYjRDZVphNERVaFd5NlFXOHpUVEZUbGtTaEtDVHpQOFlEdDVwM2EzMnhqRC1xUEZ1T2xOd25QQmM4UXl2STZlazhaa29aMTlXNDlNczVYN3ZHMmpzMmowNFNWbi1U?oc=5" target="_blank">No wate
 - **NEW**  [[Liveuamap] Israel and Gaza live map: news today | Liveuamap - Liveuamap](https://israelpalestine.liveuamap.com) — *2016-04-27*
   > <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NcWp5WDZfanl1bHV4Skt0RG5yZGQtVnBTbUhsMFRQMUpSdDlxV2Nvc25Kd3hzQU9jM1pFRnh2eDRJbDUyN19VQ1hQVVI5LUU?oc=5" target="_blank">Israel and Gaza live map: news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</fon
-- **NEW**  [[Liveuamap] Al-Shifa Medical Center: Palestinian fatality due to injuries sustained in Israeli airstrike on the Safat area north of Gaza - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNbE9PelVJTU9tYTZmdW5XbE5YYVVMbEFOblZBSXN4Nm5jckoyQWVISzlQVXJSVmd0WUEtU19Wd2NHNWdMTmZIYWZHWGh6ZlFac1V4MGtfZHF4YkZsdFNkNGhKTDMzXzk1MVZtSTAzRHU1ZFQ4bW16OHVzRHdva1MzN0F3S21UNzdYLUh1dmlTeTNjZkpoSWFSY2gzVk1iVzVOVnNiQjd1Zw?oc=
-- **NEW**  [[Liveuamap] Intense airstrikes target Houthi militia sites and positions on the Sabir front – Taizz,Taizz Governorate - Liveuamap](https://yemen.liveuamap.com) — *2026-12-25*
-  > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNZVVUcC1wOGNCMFNzRHZBRExNQ0J5aDV5T3FJWGZ4UTR0cjJmVFRXSFllTHVramxNZE5fMHNwZnZTYmRIR3luMlFMSl8yYmdsR3p5Q1I4VFgzOEZEVWZ5S2dCUnJuSXh3c3g5TzJZQU1YemFuaGhFVy1GVGtCSG5QRGZOaENZN0Y1SUE2ekw3bFBOWmpFNHVRdW1kR1A1QQ?oc=5" target="_
-- **NEW**  [[Liveuamap] At Kramatorsk direction clashes yesterday near Yurkivka, - General Staff of Armed Forces of Ukraine reports - Liveuamap](https://liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDZpVE1wQ19aeXhZRDduZ1AtalZMcmtsSGtoS0hDTmhtTkU0Z3dRZjhDMHViRGpIbHBGSkpVOHIzQ0g0MnpVbm1lQ3NZVFp4YzJpV1lZY1ZZNTZscjNPMHlMLXYtX0c4S3ViYWJLZy1BQnNKOHh4V1VodnZDYXBYM2d2d3N5WklNdWYzbmZxQQ?oc=5" target="_blank">At Kramatorsk
+- **NEW**  [[Liveuamap] Two killed in Israeli attack near Tel al-Dahab, north of Beit Lahia - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDJmcE51TWJiUEVqMy03Q3dDWWpSTEY5bnJqZW9VUUtfVENZMmpJNmV0ZUt4dzkwRHpOS1dJajlpdzdNTmFzT2pZNWV4bVhmenZQcWVPcllTYXpVR0YyaDByNXl4SE9oS3BPS2tYOExtdUJDRFQ3S3VXd2haUUhJZFVRbldnRDN1NHlkZDJyZHJiVHRkZ2VKQkJPWVIxWXNjX2JPTVJxaXVFZw
+- **NEW**  [[Liveuamap] Sudanese Army Chief of Staff: The Rapid Support Forces (RSF) launched an attack today along the Gallabat axis but were repelled. - Liveuamap](https://sudan.liveuamap.com) — *2026-12-25*
+  > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQN0F5TkYtU0lLSGhfRkZyZDhUWVNJWDdPdWlkVUpzNXY4bi10OUQ4X1NsSVZiUW9zY0lvanBBcVRmWnBWY3YzeDF2TEFIVUE4blRpSVU5R3k3NzZ3cHNWdDFfVUdPb09GZllVb2Z3eGc3Vzh1RXJJeGQyVUVNTHlYLTROYkw1RnI0aW5iOHlmUWhIQk5TdHBJMHJiNFNVQQ?oc=5" target="_
+- **NEW**  [[Liveuamap] Airstrikes target Houthi militia sites in the Al-Saba&039;a area west of Taiz – Taizz,Taizz Governorate - Liveuamap](https://yemen.liveuamap.com) — *2026-12-25*
+  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGl5dl9BUDBpNFp1V3VrYjNkNmdLYXVhZkZOTDI3UkV2SUNOZ0JPYmpwM0QzSVJGODVqWFBEZDJrUU9tVDJ5bzNKMGthdnd2ckp5cUp2MGliQ0NIX0gyQUliU2hkRUY4QkZzS1FUcDVPRDNxMHpfcG1KRjk4Szl5VmZOSVZCT0txSnhldXhuZjhwdGdJbVdJ?oc=5" target="_blank">Air
+- **NEW**  [[Liveuamap] A large fire has broken out at the Baiji oil refinery in Salahuddin province, northern Iraq – Baiji,Saladin Governorate - Liveuamap](https://iraq.liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVA3YWlYd0ZBWGlGWUtoV1M2T1ZRVjRZakt6dVNXaTZRanhWb1duUDd4RFl2QWNFc0ZHdkxsN0xnWjFmeDd1ZHNEb2RYd2FnRjF5MXpJaHlXYkhzc0tyOTZwQ3Fma1Nweno1UmZkV09jclN1bkNEdnZVajkwUHFVMy1PQ0ZueHVUcUN0aXEyblN2aTJrUlpVclNR?oc=5" target="_blank"
+- **NEW**  [[Liveuamap] At least 15 people… – Warrap - Liveuamap](https://sudan.liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOblpVQlpnWWNyZWwxN1RXQWZCaWJWRXpTUlpqUU5FdFlnZ2UzcUhLbTd5RWJaWUEzRVl6WUlISm9tV0FkSGNGU2NuTE5FNzZjemJCejQ0cW9yd1U3S2MtOTJTQ2dNdlpBaERvdm1udjZnTGtQZ2h6ZHRxZGk5X2VhMmJSRGtHM3B6WmNURWdVdnZ1eDRaNUVlY0dXaW5vV2s?oc=5" target="
 - **NEW**  [[Liveuamap] Death toll of Russian strikes in Kyiv had increased to 8, over 35 - wounded – Kyiv, Kyiv city - Liveuamap](https://liveuamap.com) — *2026-12-23*
   > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWFhR08wT3FPd2RFU29MOHNwVXRpUkx0alNVaUthSFkySC1PSTVUSU43OVR3ZFMxd05LcFN4cWdxdTFSS1BRMEVESG5RUmtqdEo1NVB0c3JDcnoybWFZSFI3QmtFcUVLaF91SUwyU2JzanZkNXFlRndRcjFLemRtaVZzZEJscWxwY0dpcVRuSQ?oc=5" target="_blank">Death toll of
-- **NEW**  [[Liveuamap] At Sloviansk… – Donetsk Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-24*
-  > <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXpxckFrQzVrRENrcF9lbG9XYk9iNm5kSFVoM1lxaTNXc19oX0ZjdTFHd01MdmJCRUsyUlVidE02eEZNZy1OOGRxRkpCZ0YwOTFfdzhBSnV4UUE5dTc1Wnl3THk1STc2MlREbHFZYm81WGd1N2lCM1UzWEJ1SU9aZVh5UXZjMTZqYkFjQ2RTNGxDTGZW?oc=5" target="_blank">At Slov
-- **NEW**  [[Liveuamap] Sudanese army says 2 drones crossing from Ethiopia fired 7 missiles at military, civilian sites over last 2 days - Liveuamap](https://sudan.liveuamap.com) — *2026-12-24*
-  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNWENBeWRvQ3l2emJtUFd1R0h5VENBczJSendDZ0dfTlFMNmJVRGJ3aHZ0ekJqdXhZSHl4cGNQdTVRWGxSaWo1cXBjYy1Hc2tfRjdYcFAwX3ZRQ2NJWjdSb1pYOWNCNHRqRjV6SDFFREx1ZmJKRVZuSTdZbFEwY1hseFZGWmRQS3NjN2pmNkNhS3hMMXF2YTM4?oc=5" target="_blank">Sud
-- **NEW**  [[Liveuamap] Firefighters put out a fire that broke out in Tob Riyadi woodland in Tripoli last night – Tripoli District - Liveuamap](https://libya.liveuamap.com) — *2026-12-21*
-  > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnV6NEx0SVlhYmozdEdBQmx5R2F2Rjh6VjJDa2dMTUZCSnFVTm5GUThrZHpuQzBGZ0NzZzcxYlFXYlQ2ZXdiRHo0czlYWUhfYzNNQXFFU1pvOFI2aVB3bFRza2FQd2dzVlc1OEFSX3EyUml3bXdpQzhOcnNoa0JTQWwyYVRJam9YVVRPV3EydTFSaF81YjFNUA?oc=5" target="_blank">F
 
-_(313 additional items in raw.jsonl)_
+_(312 additional items in raw.jsonl)_
