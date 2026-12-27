@@ -2,14 +2,14 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-27
-record_count: 321
-new_today: 65
+record_count: 320
+new_today: 72
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-65 new of 321 total items today.
+72 new of 320 total items today.
 
 - **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2026-12-27*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
@@ -17,6 +17,18 @@ state: fresh
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-26 1208Z, FRP 6.88 MW
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2026-12-27*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
+- [[acled exception] UpstreamAuthError]() — *2026-12-27*
+  > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
+- [[ISW] Russian Offensive Campaign Assessment, December 26, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-27*
+  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVBJalFITWc4YzB0WjM5OXNUUGpJVmtiLXhDNlI4ZmhqUks3VTlFOG9ObHE1ZTMxY3VyaDZuUF92dldLbEwzN0p4UlRINUtiRTdNU1JJQXNwNFowcmxqSTlvTUNLcVFGT3ZQbHhPZk1Obkxhd0JrMkVMVDBON3hwYkk3dnRrVml2eC11M2dGeS0wSkdKN2UtLVhyTGJjbHh6YzZFdGFTNVJnS0
+- [[ISW] Russian Offensive Campaign Assessment, December 24, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-25*
+  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTlEenNBQ0hTc3pIM2VzU2N3REVaQTFFcEw4SThVTWl5b1QySC1SSjhXOThOY0t3Yk45MU11NnRMQ0dTYnFsVUpFbmVKZGxwXy13bGhOUGtFZzRrbUhtZWFXc2pIZzlLVTI4Mmt1cDBZRk9kMkRSWFVLZjFLdFZUMnZXeVB6WndCMVZQY1hYWERlU0hHbXl0MXZwbXU5dDNOQWNkaEs4X1psbD
+- [[ISW] Russian Offensive Campaign Assessment, December 23, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-24*
+  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2U5cUUzemRSNUIyN3k1NzNYaFpHUzJMM2xyQ0FHQXVTLTR3VHVOeUwwLTZjQ2lDOUlzMWJJWVFCUkx0bklPMEZHTk1nYldXMkJIT3FXRklSRVA3b2ppb2RBb1Eya0ZTTlZ4OURPLVJnVDF6SWxkSDJ0T0xFYVhhNTlJNkI3YzVCX2syWlptMFRCSzJYZ0plajZPSTNzZWN1aXJYeFhkeGtqNU
+- [[ISW] Russian Offensive Campaign Assessment, December 22, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-23*
+  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjZ1UlhxUy1JbUEyM2xOcXhCczZSTUJ4MzFUQWQ4OW1XcktSY2hQY00tam9fVGlEMURTRUYzVjVwV0hBTG5jMG1jSm5wc1hKWHRhZ1F1MlZpOXNqSUVKTGdidngtakd4dG52MzRUeEpOVjF6YklHTWlGbGtOUGppYjdzblpaRlBPRGx4amNrcUVMUExGR1pzaFl3RXh6SHF3enBMSVItNzFNa0
+- [[ISW] Operation Vivaldi: The Template for Operational Success in Modern Warfare - Institute for the Study of War](https://understandingwar.org) — *2026-12-22*
+  > <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2NRaXVzOXVqYm9CQ3p0Vl9HWE9reTh5dUJVd1ZmRjl2NDNhTV9rS3AzbWttQS1Xc3JFN2VDVHZ5MTF4cFJFQmt1eXJ6b2M3bEhQcUU3TFdTSEVuNHhHWnJUQnJoSWhWSTlEeUpnN2REMWRhSEVFaE5mT0hQb3FzNm1GUEtFYVBKdVlqaVd3a1pFdTd2RkdtQW16eW5YYnZhZERzaE1SVmstU2
 - **NEW**  [[Liveuamap] Polish Defense Minister: A drone, most likely… - Liveuamap](https://liveuamap.com) — *2026-12-26*
   > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPV3dVa2xUZWJfX1BHVlA0SEpzLVdHbzQtN09MNFRMbTU5MUVLN2hhdVdXSUVXaDJHZ2VKMFRRRVdjWGRSVWFnTjVMZWNqMHk4djlpRXZSZnRldTdFamY4MEg2bl81Z0Z1c2JwbWVqLTRnLW0xNy1zV3VGdjFMekpybmVDdFlpMDQxUDVsZmhwTHhQQQ?oc=5" target="_blank">Polish De
 - **NEW**  [[Liveuamap] General Staff of the Armed… – Kyiv, Kyiv city - Liveuamap](https://liveuamap.com) — *2026-12-26*
@@ -33,10 +45,12 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kU0J1MFhkT0JLY29aZnc5TzYzbE1KTTFaQ19pR0JEZ2Zaay1JWFJSSkp2eWp1S1BxVVlub3Y0djQ?oc=5" target="_blank">Iran news live map today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
 - **NEW**  [[Liveuamap] Hamas leader, Abdul Rahman… – Hebron, West Bank - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-26*
   > <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQcG1XZEVNLVBrLUJhNG9iRWg3N0RoUjdpTW1TU0o1V3BEbWdaV21VOS1HNkt0Y09yZGdURnN6N0JyT1hMYUY5SXFDUWlTbTlJeHJJdUM1WEI4RW9yZ3k3c2VaTlZycTRObUJkYlNiX2FJd2dsV0kxN3RnZFQwdGs5NUJLaUV1dEYyXzZBcUR5Zm9LRVMxWEVMWndoU2FaUUVUUmg2TA?oc=5" t
+- **NEW**  [[Liveuamap] Several truck burnt as result of Russian strikes in Odesa region – Odesa Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-27*
+  > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQWE9iSlc5SU5MT0pLUWtzZk1VU21oOXdSWjhyOE1jbG5ZYlZLcVdhZmExblFrbDdvNWlNdmNtZm9ZZllMM0RLbm5GQ0VsbnBodGRNcWNHUmRVeGNHelVESHpXMEl1MUJQSklURjBJV1JEa2xlMzVSZlVJdzNwcTBzOFRaOUJ0OERDb2M4SzktZ0RlV3FVRWp2bQ?oc=5" target="_blank">S
 - **NEW**  [[Liveuamap] Al-Shifa Medical Center: Child killed by gunfire from forces outside its control in Bait Lahiya, northern Gaza Strip - Liveuamap](https://israelpalestine.liveuamap.com) — *2026-12-26*
   > <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmszQlh4aU9sNTc5cDN3Qk9sWVowb0dJdVJRdWtDVWNVYXlia3dIS0ZGVXE2OHR0Tk1vckpPdzVqMFRySFo3cnhOTHNmVU51TzdCY081b0F0ekpXNkxoXzFTVFdrd2hjLVJ2S2g4MWJMLTFqZkpGRWpSQWllMjlQMUFwNmxyajZrUzBuMlduN25vYUFpaUV2LXZWNHNpV25mUUlsa0I2bFlOa2
-- **NEW**  [[Liveuamap] At Oleksandrivka direction clashes yesterday near Vesele, - General Staff of Armed Forces of Ukraine reports - Liveuamap](https://liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmVYYmpwRzYwUk1icFAwRTNoSThlZFpRZFFBWjRvZURGTzEwZVNjaVYtR0RibU91MU1jTVE4SzQ1WDhXSDIwRGFnbGxvTUV4d0dYdHFNelRxbVhYdUswemVJRm9zMjcxS3lMcUEtQ1ZPa1RQYVh6OGFSWDFDSDdzX2h3aXZEX0pGSjZxdGM4U3Y5MDQ?oc=5" target="_blank">At Oleks
+- **NEW**  [[Liveuamap] At Kramatorsk direction clashes yesterday near Yurkivka, - General Staff of Armed Forces of Ukraine reports - Liveuamap](https://liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPSDZpVE1wQ19aeXhZRDduZ1AtalZMcmtsSGtoS0hDTmhtTkU0Z3dRZjhDMHViRGpIbHBGSkpVOHIzQ0g0MnpVbm1lQ3NZVFp4YzJpV1lZY1ZZNTZscjNPMHlMLXYtX0c4S3ViYWJLZy1BQnNKOHh4V1VodnZDYXBYM2d2d3N5WklNdWYzbmZxQQ?oc=5" target="_blank">At Kramatorsk
 - **NEW**  [[Liveuamap] Sudan calls RSF attacks in Gedaref state from Ethiopian territory a declaration of war by Ethiopia, as Addis Ababa denies responsibility and urges a ceasefire - Liveuamap](https://sudan.liveuamap.com) — *2026-12-26*
   > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzFJOVNSMk1VNF9MOWdETURDR0tQV09oMmo3bFNqSlpNSkZ2dDN2X0w5bEhMZ25QVkg5Z3ZPd1JyM1BkQktwd0hqZ1FDbkR2RVRxZ28wcWtKSnktWUlTb05US0JpTjUtaS1vdlNnUk9wU1R2YWxRNmNJMlNtQ3lEY3VvOGZtTzFxY3pxMVF5OHBhVDZUaDA2c0NPNFk?oc=5" target="_bla
 - **NEW**  [[Liveuamap] A large fire has broken out at the Baiji oil refinery in Salahuddin province, northern Iraq – Baiji,Saladin Governorate - Liveuamap](https://iraq.liveuamap.com) — *2026-12-26*
@@ -47,19 +61,5 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXpxckFrQzVrRENrcF9lbG9XYk9iNm5kSFVoM1lxaTNXc19oX0ZjdTFHd01MdmJCRUsyUlVidE02eEZNZy1OOGRxRkpCZ0YwOTFfdzhBSnV4UUE5dTc1Wnl3THk1STc2MlREbHFZYm81WGd1N2lCM1UzWEJ1SU9aZVh5UXZjMTZqYkFjQ2RTNGxDTGZW?oc=5" target="_blank">At Slov
 - **NEW**  [[Liveuamap] Sudanese army says 2 drones crossing from Ethiopia fired 7 missiles at military, civilian sites over last 2 days - Liveuamap](https://sudan.liveuamap.com) — *2026-12-24*
   > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNWENBeWRvQ3l2emJtUFd1R0h5VENBczJSendDZ0dfTlFMNmJVRGJ3aHZ0ekJqdXhZSHl4cGNQdTVRWGxSaWo1cXBjYy1Hc2tfRjdYcFAwX3ZRQ2NJWjdSb1pYOWNCNHRqRjV6SDFFREx1ZmJKRVZuSTdZbFEwY1hseFZGWmRQS3NjN2pmNkNhS3hMMXF2YTM4?oc=5" target="_blank">Sud
-- [[Liveuamap] Advisor to the Iranian… – Tehran Province, Iran - Liveuamap](https://iran.liveuamap.com) — *2026-12-25*
-  > <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUI2T0V4TTJKTWdoZ2pIa2FqZXc0N011b1RGVm91bWZ4ODJnNVA5WkFHbHhLZXhjZVdyRFAwa09HSTY3WjhvQ3ZDd1M5Tjd0WjROQVNpNlN3bWtra2RydUJ3OFZSSGFTTF9nOXdsdHpfclhqVE5zdkMtYTBtSmNuQml6OE5jd3JfNlVlTFJqZmFhVzNuZ1VPQw?oc=5" target="_blank">A
-- **NEW**  [[Liveuamap] Bahrain and the Arab Parliament strongly… - Liveuamap](https://iraq.liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGk5NDFHbTFEbmRjckNDazdOQndtUVl0Y3RGcExVdjVxMkhka2xrR0xKTk1XcDlhMnZDWUtmQlNHQk9UeFZrM28wMEFHVUMtNFBZMldfMEpOT1VWcDNiRU9YNXduZy1sZDM3TTNmM0pwUktVX0E5dzNrNVJYaDBJMnlOZndMbWg3cGh3d3lhbnByeEd4ZTNoQ0dYLXJXTk52S0E?oc=5" targ
-- **NEW**  [[Liveuamap] Kim Jong Un&039;s arms shipments to… – Rason, Rason… - Liveuamap](https://liveuamap.com) — *2026-12-24*
-  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUw1clYzSmh5QlNVOVM4ZTFnUHI0Wnp2RUlmSjdvaFh0eHdsUGVPZUhCUkFITG9kSzNvQUU3UjAyOThlYUZpOF8zTVhhSF9CUjdXN1JsUktEemx4RFVtdUtXWHdTTFNRckZrVjhiZThoa0VWMnE3bDl3dHlrcUdGNjZJdGM0UFN2UFNrZG5aUmZ2Zw?oc=5" target="_blank">Kim Jong 
-- **NEW**  [[Liveuamap] Iranian Army: An explosion occurred on a ship after it collided with a naval mine in the Strait of Hormuz. - Liveuamap](https://iran.liveuamap.com) — *2026-12-21*
-  > <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1V2dl9yeUlqdU9HcHY0VEg5R0o5Z05MUVlaYlJlYm5vcnRmZXc2YWtsWG9PUDFIazV2aTA5aVFTaVR6ejN6RFpJLXZRMC1TMzduVm5wZTZvY0MxclJsLXVfU3dPR3hrbkh1dmd5S0tWM2FDbUlHNm9rLUJHMHJBWTV6TmQzSFR1QUNNQkxMTjIwd2xVbWlZZVZn?oc=5" target="_blank"
-- **NEW**  [[Liveuamap] Mapa vojny na Ukrajine - Ukrajina správy na mape - liveuamap.com/sk - Liveuamap](https://liveuamap.com) — *2016-04-30*
-  > <a href="https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zRnc3V0E2STMzMm8tSTAzcEZIX3pXZGp1UWFfQ2t0UkdCa0x4YzBwWHdPMG5iV0hyVHNhXw?oc=5" target="_blank">Mapa vojny na Ukrajine - Ukrajina správy na mape - liveuamap.com/sk</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
-- **NEW**  [[Liveuamap] Supporters of Hezbollah in Lebanon resumed their protest movements after the end of the Christmas truce, and again blocked the airport road, forcing passengers to reach the airport on foot - Liveuamap](https://lebanon.liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXhGRzJRbkR4VzVZZHY0blMxdmRyOFFCekZJYm1SeGFBbDhrZE94LXgwOTFzZnFQUGJIZWtKMDdza24wOE1kdGl4VmoxUUY3WTdKTl9ZLWRjYWk1dUhvN0tjRWEtM0V0enVJbXp0TTR6bTZtd0NNcTZGdkVEVzR2OGduWUpacmp3Q3RTRk1IcURZSTVEMWFWbXI3cw?oc=5" target="_blan
-- **NEW**  [[Liveuamap] Hezbollah supporters block airport road in… | Liveuamap - Liveuamap](https://lebanon.liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNTm5rZWJ5MnFQbG14LS02bEpERUJUNUp5OWt3dDZINHp4eDVzRkpHZlA5ZkNvZm16cU5CbXg3MnFrV1ZnRkpycHVTNUxQN1ZLVU44YXY1V2FQcGNucklMcUNPa1dIZHA0ck1DYUw3bDFFdjdZR3doZHl6U3RObzJOOHhBSVBtSU1zSzVVaDdpSC1ybEN0NEVxYVRMVQ?oc=5" target="_blan
 
-_(296 additional items in raw.jsonl)_
+_(295 additional items in raw.jsonl)_
