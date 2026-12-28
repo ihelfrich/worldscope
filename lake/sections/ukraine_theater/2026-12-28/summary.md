@@ -2,14 +2,14 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2026-12-28
-record_count: 303
-new_today: 70
+record_count: 304
+new_today: 67
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-70 new of 303 total items today.
+67 new of 304 total items today.
 
 - **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2026-12-28*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
@@ -17,16 +17,8 @@ state: fresh
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2026-12-28*
   > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
-- [[ISW] Russian Offensive Campaign Assessment, December 27, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-28*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDhOSFFYaER4eFZIa1BsRmFLNGRrM1M3aWZEalQ5aEwydDNfNHNKSE5BTzhKUGxGelQ2OEtxRGwyUDZfTS14MGVBZWxEYzBnNUg3cFF6U1Y1Q25BRi1qUE9Pd0pGd05aX2ZRZFJjUU1pOVI1OWJQT0FwdEN1TlgtY0JTOC1lQTdTeUtvVFVkMmN4ZUJ6OXFiQXFObnJ3NG9lVGFobjEtd00yaV
-- [[ISW] Russian Offensive Campaign Assessment, December 26, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-27*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVBJalFITWc4YzB0WjM5OXNUUGpJVmtiLXhDNlI4ZmhqUks3VTlFOG9ObHE1ZTMxY3VyaDZuUF92dldLbEwzN0p4UlRINUtiRTdNU1JJQXNwNFowcmxqSTlvTUNLcVFGT3ZQbHhPZk1Obkxhd0JrMkVMVDBON3hwYkk3dnRrVml2eC11M2dGeS0wSkdKN2UtLVhyTGJjbHh6YzZFdGFTNVJnS0
-- [[ISW] Russian Offensive Campaign Assessment, December 23, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-24*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPR2U5cUUzemRSNUIyN3k1NzNYaFpHUzJMM2xyQ0FHQXVTLTR3VHVOeUwwLTZjQ2lDOUlzMWJJWVFCUkx0bklPMEZHTk1nYldXMkJIT3FXRklSRVA3b2ppb2RBb1Eya0ZTTlZ4OURPLVJnVDF6SWxkSDJ0T0xFYVhhNTlJNkI3YzVCX2syWlptMFRCSzJYZ0plajZPSTNzZWN1aXJYeFhkeGtqNU
-- [[ISW] Operation Vivaldi: The Template for Operational Success in Modern Warfare - Institute for the Study of War](https://understandingwar.org) — *2026-12-22*
-  > <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2NRaXVzOXVqYm9CQ3p0Vl9HWE9reTh5dUJVd1ZmRjl2NDNhTV9rS3AzbWttQS1Xc3JFN2VDVHZ5MTF4cFJFQmt1eXJ6b2M3bEhQcUU3TFdTSEVuNHhHWnJUQnJoSWhWSTlEeUpnN2REMWRhSEVFaE5mT0hQb3FzNm1GUEtFYVBKdVlqaVd3a1pFdTd2RkdtQW16eW5YYnZhZERzaE1SVmstU2
-- [[ISW] Russian Offensive Campaign Assessment, December 24, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-25*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTlEenNBQ0hTc3pIM2VzU2N3REVaQTFFcEw4SThVTWl5b1QySC1SSjhXOThOY0t3Yk45MU11NnRMQ0dTYnFsVUpFbmVKZGxwXy13bGhOUGtFZzRrbUhtZWFXc2pIZzlLVTI4Mmt1cDBZRk9kMkRSWFVLZjFLdFZUMnZXeVB6WndCMVZQY1hYWERlU0hHbXl0MXZwbXU5dDNOQWNkaEs4X1psbD
+- **NEW**  [[Liveuamap] President Trump announced a military operation against Cuba and explosions have been heard in Havana - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-28*
+  > <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTh0MzZKTDQxT2Q3NG0yOF9yTnh2Q3BmX28ybTJicDBheVVJM3RubmZGNWlFT3RYZlFIUEdSbkJUMEdRanN0X3FMUkdqOHh6eUx0d3ZoNlZqYVZTVlc2eDBreFVWYkVSa0J0b3pKYkJRQ2NVY2c0SlFxeFNCa0U2ZlZCak4zSWpTRVVtcFVEcHVVNnBwUWxFRWtxNU5ra25JSFpJ?oc=5" tar
 - **NEW**  [[Liveuamap] Romanian Ministry of Defense… – Iași, Romania - Liveuamap](https://liveuamap.com) — *2026-12-27*
   > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxON2h4QjhGZFVJUWJiNUhteFVhcWpzOVR5M2c4R1h6U2ljbnZrOXozd254UU5ZbEI5UWNIVXYxU0ZuM3UyTGNTTnFqX3FvYXR0MlowVTJuNTF2WDl4eFNrZ08ta3dDTXpfVW9FejlHVGpwc1Z3WkEzZWMwbFVXN3ZRNXpSYUk4eDM1ZFJWLXhfMA?oc=5" target="_blank">Romanian Mini
 - **NEW**  [[Liveuamap] A Russian drone… – Poltava Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-27*
@@ -61,5 +53,13 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNdThMZExVdDZFVEE3MEpLTEFyMks1c1Q0MDctSzFtVTBzUmtMeThQaDMwQkJ0QmJFazJYWHNwU2JaN3Fvb2NQbFJrTHhmcXB1WTBXaldSY1RRcXViSWU2a0lZU1BLVDF6T0xiejgtOUJGRm5BRF9MNEVDeEN0MmVpd1VfNTM5em1YcnlydGFtbUdSZmlQUHhiRTctcFI?oc=5" target="_bla
 - [[Liveuamap] Sudan calls RSF attacks in Gedaref state from Ethiopian territory a declaration of war by Ethiopia, as Addis Ababa denies responsibility and urges a ceasefire - Liveuamap](https://sudan.liveuamap.com) — *2026-12-26*
   > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzFJOVNSMk1VNF9MOWdETURDR0tQV09oMmo3bFNqSlpNSkZ2dDN2X0w5bEhMZ25QVkg5Z3ZPd1JyM1BkQktwd0hqZ1FDbkR2RVRxZ28wcWtKSnktWUlTb05US0JpTjUtaS1vdlNnUk9wU1R2YWxRNmNJMlNtQ3lEY3VvOGZtTzFxY3pxMVF5OHBhVDZUaDA2c0NPNFk?oc=5" target="_bla
+- **NEW**  [[Liveuamap] SAF: drones launched from Ethiopia target sites in Basanda, Gedarif State; Ethiopia govt informs RSF to "stay clear of Ethiopia's borders".- Darfur 24: 4 civilians killed in drone strike on Kiteila, South Darfur yesterday - Liveuamap](https://sudan.liveuamap.com) — *2026-12-25*
+  > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOa1ZtUlJabGJRVGZORkZ0YmRUZ3UwYmJDNzBOSW1obUVMeUVTZldSWmNSekgyQllLLTI0VkE3cUVaMTItZUVnZmVfTjVqVlBZTmt0NWxGZ05zWXIyb3hCejk0V0V3Z0dhZldtZGpabWRCN29RU3BSdEVTcDBNbEZ0RTZVOWhzaTJhb3NIUXAyQWRMSWE2MUtVUGtRLXZGZw?oc=5" target="_
+- **NEW**  [[Liveuamap] At Lyman direction… – Kharkiv Oblast, Ukraine - Liveuamap](https://liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPT2c5SGttQnZ5TVNodzhkYWtMYzFoQXlzbmNkY1V4RnZGWjVlQWtGc3duMVZRMm9MMkRacXM2S2d0T0h4WGZPSFdIeTRKRjJsRThMS0Jyby1xQk00bnhHX0JtR1UzelpCTnhzR20wNldvTFQ2eURpa3loMURIbDZNOElWemVSZnRSWmZIdnRzbw?oc=5" target="_blank">At Lyman dire
+- **NEW**  [[Liveuamap] At Orikhiv direction clashes yesterday near… - Liveuamap](https://liveuamap.com) — *2026-12-24*
+  > <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjhxeXdPNE84ZWo4YnI3ZlZNa2xTZk5Sb2g1dGtmUjdPYVNxbmFIbVVBNFZ4TWRWN2tGT3R5YUhkQjI5SEM1MXBtRjdBM2pTY2JsX19hWGRRTlNJaS0zWWh5US1wTTFTVUEzT0VKSjJpUFRLTDhNX2F0Y3I5cVpja3RpTFU2OXhJQWhZcVJtZjNIQQ?oc=5" target="_blank">At Orikhi
+- **NEW**  [[Liveuamap] UKMTO has received a report of… – Gulf of Oman - Liveuamap](https://iran.liveuamap.com) — *2026-12-24*
+  > <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzNqYnRiM2lJb0tyTldnRGZQSzJNVVVWZXkxSFNBMVppbzBSRWtLV3M0TjQtYVI0NGdYZjJoUmJzQUhLQ0xKMTZmLWI3NXhDTzh5RXFJYTFWUS1vcVZfYTd2NmNya0prUmt4dUMyNTV0M094LXJhSXhreVEwUTF1Qm9fSXE4RXk3ZHhOQnlaaXhPaERMU1dZ?oc=5" target="_blank">UKM
 
-_(278 additional items in raw.jsonl)_
+_(279 additional items in raw.jsonl)_
