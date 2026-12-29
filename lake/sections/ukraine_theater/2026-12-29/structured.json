@@ -2,17 +2,17 @@
   "anomalies": [
     {
       "category": "feed-failure",
-      "description": "[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)",
+      "description": "[acled exception] UpstreamAuthError",
       "evidence": [
-        "alerts-fetch-error"
+        "acled-exception"
       ],
       "z_score": null
     },
     {
       "category": "feed-failure",
-      "description": "[acled exception] UpstreamAuthError",
+      "description": "[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)",
       "evidence": [
-        "acled-exception"
+        "alerts-fetch-error"
       ],
       "z_score": null
     }
@@ -44,6 +44,16 @@
         "geo_resolution_m": 1000,
         "kind": "osint-feed",
         "latency_hours": 1.5
+      },
+      "type": "org"
+    },
+    {
+      "canonical_name": "NASA FIRMS",
+      "id": "org:source-nasa-firms",
+      "metadata": {
+        "geo_resolution_m": 375,
+        "kind": "thermal",
+        "latency_hours": 5.0
       },
       "type": "org"
     },
@@ -89,10 +99,10 @@
     }
   ],
   "entities_updated": [],
-  "new_count": 72,
+  "new_count": 85,
   "paper_bets": [],
   "predictions": [],
-  "record_count": 294,
+  "record_count": 292,
   "relationships": [
     {
       "evidence": [
@@ -123,7 +133,7 @@
     },
     {
       "evidence": [
-        "liveuamap-9c8affcd5fc3a604"
+        "liveuamap-8d35d50e397eb679"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -132,7 +142,7 @@
     },
     {
       "evidence": [
-        "liveuamap-8d35d50e397eb679"
+        "liveuamap-9c8affcd5fc3a604"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -168,6 +178,15 @@
     },
     {
       "evidence": [
+        "liveuamap-8d35d50e397eb679"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-016a12dee8a06df7"
       ],
       "from": "org:source-liveuamap",
@@ -178,24 +197,6 @@
     {
       "evidence": [
         "liveuamap-6a63aaa67c082db0"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-0ef9706124773108"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-1e9b76d055c52538"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -222,6 +223,15 @@
     },
     {
       "evidence": [
+        "liveuamap-913dbc80afe425d7"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-8498e5bc99e8a491"
       ],
       "from": "org:source-liveuamap",
@@ -240,7 +250,16 @@
     },
     {
       "evidence": [
-        "liveuamap-e55074e6bb729d48"
+        "liveuamap-f3a67012643cda37"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-2c82348f940fb469"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -258,6 +277,15 @@
     },
     {
       "evidence": [
+        "liveuamap-4c7b3f79b6778edb"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-b98fa348537a7513"
       ],
       "from": "org:source-liveuamap",
@@ -267,16 +295,7 @@
     },
     {
       "evidence": [
-        "liveuamap-9bbf2e0374f82496"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-66b2d64835596e78"
+        "liveuamap-fa041650bf614b72"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -312,15 +331,6 @@
     },
     {
       "evidence": [
-        "liveuamap-59ebd3cbfbb04039"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-915b09aab714c5d2"
       ],
       "from": "org:source-liveuamap",
@@ -348,15 +358,6 @@
     },
     {
       "evidence": [
-        "liveuamap-eb9dd45b40337873"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-a2a24bdc985619f0"
       ],
       "from": "org:source-liveuamap",
@@ -375,7 +376,7 @@
     },
     {
       "evidence": [
-        "liveuamap-8a19d38bac5caf0e"
+        "liveuamap-fb5a807d73be1b5c"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -384,7 +385,7 @@
     },
     {
       "evidence": [
-        "liveuamap-6d4677c9b89b6e06"
+        "liveuamap-8a2148cdcc254ef9"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -403,15 +404,6 @@
     {
       "evidence": [
         "liveuamap-9dd96df64804de24"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-94fda77c9006b7fa"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -447,6 +439,15 @@
     },
     {
       "evidence": [
+        "liveuamap-08d17063281477ba"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-995a80a215208a88"
       ],
       "from": "org:source-liveuamap",
@@ -457,15 +458,6 @@
     {
       "evidence": [
         "liveuamap-24aabc995a64f5e4"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-c9f3ca294188a3eb"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -537,15 +529,6 @@
     },
     {
       "evidence": [
-        "liveuamap-54652cdf8576a883"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-d27ba9e8e701011a"
       ],
       "from": "org:source-liveuamap",
@@ -564,7 +547,7 @@
     },
     {
       "evidence": [
-        "liveuamap-8d2baa375a74cb9e"
+        "liveuamap-d0bf0fdfd55df2e7"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -573,7 +556,7 @@
     },
     {
       "evidence": [
-        "liveuamap-d0bf0fdfd55df2e7"
+        "liveuamap-e387acb381ca278e"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -609,15 +592,6 @@
     },
     {
       "evidence": [
-        "liveuamap-dbe0f76d5e2e525d"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "liveuamap-49a9837ff36adb30"
       ],
       "from": "org:source-liveuamap",
@@ -636,7 +610,34 @@
     },
     {
       "evidence": [
+        "liveuamap-7060c5b4e2ce36a4"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-a9d00db8b5351bc8"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-58fbc4df5cd4128c"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-393160337e7f39fe"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -700,15 +701,6 @@
     {
       "evidence": [
         "liveuamap-503f5a7166ad9865"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-c2b314499124699d"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -807,6 +799,24 @@
     },
     {
       "evidence": [
+        "liveuamap-7cb6228731e80269"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-fb1cdde1fda45e1a"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "liveuamap-f95bebb99e312a9c"
       ],
       "from": "org:source-liveuamap",
@@ -861,25 +871,7 @@
     },
     {
       "evidence": [
-        "liveuamap-ad71399274cb00d4"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-251e6b666b958779"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-ead31fd62532c581"
+        "liveuamap-cdf996ec85dc9c61"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -915,16 +907,7 @@
     },
     {
       "evidence": [
-        "liveuamap-df37948afb035e80"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-2824201521739e83"
+        "liveuamap-2bfc734c2d1e8200"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -942,16 +925,7 @@
     },
     {
       "evidence": [
-        "liveuamap-59763ce5e20451c3"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-381edc1a49a17847"
+        "liveuamap-7eaf3e80229e696c"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -961,24 +935,6 @@
     {
       "evidence": [
         "liveuamap-e638ce1ce9570df7"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-a39fdd7c029aada2"
-      ],
-      "from": "org:source-liveuamap",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "liveuamap-094c3dcbbbaab094"
       ],
       "from": "org:source-liveuamap",
       "to": "place:country-ukraine",
@@ -999,6 +955,78 @@
         "liveuamap-61aac4d73c46b05a"
       ],
       "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-0607ee59ff773878"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-b934e888148cc800"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-2b5e710c928ce7d4"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-88abb196aacdc847"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-d45417e2ef637b87"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "liveuamap-86ff1b111b827ee1"
+      ],
+      "from": "org:source-liveuamap",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "firms-theater-2026-12-28-2345-45.463-29.507"
+      ],
+      "from": "org:source-nasa-firms",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "firms-theater-2026-12-29-0126-45.123-25.414"
+      ],
+      "from": "org:source-nasa-firms",
       "to": "place:country-ukraine",
       "type": "reports-on",
       "weight": 1.0
@@ -1167,7 +1195,7 @@
     },
     {
       "evidence": [
-        "official-ua-6fe5d5be85d133e4"
+        "official-ua-bb4c3fc12d853244"
       ],
       "from": "org:source-zsu-general-staff",
       "to": "place:country-ukraine",
@@ -1213,6 +1241,15 @@
     {
       "evidence": [
         "official-ua-937ce8ea67eaf3f0"
+      ],
+      "from": "org:source-zsu-general-staff",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
+        "official-ua-2c10571bd1aeac5a"
       ],
       "from": "org:source-zsu-general-staff",
       "to": "place:country-ukraine",
@@ -1617,15 +1654,6 @@
     },
     {
       "evidence": [
-        "official-ua-8e5816eb4e1dae50"
-      ],
-      "from": "org:source-zsu-general-staff",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "official-ua-955f6acb49a54bd2"
       ],
       "from": "org:source-zsu-general-staff",
@@ -1950,6 +1978,15 @@
     },
     {
       "evidence": [
+        "official-ua-a1a061023b72cc8a"
+      ],
+      "from": "org:source-ua-ministry-of-defence",
+      "to": "place:country-ukraine",
+      "type": "reports-on",
+      "weight": 1.0
+    },
+    {
+      "evidence": [
         "official-ua-ece7439e319ea1f8"
       ],
       "from": "org:source-ua-ministry-of-defence",
@@ -2139,15 +2176,6 @@
     },
     {
       "evidence": [
-        "official-ua-666ef82f91b98f77"
-      ],
-      "from": "org:source-ua-ministry-of-defence",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "official-ua-4544f1ee52c42631"
       ],
       "from": "org:source-kyiv-city-state-administration",
@@ -2230,15 +2258,6 @@
     {
       "evidence": [
         "official-ua-794503421573460a"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-ab4a4824d3150c86"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
@@ -2409,15 +2428,6 @@
     },
     {
       "evidence": [
-        "official-ua-77752b3b0ce5f2ba"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
         "official-ua-ead6254340dd8060"
       ],
       "from": "org:source-kyiv-city-state-administration",
@@ -2526,7 +2536,7 @@
     },
     {
       "evidence": [
-        "official-ua-09631253da73c560"
+        "official-ua-3e97352c9897ace1"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
@@ -2634,7 +2644,7 @@
     },
     {
       "evidence": [
-        "official-ua-09631253da73c560"
+        "official-ua-b2d88443f617dae8"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
@@ -2662,15 +2672,6 @@
     {
       "evidence": [
         "official-ua-c3530cb00b5370e0"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-bb7d80ea754c6f60"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
@@ -2707,15 +2708,6 @@
     {
       "evidence": [
         "official-ua-7536de4202224efb"
-      ],
-      "from": "org:source-kyiv-city-state-administration",
-      "to": "place:country-ukraine",
-      "type": "reports-on",
-      "weight": 1.0
-    },
-    {
-      "evidence": [
-        "official-ua-4b61ab15d49eee9f"
       ],
       "from": "org:source-kyiv-city-state-administration",
       "to": "place:country-ukraine",
