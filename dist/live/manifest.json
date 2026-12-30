@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T09:53:38Z",
- "generated_ts": 1798624418,
+ "generated_at": "2026-12-30T18:00:47Z",
+ "generated_ts": 1798653647,
  "days": 7,
  "network": true,
  "layers": [
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 92,
-   "freshest_ts": 1798615296,
-   "freshest_at": "2026-12-30T07:21:36Z",
+   "count": 95,
+   "freshest_ts": 1798644418,
+   "freshest_at": "2026-12-30T15:26:58Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,9 +31,9 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 640,
-   "freshest_ts": 1798615296,
-   "freshest_at": "2026-12-30T07:21:36Z",
+   "count": 649,
+   "freshest_ts": 1798636121,
+   "freshest_at": "2026-12-30T13:08:41Z",
    "inputs": [
     "lake:gdacs",
     "live:gdacs_rss",
@@ -64,9 +64,9 @@
   {
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
-   "count": 139,
-   "freshest_ts": 1798624418,
-   "freshest_at": "2026-12-30T09:53:38Z",
+   "count": 141,
+   "freshest_ts": 1798653647,
+   "freshest_at": "2026-12-30T18:00:47Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -87,9 +87,9 @@
   {
    "layer": "weather_alerts",
    "file": "layers/weather_alerts.geojson",
-   "count": 90,
-   "freshest_ts": 1798623840,
-   "freshest_at": "2026-12-30T09:44:00Z",
+   "count": 83,
+   "freshest_ts": 1798652580,
+   "freshest_at": "2026-12-30T17:43:00Z",
    "inputs": [
     "lake:weather",
     "live:nws_alerts"
@@ -100,8 +100,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1798624418,
-   "freshest_at": "2026-12-30T09:53:38Z",
+   "freshest_ts": 1798653647,
+   "freshest_at": "2026-12-30T18:00:47Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -148,7 +148,7 @@
    "name": "lake:ukraine_theater",
    "layer": "ukraine",
    "ok": true,
-   "count": 95,
+   "count": 97,
    "error": null
   },
   {
@@ -184,7 +184,7 @@
    "name": "live:gdacs_rss",
    "layer": "gdacs",
    "ok": true,
-   "count": 120,
+   "count": 129,
    "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
@@ -209,7 +209,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=%22taiwan+strait%22&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -225,7 +225,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=%22rare+earth%22&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -233,7 +233,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=%22shadow+fleet%22&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -264,7 +264,7 @@
    "name": "live:nws_alerts",
    "layer": "weather_alerts",
    "ok": true,
-   "count": 90,
+   "count": 83,
    "error": null,
    "url": "https://api.weather.gov/alerts/active?status=actual&severity=Extreme,Severe"
   },
@@ -278,12 +278,12 @@
  ],
  "counts": {
   "firms": 2037,
-  "quakes": 92,
-  "gdacs": 640,
+  "quakes": 95,
+  "gdacs": 649,
   "conflict": 305,
-  "ukraine": 139,
+  "ukraine": 141,
   "flights": 36,
-  "weather_alerts": 90,
+  "weather_alerts": 83,
   "watch_areas": 6
  },
  "note": "Analytic context only. Not safety or navigation guidance."
