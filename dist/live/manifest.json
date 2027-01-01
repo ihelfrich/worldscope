@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T11:50:44Z",
- "generated_ts": 1798804244,
+ "generated_at": "2027-01-01T20:30:40Z",
+ "generated_ts": 1798835440,
  "days": 7,
  "network": true,
  "layers": [
@@ -19,9 +19,9 @@
   {
    "layer": "quakes",
    "file": "layers/quakes.geojson",
-   "count": 86,
-   "freshest_ts": 1798791712,
-   "freshest_at": "2027-01-01T08:21:52Z",
+   "count": 89,
+   "freshest_ts": 1798833314,
+   "freshest_at": "2027-01-01T19:55:14Z",
    "inputs": [
     "lake:usgs_quakes+weather",
     "live:usgs"
@@ -31,7 +31,7 @@
   {
    "layer": "gdacs",
    "file": "layers/gdacs.geojson",
-   "count": 573,
+   "count": 587,
    "freshest_ts": 1798789378,
    "freshest_at": "2027-01-01T07:42:58Z",
    "inputs": [
@@ -64,9 +64,9 @@
   {
    "layer": "ukraine",
    "file": "layers/ukraine.geojson",
-   "count": 138,
-   "freshest_ts": 1798804244,
-   "freshest_at": "2027-01-01T11:50:44Z",
+   "count": 139,
+   "freshest_ts": 1798835440,
+   "freshest_at": "2027-01-01T20:30:40Z",
    "inputs": [
     "lake:ukraine_theater",
     "live:deepstatemap"
@@ -87,9 +87,9 @@
   {
    "layer": "weather_alerts",
    "file": "layers/weather_alerts.geojson",
-   "count": 60,
-   "freshest_ts": 1798803960,
-   "freshest_at": "2027-01-01T11:46:00Z",
+   "count": 69,
+   "freshest_ts": 1798835460,
+   "freshest_at": "2027-01-01T20:31:00Z",
    "inputs": [
     "lake:weather",
     "live:nws_alerts"
@@ -100,8 +100,8 @@
    "layer": "watch_areas",
    "file": "layers/watch_areas.geojson",
    "count": 6,
-   "freshest_ts": 1798804244,
-   "freshest_at": "2027-01-01T11:50:44Z",
+   "freshest_ts": 1798835440,
+   "freshest_at": "2027-01-01T20:30:40Z",
    "inputs": [
     "watchareas.yaml"
    ],
@@ -148,7 +148,7 @@
    "name": "lake:ukraine_theater",
    "layer": "ukraine",
    "ok": true,
-   "count": 99,
+   "count": 100,
    "error": null
   },
   {
@@ -176,7 +176,7 @@
    "name": "live:usgs",
    "layer": "quakes",
    "ok": true,
-   "count": 6,
+   "count": 8,
    "error": null,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
   },
@@ -184,7 +184,7 @@
    "name": "live:gdacs_rss",
    "layer": "gdacs",
    "ok": true,
-   "count": 111,
+   "count": 125,
    "error": null,
    "url": "https://www.gdacs.org/xml/rss.xml"
   },
@@ -241,7 +241,7 @@
    "layer": "conflict",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://api.gdeltproject.org/api/v2/geo/geo?query=houthi&format=geojson&timespan=24h&maxpoints=250",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=15)",
    "url": "https://api.gdeltproject.org/api/v2/geo/geo"
   },
   {
@@ -264,7 +264,7 @@
    "name": "live:nws_alerts",
    "layer": "weather_alerts",
    "ok": true,
-   "count": 60,
+   "count": 69,
    "error": null,
    "url": "https://api.weather.gov/alerts/active?status=actual&severity=Extreme,Severe"
   },
@@ -278,12 +278,12 @@
  ],
  "counts": {
   "firms": 2058,
-  "quakes": 86,
-  "gdacs": 573,
+  "quakes": 89,
+  "gdacs": 587,
   "conflict": 269,
-  "ukraine": 138,
+  "ukraine": 139,
   "flights": 36,
-  "weather_alerts": 60,
+  "weather_alerts": 69,
   "watch_areas": 6
  },
  "note": "Analytic context only. Not safety or navigation guidance."
