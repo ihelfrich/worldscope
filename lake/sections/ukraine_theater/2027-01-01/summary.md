@@ -2,21 +2,17 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2027-01-01
-record_count: 209
-new_today: 25
+record_count: 306
+new_today: 89
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-25 new of 209 total items today.
+89 new of 306 total items today.
 
 - **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2027-01-01*
   > Daily community-maintained frontline cartography. Polygon coverage in extra.
-- [[FIRMS] thermal anomaly 45.258, 31.672 (FRP 3.2 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@31.672,45.258,9z) — *2026-12-30*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-30 1051Z, FRP 3.2 MW
-- [[FIRMS] thermal anomaly 45.356, 30.902 (FRP 1.45 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@30.902,45.356,9z) — *2026-12-30*
-  > VIIRS S-NPP NRT, sat N20, acquired 2026-12-30 1051Z, FRP 1.45 MW
 - [[FIRMS] thermal anomaly 48.976, 24.709 (FRP 1.17 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@24.709,48.976,9z) — *2026-12-31*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-31 0047Z, FRP 1.17 MW
 - [[FIRMS] thermal anomaly 45.123, 25.414 (FRP 1.53 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@25.414,45.123,9z) — *2026-12-31*
@@ -29,37 +25,41 @@ state: fresh
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-31 1034Z, FRP 1.42 MW
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2027-01-01*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
-- **NEW**  [[Liveuamap error] HTTP 429](https://news.google.com/rss/search?q=site%3Aliveuamap.com&hl=en-US&gl=US&ceid=US:en) — *2027-01-01*
-  > primary feed retired; Google News proxy also unreachable
 - [[acled exception] UpstreamAuthError]() — *2027-01-01*
   > ACLED rejected the configured credentials: 400 The user credentials were incorrect. (check ACLED_EMAIL/ACLED_PASSWORD and that API terms are accepted)
-- [[ISW] Russian Offensive Campaign Assessment, December 30, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-30*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPNUNBeXE2Uk1OcnhFT2gtdHF4MnpJcE1RbTctMXBnSUxpTldaNGpQcUZlN1dTSW5PUzIwNVRMeXNzZkZ6Y25QNXNnOFF3MVpBV0hFZGxWWTVIOS1kX0VwWGlUdGxPMGtJa1ZsLWNTX3NTTTJBUjFyY3lseXJfckhrTzA5aW5ydURzRjlRcUNqaUZGVzh4d0lJUmRxWk8ycU5yNFBVSWRfeUNsQn
-- [[ISW] Russian Offensive Campaign Assessment, December 29, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-30*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHhJdlV6eDFpZ0g4VzVLWmFGakxxQVFDMGVVUnBmREdlallpcm5lQTQ1WlRQX0xZdS1TLTNZVFRoMkhZWUF1dmRFZXV6RGVseGZsdjBkcUs0U2gzSkh5Q0locS1Gd2RDV1QxVVUzUTBMQVFEUlZfenpKMXlEV3VBVS1GNVR1eUNhQkZqRm4tOHowOTcyRVNWbWJCei1PSFpEamJ2SHV5S2VoRU
-- [[ISW] Russian Offensive Campaign Assessment, December 28, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-29*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNenFtMXp2UW5XaGEzdXVRLTdDdDFoS0hBOVBEWkdMcy10ellsc3NTenNfbWx2WEo5OGR6NzdVbUcxbTljN0hRdmlHVDg0cjR0LUNFY0F3OFFVUGlESjNfYXdQMjFwaE1iN1FmVF94MHB2ekhzOHl5T2N0eTREcWtuZ2xaenZZRFdDMHYzY2E2N3RuSFY1NG15dGxQdDI0emhDSU9od0tDRWRFZ0
-- [[ISW] Iran Update, December 29, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-30*
-  > <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOb29OU0huNk5aR0xCUUwwZFRncmJjZ196RnhNUVBiaGRmTVZRdzRBaDRKcGpmRG80Rlk1RHZzNTUzS2pSTFpsSExhZ0ZZU0hMYThIajNnVU04QVIzeXhpY2ltOVBTV2ZzTDZVdU5uckZYTmgzMmg5Y0JOYnVQZ1puU0tQUFZidw?oc=5" target="_blank">Iran Update, December 29,
-- [[ISW] Russian Offensive Campaign Assessment, December 27, 2026 - Institute for the Study of War](https://understandingwar.org) — *2026-12-28*
-  > <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDhOSFFYaER4eFZIa1BsRmFLNGRrM1M3aWZEalQ5aEwydDNfNHNKSE5BTzhKUGxGelQ2OEtxRGwyUDZfTS14MGVBZWxEYzBnNUg3cFF6U1Y1Q25BRi1qUE9Pd0pGd05aX2ZRZFJjUU1pOVI1OWJQT0FwdEN1TlgtY0JTOC1lQTdTeUtvVFVkMmN4ZUJ6OXFiQXFObnJ3NG9lVGFobjEtd00yaV
-- [[ZSU general staff] Ukraine’s Defence Forces Disrupt russia’s State Defence Order for Iskander and Yars Missiles - zsu.gov.ua](https://www.zsu.gov.ua) — *2026-12-17*
-  > <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNOThQTFRPQUtvOW1FQzhwTlk2akF4MW1kQTJPbTRYUXd5YktlUElRMkt1aks4dEdXcEwzdXUwMTRDaHJ4MFYzT3lNRHRpQmdrZm43MWU1dFl6akpoaTNhRTZDeXpmWXBpVm93dnQ4Z0RZUE1scU1PNXpzY3U1WVlYSDQ3dnVxcVRFREo0czVWTjY1dUtCUUx0RFhGa0FtdVNrTFY4Z0tHYUhMSV
-- [[ZSU general staff] The Defence Forces struck production of components for the missiles with which russia attacks our cities: “OKB-Planeta”, a supplier of electronics for Iskander missiles, was struck - zsu.gov.ua](https://zsu.gov.ua) — *2026-12-12*
-  > <a href="https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZFA4bWZEYnlrcmo3aVNqMGtZeXM0WWJFaUktdmMwd2NjaVhOU1V2dUhPQlVLcDhhQl9waVI5RWlGdGRyWkt4WkgzQVl4SG5KenBqaWsxZzVWZDJmSVhZaDhpeUpka3hYa1VnZGtITHFoNmc1anVQMzFrVFJaa3RoMkF5TjV5Tldwd2J3QjNHSzg4YWdOclVzQVo5RkFKSnZIUG02ZWFoTEx5cU
-- [[ZSU general staff] The Defence Forces struck one of russia’s largest explosives producers, the Sverdlov Plant, as well as the 53rd GRAU arsenal, the port of Temryuk and an intelligence centre of the Main Directorate of the General Staff - zsu.gov.ua](https://zsu.gov.ua) — *2026-12-04*
-  > <a href="https://news.google.com/rss/articles/CBMi3AJBVV95cUxPOHlfTUl3NEVMQ2tWSmM0TXZ4RVg1NnB2RHE2UHRRTVdZbTNpWV9ldXpwM2E1TUZPQXdrX2xpZTBwSmh4cndnQmMwOXFxaFNiYmF0ZEhUdUI0RklaVkxvT0x3ZUVQb2paZ1FxQ1dNY0RyQ1ZialhISDRsU1E5V1g3eThPdl9MdW1WSEhidWZtVUxicTFqbTFVTkI2c2U3Sl9QLUZXWjJHU3AzVn
-- [[ZSU general staff] Ukrainian Neptune Missiles Strike Proton-Electrotex Plant in Oryol - zsu.gov.ua](https://zsu.gov.ua) — *2026-11-07*
-  > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQY2dHU29hOTBYNzVobUVRcWc2ZlpqZ0VTNDJKNFdBMW10Y19sbnNiZkhtMm1TN3VXcFNrcVY4V3I0QkZiQjNBS0h4bWxKTlByRlZ2VmliN1Btd2Z0TVdDMjRxUmlqXzJhSk5xVW1wUV8xZGdjWVlUU21KMkUxNGFNMExBajVJZ0RROHdncExubUNmOVdCVUxsU3dMcUJpZw?oc=5" target="_
-- [[ZSU general staff] Ukrainian Defence Forces strike 10 russian radar systems and electronic warfare stations in a single day - zsu.gov.ua](https://www.zsu.gov.ua) — *2026-11-17*
-  > <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX3kteVlQWDhhM1hRLWlWeFpmOHRORDVTZVRTa0JlWUxSQU4tcVNtMVlMdVpzTTJILXdHVzJGWmxha1c0YzZ4UG5wdjBtQVg2QkxKTVdsM2hWMEFYVjZVWG95cWM3TGctNmI3SmJUNTVwOEhaWFMwdlFuZHd5bTlvOWlhNTcwdHhsaVhKRE55VmRBV1VON09mYzhYOWd3RWlPY2Noc1BwOFI1UT
-- [[ZSU general staff] Strikes on the Heart of russian Oil Production and an Airfield - zsu.gov.ua](https://zsu.gov.ua) — *2026-11-14*
-  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNSkRZOG1vNUFxQy1sM3VhTHZYNVZvckhHcVdqZDFPd21jdzBmRldLaC1lYWNPQkhWTERMRXdEUV8xSzRqQ2pTQXhCTHk4MWRIYkgxZTg0NWRCM0pXQTFOTnZvN0NtT3ZMSGZYWEo2TzJmMjh2NzlId0FZNVptNVZaUnFtRlFvWUl1MUEwejNRQ01HV1E?oc=5" target="_blank">Strikes 
-- [[ZSU general staff] Estimated enemy losses - zsu.gov.ua](https://zsu.gov.ua) — *2025-08-29*
-  > <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JcmZKeWVpUm9OSkxnOUNkY1gzV05rS3h3NUpzV3JGS3c1RVhuWjRCd3N4bTg4emFpTTl0Qy1hb0hfTWZpbDI3cXVyY3l4YmhWa0c0YWNmNA?oc=5" target="_blank">Estimated enemy losses</a>&nbsp;&nbsp;<font color="#6f6f6f">zsu.gov.ua</font>
-- [[ZSU general staff] Ukrainian air defence neutralised over 4,800 russian Shahed drones in October - zsu.gov.ua](https://zsu.gov.ua) — *2026-11-02*
-  > <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2tKOGJCVm5xNVpydmlOVUpoeE5EbGVwNldRU0lfV3dYQ2lvbURLNmU5bUtSQjk4ZFJaeHVzTy1iTDNPZHZ6QTJHdjIzQnF5bHhocEpXRlk2RlJuc0hJbF9lQ1h5U0dPMU4yX3k1cVBiVmJSMTIxMGhzcS15Um9hSV96YmtRcVc5NVNteXgwcUN2Qmp4azBCX0V5TzVTcUc1LXdFNlpR?oc=5"
-- [[ZSU general staff] Borisoglebsk airfield hit. Six Su-34 aircraft damaged - zsu.gov.ua](https://zsu.gov.ua) — *2026-10-15*
-  > <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnRaWktyVS01NmhpQjdTVEpmQncxbjQ5dFB3MlF2THc2S1JaNmMxNWVlRUxrQ1JwRHFvZEl0MXhIX3pCRVlES0YyQUs1SjdZNzRISEFaQk5ZeXcxNXJKMWpuUG5vS0tSQ2hLaFlNamNZV2FkZ3dSMTR0SlpSak1Gbmh0T25EQQ?oc=5" target="_blank">Borisoglebsk airfield hit
+- [[Liveuamap] Cuba&039;s ambassador to the UN… – New York, USA - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-30*
+  > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPS01aODgyNzhnQzVCc2xWbWluXy1OR2JiWlFDU3p6OHlYTFh1c0dYWFgycm5qTWMwbjEzZHh4NXFKeXBFeTU2VHVFNk03U09hOGpZTnpfUnVaTkg0bDZlbzFNemhrQ2E4bEl1R2R2LTB1dl9Fc0NDczNqZzZqaE1OeTNiYThweEszNFZLQjdMSnRwelNkOXFwVVJwclQ?oc=5" target="_bla
+- **NEW**  [[Liveuamap] U.S. President Donald J. Trump… – Florida, USA - Liveuamap](https://liveuamap.com) — *2026-12-30*
+  > <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPaVJLcWZybjVSa0VOeDh2a3p5b01IeGdxbTJJbm51QzZNSnItbERzd3ZSUDRUTVYwY3ltbE5ZSlJkSjBoM0N0eHZzeUp2VTZGOTFlTExMS1NtdGo4eW50Q1JfX2VfRlNOWGpILV92eDZVMXFjSTltdEs1bjcwdDEwWk9SNHlJd3l2SWdMbHRZSXc?oc=5" target="_blank">U.S. Preside
+- **NEW**  [[Liveuamap] Ukraine war live map: front line and news today | Liveuamap - Liveuamap](https://liveuamap.com) — *2014-11-14*
+  > <a href="https://news.google.com/rss/articles/CBMiOkFVX3lxTFBsdGdBOUMtUGIzaWpMRVRwa0x4VWY3SlRTTVdTYW83Y01rR0xpSWpXd2xNOWFkV0lWNUE?oc=5" target="_blank">Ukraine war live map: front line and news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</font>
+- **NEW**  [[Liveuamap] Israel and Gaza live map: news today | Liveuamap - Liveuamap](https://israelpalestine.liveuamap.com) — *2027-01-01*
+  > <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NcWp5WDZfanl1bHV4Skt0RG5yZGQtVnBTbUhsMFRQMUpSdDlxV2Nvc25Kd3hzQU9jM1pFRnh2eDRJbDUyN19VQ1hQVVI5LUU?oc=5" target="_blank">Israel and Gaza live map: news today | Liveuamap</a>&nbsp;&nbsp;<font color="#6f6f6f">Liveuamap</fon
+- [[Liveuamap] On short notice, Naval Air… – Key West, Florida - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-27*
+  > <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPMG0wQ1NLMndVSzN6U2tqcDB6ZG1rNUQwZ2lXVGpzYmdQZS1pMGpld0JhMUFQWEd5enNfZFlYS3ppQ0ZFUlczanFfQmh5anRNa25qS2MyZ0hWZHMtamlLNHZhb0RHWHRpSlpsTkRLaURJejFDaENPWURmZWhGeEYyQnZNbHZHNF96aEc5dElHOUJWYnhPVEo1Ymhzb3RiUQ?oc=5" target="_
+- [[Liveuamap] The U.S. Department of… – Florida Strait - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-28*
+  > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDQ5eTlwdkk3UnRDakJBMkZqbWltREg1ZGhkQjBJcDlBSXJkMDk3M010ODZfOGozMnNqRFBEeG54cElTZzhhVUZTbUVBOGlCV1hBbk1BM29pZEJBSHdYUks3cW5FRmlBYzAwN0Juc0hWdHBXYW5RQmtoZEtCbUh5cTRUcy1rd3RIcTZmeWJZTEtHRk00dlJxOUM0OFZFbFU?oc=5" target="
+- **NEW**  [[Liveuamap] The Telegraph: Raúl Castro… – Havana, Cuba - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-31*
+  > <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNQU12SzV6eEQ4X2FueHNicDcxZ01HN3hRU0JnT2t4d0laWUZaTTl2VUttR0EzRndZd0tyQjkxZF91cDdqaFJ0RFJDRVhNOGNZSV9Bc3A4dm5udkw2bFRFYmZsUmxvQmF1X0VELU00UkY0c3RmUVh3bUpwUVFXb29jUURUTUg0SE1BZ3RtcndYSE9XU0RqMnhIRnduS1dnelotTnBN?oc=5" tar
+- [[Liveuamap] North Korea's Kim says Pyongyang will provide full military support to Russia's war in Ukraine - KCNA - Liveuamap](https://liveuamap.com) — *2026-12-30*
+  > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHh2R0g5UGZfWjJIMGtDWnNRbk12MUxId09PMkNLbFV6RF9takxwLWQ0U3lldjZiS2NkR2ZVOUlnVFU5RVFYcWxDQWlxMFFkbFU5NjF5YzltUVFFZ09paEtlN3FtMzhidFhkLS1HUktDUnJFd1k3S2tGdWZfeVFyZ0JySk1Mb0MyN0J2YWxaZnhFQnc?oc=5" target="_blank">North Ko
+- **NEW**  [[Liveuamap] Cuban President Miguel… – Havana, Cuba - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-28*
+  > <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxONjFpc3FpNS0zOU9rem40Q2JCUU4wZjdzeWZLdmFiNDFaaV9hRU9vRTZ1ZUNzM1k4X0ZZWHF1YWR3R3N4Vl90ell1SlpaQmV0ZGFJZDZCLVRzNUdQQmRMN0dSX0c4eXMxZ1hvRlNBa3RMbUVzcUZabkNrLUhRVU5WS3B6dEpycnR4aF8zdFd3Rl9CbUYxRjB1N0diQVFyYnNS?oc=5" target=
+- [[Liveuamap] Two more U.S. military… – North Carolina, USA - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-28*
+  > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxObUw0SGpSY0NQeTdjbUJpSHc2ZjBYZHVIU0xuUndLZUtjNnhzUFhJUjZyLUdDYmJFOXNjZjVQeFlkQWl3dXZsTUtYTWVkME1Mc3ZZQUNhZ1pxUXV5U1FfdHpQM05UaEVYck4wNl9pcGNCU0s5V3lrTnVZbnVaOXkwQmptVEVMcmtRaEV1Wm1fRlJVTGZQOFEwc0E0eV9pd1U?oc=5" target="
+- **NEW**  [[Liveuamap] The Israeli army publishes footage of its… | Liveuamap - Liveuamap](https://lebanon.liveuamap.com) — *2026-12-30*
+  > <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPblJuWmlRYUtiWGt5VTFwam1aaFI3MEE4OFM5TWQ2VDRPcUFnc2g3bG44XzBrY1U1aHl5WG9mNVN6R3BPUDVNOEVkc0xXMDNUcVMwTkFLdFF1Z2xJaEtZZ3d0Vk1oUkljcDRBX2ZPRXVsZG84QndJOEl5eU90YlVEd2xRbUF3blZVMlU4TFpRVnJjZWsxSmRzUGpn?oc=5" target="_blank"
+- **NEW**  [[Liveuamap] Israeli airstrike targets Kafr Tebnit in southern Lebanon - Liveuamap](https://lebanon.liveuamap.com) — *2026-12-31*
+  > <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVVYb01ZRVdlWGVEbURJbk5TdXFEN0xPLWJIYVU4Sy1hczd0T19iTnMxemhGUF9xWkhzX3JPUjBtWU9tT3NMbkRaMVVkdDcxX1ZFQlQ0bzdnUV9YYjNNY0d5MEJTN1RPT0lxQUdfNXBXUnpjMmdHQmVCNmozQWc4bDBfRVppVDZLX0xGRkdzZ1lOVW9UVW1FaDd6RHE4M3JZMk1RZg?oc=5" t
+- [[Liveuamap] Sudan calls RSF attacks in Gedaref state from Ethiopian territory a declaration of war by Ethiopia, as Addis Ababa denies responsibility and urges a ceasefire - Liveuamap](https://sudan.liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzFJOVNSMk1VNF9MOWdETURDR0tQV09oMmo3bFNqSlpNSkZ2dDN2X0w5bEhMZ25QVkg5Z3ZPd1JyM1BkQktwd0hqZ1FDbkR2RVRxZ28wcWtKSnktWUlTb05US0JpTjUtaS1vdlNnUk9wU1R2YWxRNmNJMlNtQ3lEY3VvOGZtTzFxY3pxMVF5OHBhVDZUaDA2c0NPNFk?oc=5" target="_bla
+- [[Liveuamap] Protests in Port Sudan demand improved living conditions and the removal of the Red Sea governor - Liveuamap](https://sudan.liveuamap.com) — *2026-11-30*
+  > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTE1U0hWdEZVWlhuTmp1aVpVMFNZWWhMdmZhOXBBUmNsTUNOa0dFMkQ1WHk4ZFNMZDh1dDBnMXFuUndydEdZRC1VUTNRMlZkM2JKREpCWHV0RTRkS3hpTkd2X1ZjMUFSdng5RHRBb2JHcnRoLWdrdDkyUXJ6M24yOWt1V05aTm50Vm9MMGZXeWYteUpFSl9pUHBKUDY?oc=5" target="_bla
+- **NEW**  [[Liveuamap] ELKINS PARK HOMEOWNER CHARGED IN PHILADELPHIA… - Liveuamap](https://pennsylvania.liveuamap.com) — *2026-12-31*
+  > <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxORGJnTlk0TF9QMmNhVkFKLU05NDFmcWZacmNxNVVCU2J3N2g5UEl1bExJbDV5NzZfZzlZNkVzdThxdi1GSTBBM1dfeG9XMllKaDBFMDZlclA2dC1jWURFR3hqXzFTOUZNbGloU3dOY1hqY3dfMndQQUJmeERKQzRvbkp1VUc3enNzQXZwVWlTbUNvU21xRkRfV290MmlGUjRTblQ3VjRLaHNya2
+- [[Liveuamap] President Trump hosts a dinner… – Florida, USA - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-29*
+  > <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1pQaUhCMmRmMmREbkxTNHRadkVKTEtLNXBUd3R3SWEwMEtiNUNpNk93WjFtTER5cDE0WVBXN3d5TVoxQVQzb2dOMlhwc3c4VEV2dFF4c1p0Q28zSkloXzEwUi1BT25FbjU1Smcwa2Jrb0dydWlMWVBGNVRMc29vempBY2pieDZCRTB5MFFaN2xnWHVKRmduU1ZMbmpOUGgyZlE?oc=5" targ
+- **NEW**  [[Liveuamap] Fire officials were able to rescue one man, but found a dead person near the back of the home while battling the fire - Liveuamap](https://pennsylvania.liveuamap.com) — *2026-12-26*
+  > <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXllbVZ3aVBXbUxrUjBJVGZyUGhUTXczMDJXSjJaQWU4dWpJVUVyanZBb3p6OHZSb0gwdnpQWEt1MENrZnNQWkxFYlRwVjZCbnlmN1lGM2ZLcGVWWmN5eHZUMzFfZFg1dlBqVmtOenJnclp1YVpsLXM4YS1VU2R6Rmt5TmJKdHZNblU5ZWgxY2prUThKR204ZGZPQnFEaTlUTU1YNU5DMEZOQU
 
-_(184 additional items in raw.jsonl)_
+_(281 additional items in raw.jsonl)_
