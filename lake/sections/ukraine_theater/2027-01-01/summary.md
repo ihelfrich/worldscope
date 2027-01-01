@@ -2,17 +2,15 @@
 section: ukraine_theater
 title: Ukraine Theater (total-war monitoring)
 date: 2027-01-01
-record_count: 306
-new_today: 89
+record_count: 302
+new_today: 81
 state: fresh
 ---
 
 ## Ukraine Theater (total-war monitoring)
 
-89 new of 306 total items today.
+81 new of 302 total items today.
 
-- **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2027-01-01*
-  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[FIRMS] thermal anomaly 48.976, 24.709 (FRP 1.17 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@24.709,48.976,9z) — *2026-12-31*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-31 0047Z, FRP 1.17 MW
 - [[FIRMS] thermal anomaly 45.123, 25.414 (FRP 1.53 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@25.414,45.123,9z) — *2026-12-31*
@@ -23,6 +21,8 @@ state: fresh
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-31 1034Z, FRP 6.09 MW
 - **NEW**  [[FIRMS] thermal anomaly 49.720, 34.168 (FRP 1.42 MW, conf nominal)](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@34.168,49.720,9z) — *2026-12-31*
   > VIIRS S-NPP NRT, sat N20, acquired 2026-12-31 1034Z, FRP 1.42 MW
+- **NEW**  [[DeepStateMap] frontline snapshot, 526 polygons](https://deepstatemap.live/) — *2027-01-01*
+  > Daily community-maintained frontline cartography. Polygon coverage in extra.
 - [[Air alerts error] HTTPError (set ALERTS_IN_UA_TOKEN for v2)](https://api.alerts.in.ua/v1/alerts/active.json) — *2027-01-01*
   > 401 Client Error: Unauthorized for url: https://api.alerts.in.ua/v1/alerts/active.json
 - [[acled exception] UpstreamAuthError]() — *2027-01-01*
@@ -41,6 +41,8 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDQ5eTlwdkk3UnRDakJBMkZqbWltREg1ZGhkQjBJcDlBSXJkMDk3M010ODZfOGozMnNqRFBEeG54cElTZzhhVUZTbUVBOGlCV1hBbk1BM29pZEJBSHdYUks3cW5FRmlBYzAwN0Juc0hWdHBXYW5RQmtoZEtCbUh5cTRUcy1rd3RIcTZmeWJZTEtHRk00dlJxOUM0OFZFbFU?oc=5" target="
 - **NEW**  [[Liveuamap] The Telegraph: Raúl Castro… – Havana, Cuba - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-31*
   > <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNQU12SzV6eEQ4X2FueHNicDcxZ01HN3hRU0JnT2t4d0laWUZaTTl2VUttR0EzRndZd0tyQjkxZF91cDdqaFJ0RFJDRVhNOGNZSV9Bc3A4dm5udkw2bFRFYmZsUmxvQmF1X0VELU00UkY0c3RmUVh3bUpwUVFXb29jUURUTUg0SE1BZ3RtcndYSE9XU0RqMnhIRnduS1dnelotTnBN?oc=5" tar
+- [[Liveuamap] 1 person killed, another wounded as result of Russian strikes in Boryspil', Kyiv region - Liveuamap](https://liveuamap.com) — *2026-12-30*
+  > <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWtlVmIzVHhYOXF0eDE3OUJOaHJqdzdDNWZKV01JMERLSlBMWUdKejdlc3phR19hQWxIajZ1c0dtSW51d0hlaHZLRXNMdEhJNy1sdGlQYm5UTUxnWDBHMDVMaUVCM0tabDJCdFp0YVBhVEFMZnpITVJIVHZQbnQyakV2b29sVEU5TWQ0UFk4WQ?oc=5" target="_blank">1 person kill
 - [[Liveuamap] North Korea's Kim says Pyongyang will provide full military support to Russia's war in Ukraine - KCNA - Liveuamap](https://liveuamap.com) — *2026-12-30*
   > <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHh2R0g5UGZfWjJIMGtDWnNRbk12MUxId09PMkNLbFV6RF9takxwLWQ0U3lldjZiS2NkR2ZVOUlnVFU5RVFYcWxDQWlxMFFkbFU5NjF5YzltUVFFZ09paEtlN3FtMzhidFhkLS1HUktDUnJFd1k3S2tGdWZfeVFyZ0JySk1Mb0MyN0J2YWxaZnhFQnc?oc=5" target="_blank">North Ko
 - **NEW**  [[Liveuamap] Cuban President Miguel… – Havana, Cuba - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-28*
@@ -57,9 +59,7 @@ state: fresh
   > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTE1U0hWdEZVWlhuTmp1aVpVMFNZWWhMdmZhOXBBUmNsTUNOa0dFMkQ1WHk4ZFNMZDh1dDBnMXFuUndydEdZRC1VUTNRMlZkM2JKREpCWHV0RTRkS3hpTkd2X1ZjMUFSdng5RHRBb2JHcnRoLWdrdDkyUXJ6M24yOWt1V05aTm50Vm9MMGZXeWYteUpFSl9pUHBKUDY?oc=5" target="_bla
 - **NEW**  [[Liveuamap] ELKINS PARK HOMEOWNER CHARGED IN PHILADELPHIA… - Liveuamap](https://pennsylvania.liveuamap.com) — *2026-12-31*
   > <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxORGJnTlk0TF9QMmNhVkFKLU05NDFmcWZacmNxNVVCU2J3N2g5UEl1bExJbDV5NzZfZzlZNkVzdThxdi1GSTBBM1dfeG9XMllKaDBFMDZlclA2dC1jWURFR3hqXzFTOUZNbGloU3dOY1hqY3dfMndQQUJmeERKQzRvbkp1VUc3enNzQXZwVWlTbUNvU21xRkRfV290MmlGUjRTblQ3VjRLaHNya2
-- [[Liveuamap] President Trump hosts a dinner… – Florida, USA - Liveuamap](https://caribbean.liveuamap.com) — *2026-12-29*
-  > <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1pQaUhCMmRmMmREbkxTNHRadkVKTEtLNXBUd3R3SWEwMEtiNUNpNk93WjFtTER5cDE0WVBXN3d5TVoxQVQzb2dOMlhwc3c4VEV2dFF4c1p0Q28zSkloXzEwUi1BT25FbjU1Smcwa2Jrb0dydWlMWVBGNVRMc29vempBY2pieDZCRTB5MFFaN2xnWHVKRmduU1ZMbmpOUGgyZlE?oc=5" targ
-- **NEW**  [[Liveuamap] Fire officials were able to rescue one man, but found a dead person near the back of the home while battling the fire - Liveuamap](https://pennsylvania.liveuamap.com) — *2026-12-26*
-  > <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXllbVZ3aVBXbUxrUjBJVGZyUGhUTXczMDJXSjJaQWU4dWpJVUVyanZBb3p6OHZSb0gwdnpQWEt1MENrZnNQWkxFYlRwVjZCbnlmN1lGM2ZLcGVWWmN5eHZUMzFfZFg1dlBqVmtOenJnclp1YVpsLXM4YS1VU2R6Rmt5TmJKdHZNblU5ZWgxY2prUThKR204ZGZPQnFEaTlUTU1YNU5DMEZOQU
+- **NEW**  [[Liveuamap] President of the… – Tripoli, Tripoli District - Liveuamap](https://libya.liveuamap.com) — *2019-04-17*
+  > <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFJTWTNzbVJCOWwzTWFXUVF6dGQxUk90ZURNSkpJcVNlSHNGWU93ZnlVYXdya3dHTFpTZEZHVW93cFo4MEVjUUU0MVY3ZzdTOWZYVjJ0ZVRBOTAxVW4wZWptQU9wNnNuV2xROEdhMlpXbmtYX3NLdUNQblNiODZVaE1KblZSSThhaVJjTGlKczBLaWpxa2JySXRpdmE?oc=5" target="_bla
 
-_(281 additional items in raw.jsonl)_
+_(277 additional items in raw.jsonl)_
