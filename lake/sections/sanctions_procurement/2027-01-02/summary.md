@@ -1,0 +1,65 @@
+---
+section: sanctions_procurement
+title: Government Action: Sanctions + Procurement + Foreign Agents
+date: 2027-01-02
+record_count: 103
+new_today: 4
+state: fresh
+---
+
+## Government Action: Sanctions + Procurement + Foreign Agents
+
+4 new of 103 total items today.
+
+- [[OFAC] Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia - Office of Foreign Assets Control (.gov)](https://ofac.treasury.gov) — *2026-12-31*
+  > <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UejVITjRSbjQzWTd6Rm90VDE1ZEtIOHk0b3dtSUVRcWhoazVWc1poRy1zck5LUVR3cXFqb19EMkd0STJnYXUzWnFuTmlLMUdSZnVuekI5V2RUbl81VWc?oc=5" target="_blank">Issuance of Executive Order Addressing Threats to the United States Posed by the
+- [[OFAC] OFFICE OF FOREIGN ASSETS CONTROL Somalia Sanctions Regulations 31 CFR part 551 GENERAL LICENSE NO. 1 Authorizing Certain Transa - Office of Foreign Assets Control (.gov)](https://ofac.treasury.gov) — *2026-12-31*
+  > <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFAwZ2JjM1lMT1d1ZDZSNVdJS29VdkNtS3VWNW1FSzFYcmszTEExN1hRYUkzRFpsb2JvWlg4YThyV05TUGl5UzVBQXBYY2wtWTlHWXVsNFh5S3ZLRFNJZmZiSVhnQ0Uyd0wycUE?oc=5" target="_blank">OFFICE OF FOREIGN ASSETS CONTROL Somalia Sanctions Regulations 3
+- [[OFAC] ADDRESSING THREATS TO THE UNITED STATES POSED BY THE SITUATION IN SOMALIA - Office of Foreign Assets Control (.gov)](https://ofac.treasury.gov) — *2026-12-31*
+  > <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBXejFONVV6Yy1GVlYxUlJMWDZEUTBCeEY0YVJMSTNYM1RYTmN2eThiUXBFbjAyY2ZNc0FqVEFXWF9YYTItR2gzZnQxcTRVSlkzandpSjVjeEpDZ3ZENlZHUGVvVVlwTGFwYkE?oc=5" target="_blank">ADDRESSING THREATS TO THE UNITED STATES POSED BY THE SITUATION I
+- [[OFAC] Recent Actions - Office of Foreign Assets Control (.gov)](https://ofac.treasury.gov) — *2027-01-01*
+  > <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MQWZab1owa1lIUTBXeGV5S0lud1doTUtVbDBRS2hya2d1ZjJPYmVOZ2t2Mm5YbUZHLWQzMjROSUM0R3p0cWI1bFlHaVNrSFNkdVh5U2puTHJOemY4UWJBLU1OMHN4QjA?oc=5" target="_blank">Recent Actions</a>&nbsp;&nbsp;<font color="#6f6f6f">Office of Foreig
+- **NEW**  [[OFAC] 1626 - Office of Foreign Assets Control (.gov)](https://ofac.treasury.gov) — *2027-01-01*
+  > <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vb256cTB4NHRfb0dQa3BEMFJfOTZsZldlT3lVWDVTOTk1ZVhWT0tqQVRaMWtaWnFfNGo1NFJwMUo4Qmd5T19WTXJBSHhMQQ?oc=5" target="_blank">1626</a>&nbsp;&nbsp;<font color="#6f6f6f">Office of Foreign Assets Control (.gov)</font>
+- [[BIS Entity List] page checksum 218b6f6461ac](https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list) — *2027-01-02*
+  > Page content hash: 218b6f6461ac. Compare with prior day's hash to detect updates.
+- [[USASpending] $42,302,314,859 → LAWRENCE LIVERMORE NATIONAL SECURITY, LLC: TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT](https://www.usaspending.gov/award/DEAC5207NA27344) — *2027-01-02*
+  > Agency: Department of Energy.  Description: TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCO
+- **NEW**  [[USASpending] $36,306,628,407 → TRIAD NATIONAL SECURITY, LLC: IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS](https://www.usaspending.gov/award/89233218CNA000001) — *2027-01-02*
+  > Agency: Department of Energy.  Description: IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS ALAMOS NATIONAL LABORATORY
+- [[USASpending] $35,112,615,339 → CONSOLIDATED NUCLEAR SECURITY, LLC: IGF::CL,CT::IGF MANAGEMENT AND OPERATING CONTRACT FOR Y-12 N](https://www.usaspending.gov/award/DENA0001942) — *2027-01-02*
+  > Agency: Department of Energy.  Description: IGF::CL,CT::IGF MANAGEMENT AND OPERATING CONTRACT FOR Y-12 NATIONAL SECURITY COMPLEX, PANTEX PLANT, WITH AN OPTION FOR SAVANNAH RIVER TRITIUM OPERATIONS
+- [[USASpending] $28,106,620,520 → SAVANNAH RIVER NUCLEAR SOLUTIONS LLC: MANAGEMENT AND OPERATING CONTRACT FOR THE SAVANNAH RIVER SIT](https://www.usaspending.gov/award/DEAC0908SR22470) — *2027-01-02*
+  > Agency: Department of Energy.  Description: MANAGEMENT AND OPERATING CONTRACT FOR THE SAVANNAH RIVER SITE.
+- [[USASpending] $15,676,159,716 → FLUOR MARINE PROPULSION, LLC: MANAGEMENT AND OPERATION OF THE NAVAL NUCLEAR LABORATORY AND](https://www.usaspending.gov/award/89233018CNR000004) — *2027-01-02*
+  > Agency: Department of Energy.  Description: MANAGEMENT AND OPERATION OF THE NAVAL NUCLEAR LABORATORY AND NAVAL NUCLEAR PROPULSION PROGRAM SUPPORT
+- [[USASpending] $8,006,362,751 → MISSION SUPPORT & TEST SERVICES LLC: IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003624 TO THE MISSION S](https://www.usaspending.gov/award/DENA0003624) — *2027-01-02*
+  > Agency: Department of Energy.  Description: IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003624 TO THE MISSION SUPPORT AND TEST SERVICES LLC (MSTS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY NATIONAL NUCLEAR SECURITY ADMINISTRATION'S NEVADA NATIONAL SECURITY SITE.
+- [[USASpending] $3,901,190,109 → PANTEXAS DETERRENCE, LLC: CONTRACT 89233224CNA000004 FOR THE MANAGEMENT AND OPERATION ](https://www.usaspending.gov/award/89233224CNA000004) — *2027-01-02*
+  > Agency: Department of Energy.  Description: CONTRACT 89233224CNA000004 FOR THE MANAGEMENT AND OPERATION OF THE PANTEX PLANT
+- [[USASpending] $739,334,196 → PTSI MANAGED SERVICES INC: THE T5 CONTRACT WILL SUPPORT IMPLEMENTATION OF THE FEDERAL A](https://www.usaspending.gov/award/693KA923F00076) — *2027-01-02*
+  > Agency: Department of Transportation.  Description: THE T5 CONTRACT WILL SUPPORT IMPLEMENTATION OF THE FEDERAL AVIATION ADMINISTRATION AVIATION CIP AND CERTAIN REIMBURSABLE PROGRAMS INCLUDING THOSE ARISING FROM AIP APPROPRIATIONS AND OTHER DIRECTLY FUNDED AND REIMBURSABLE PROJECT
+- [[USASpending] $721,446,131 → BOOZ ALLEN HAMILTON INC: CDM DEFEND GROUP BD  BRIDGE TASK ORDER](https://www.usaspending.gov/award/47QFRA24F0006) — *2027-01-02*
+  > Agency: General Services Administration.  Description: CDM DEFEND GROUP BD  BRIDGE TASK ORDER
+- [[USASpending] $689,476,270 → BL HARBERT INTERNATIONAL LLC: CONSTRUCTION SERVICES FOR THE NEW EMBASSY COMPOUND IN NEW DE](https://www.usaspending.gov/award/19AQMM18C0242) — *2027-01-02*
+  > Agency: Department of State.  Description: CONSTRUCTION SERVICES FOR THE NEW EMBASSY COMPOUND IN NEW DELHI, INDIA.
+- [[USASpending] $631,847,945 → WELLPOINT FEDERAL SOLUTIONS, INC.: J6 A/B MAC SERVICES](https://www.usaspending.gov/award/75FCMC20C0026) — *2027-01-02*
+  > Agency: Department of Health and Human Services.  Description: J6 A/B MAC SERVICES
+- [[USASpending] $561,474,453 → INTERNATIONAL BUSINESS MACHINES CORPORATION: THE GOVERNMENT INTENDS TO ESTABLISH A SINGLE-AWARD DELIVERY ](https://www.usaspending.gov/award/SS001730048) — *2027-01-02*
+  > Agency: Social Security Administration.  Description: THE GOVERNMENT INTENDS TO ESTABLISH A SINGLE-AWARD DELIVERY ORDER BASE PLUS FOUR 1YEAR OPTION PERIODS FOR THE RENEWAL OF IBM SOFTWARE MAINTENANCE AND THE PURCHASE OF MORE ADDITIONAL IBM SOFTWARE LICENSES AGAINST THE GENERAL SE
+- [[USASpending] $561,035,046 → BOOZ ALLEN HAMILTON INC: AWARD OF TASK ORDER 47QFCA23F0058 FOR DATA MODERNIZATION ACC](https://www.usaspending.gov/award/47QFCA23F0058) — *2027-01-02*
+  > Agency: General Services Administration.  Description: AWARD OF TASK ORDER 47QFCA23F0058 FOR DATA MODERNIZATION ACCELERATOR FOR CDC (DMAC).
+- [[USASpending] $557,372,021 → PCL CONSTRUCTION INC: INTERNATIONAL WASTEWATER TREATMENT PLANT REHABILITATION AND ](https://www.usaspending.gov/award/191BWC24C0008) — *2027-01-02*
+  > Agency: Department of State.  Description: INTERNATIONAL WASTEWATER TREATMENT PLANT REHABILITATION AND EXPANSION PROJECT
+- [[USASpending] $520,444,118 → DELOITTE CONSULTING LLP: THIS REQUIREMENT SHALL PROVIDE SUPPORT WHICH SHALL INCLUDE: ](https://www.usaspending.gov/award/36C10B24F0237) — *2027-01-02*
+  > Agency: Department of Veterans Affairs.  Description: THIS REQUIREMENT SHALL PROVIDE SUPPORT WHICH SHALL INCLUDE: CAPABILITY DELIVERY LIFECYCLE MANAGEMENT, ENHANCEMENT/DEVELOPMENT DELIVERY, CONFIGURATION, ADDITIONAL ENHANCEMENT/DEVELOPMENT DELIVERY, PTEMS ENHANCEMENTS AND DEVELOP
+- [[USASpending] $493,984,983 → ACCENTURE FEDERAL SERVICES LLC: VBA DGIB SUPPORT SERVICES PURCHASE](https://www.usaspending.gov/award/36C10D24F0021) — *2027-01-02*
+  > Agency: Department of Veterans Affairs.  Description: VBA DGIB SUPPORT SERVICES PURCHASE
+- [[USASpending] $457,768,636 → LEIDOS, INC.: CHECKPOINT MAINTENANCE](https://www.usaspending.gov/award/70T04025C7672N001) — *2027-01-02*
+  > Agency: Department of Homeland Security.  Description: CHECKPOINT MAINTENANCE
+- [[USASpending] $456,930,556 → GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.: INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF](https://www.usaspending.gov/award/SECHQ116C0032) — *2027-01-02*
+  > Agency: Securities and Exchange Commission.  Description: INFRASTRUCTURE SUPPORT SERVICES (ISS) IGF::OT::IGF
+- [[USASpending] $390,701,847 → BCCG A JOINT VENTURE: CONSTRUCT BORDER BARRIER](https://www.usaspending.gov/award/70B01C25F00001151) — *2027-01-02*
+  > Agency: Department of Homeland Security.  Description: CONSTRUCT BORDER BARRIER
+
+_(78 additional items in raw.jsonl)_
